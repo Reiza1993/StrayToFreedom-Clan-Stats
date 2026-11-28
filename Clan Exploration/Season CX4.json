@@ -242,26 +242,26 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-11-29T01:50:30.654479+11:00",
-    "total": 79600,
+    "updatedAt": "2026-11-29T02:50:38.009601+11:00",
+    "total": 81600,
     "members": [
-      {
-        "uid": 29321884,
-        "name": "RABBIT5",
-        "rank": 1,
-        "score": 5800
-      },
       {
         "uid": 36484758,
         "name": "Belthazar",
+        "rank": 1,
+        "score": 6000
+      },
+      {
+        "uid": 29321884,
+        "name": "RABBIT5",
         "rank": 2,
-        "score": 5600
+        "score": 5800
       },
       {
         "uid": 66607264,
         "name": null,
         "rank": 3,
-        "score": 5200
+        "score": 5600
       },
       {
         "uid": 103516442,
@@ -273,7 +273,7 @@
         "uid": 10754439,
         "name": "HakiLuffy",
         "rank": 5,
-        "score": 4100
+        "score": 4500
       },
       {
         "uid": 80972473,
@@ -306,20 +306,20 @@
         "score": 3200
       },
       {
+        "uid": 18115624,
+        "name": "Oopsie-Daisy",
+        "rank": 11,
+        "score": 3200
+      },
+      {
         "uid": 83339881,
         "name": "Fl3xas",
-        "rank": 11,
+        "rank": 12,
         "score": 2900
       },
       {
         "uid": 100876140,
         "name": "Scoundrel536",
-        "rank": 12,
-        "score": 2800
-      },
-      {
-        "uid": 18115624,
-        "name": "Oopsie-Daisy",
         "rank": 13,
         "score": 2800
       },
@@ -348,16 +348,16 @@
         "score": 2400
       },
       {
-        "uid": 60687252,
-        "name": "һan",
-        "rank": 18,
-        "score": 2200
-      },
-      {
         "uid": 64676255,
         "name": "盾Heathcliff剣",
+        "rank": 18,
+        "score": 2400
+      },
+      {
+        "uid": 60687252,
+        "name": "һan",
         "rank": 19,
-        "score": 2000
+        "score": 2200
       },
       {
         "uid": 108860725,
