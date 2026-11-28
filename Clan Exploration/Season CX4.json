@@ -242,8 +242,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-11-29T02:50:38.009601+11:00",
-    "total": 81600,
+    "updatedAt": "2026-11-29T03:50:45.765878+11:00",
+    "total": 82700,
     "members": [
       {
         "uid": 36484758,
@@ -255,7 +255,7 @@
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 2,
-        "score": 5800
+        "score": 5900
       },
       {
         "uid": 66607264,
@@ -267,7 +267,7 @@
         "uid": 103516442,
         "name": "DAYO-P",
         "rank": 4,
-        "score": 4600
+        "score": 4800
       },
       {
         "uid": 10754439,
@@ -288,14 +288,14 @@
         "score": 3600
       },
       {
-        "uid": 88203044,
-        "name": "p88203044",
-        "rank": 8,
-        "score": 3200
-      },
-      {
         "uid": 112772047,
         "name": "VictorMolusco",
+        "rank": 8,
+        "score": 3600
+      },
+      {
+        "uid": 88203044,
+        "name": "p88203044",
         "rank": 9,
         "score": 3200
       },
@@ -330,20 +330,20 @@
         "score": 2800
       },
       {
+        "uid": 83861839,
+        "name": "groggen",
+        "rank": 15,
+        "score": 2800
+      },
+      {
         "uid": 87244358,
         "name": "神Sterben死",
-        "rank": 15,
+        "rank": 16,
         "score": 2400
       },
       {
         "uid": 30658936,
         "name": "Gritchen",
-        "rank": 16,
-        "score": 2400
-      },
-      {
-        "uid": 83861839,
-        "name": "groggen",
         "rank": 17,
         "score": 2400
       },
