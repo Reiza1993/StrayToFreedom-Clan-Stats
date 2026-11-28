@@ -242,20 +242,20 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-11-29T08:51:23.979776+11:00",
-    "total": 84600,
+    "updatedAt": "2026-11-29T09:51:32.204261+11:00",
+    "total": 86200,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 6300
+        "score": 6700
       },
       {
         "uid": 36484758,
         "name": "Belthazar",
         "rank": 2,
-        "score": 6000
+        "score": 6400
       },
       {
         "uid": 66607264,
@@ -267,7 +267,7 @@
         "uid": 103516442,
         "name": "DAYO-P",
         "rank": 4,
-        "score": 4800
+        "score": 5200
       },
       {
         "uid": 10754439,
@@ -312,20 +312,20 @@
         "score": 3200
       },
       {
+        "uid": 26277677,
+        "name": "BobBobberson",
+        "rank": 12,
+        "score": 3200
+      },
+      {
         "uid": 83339881,
         "name": "Fl3xas",
-        "rank": 12,
+        "rank": 13,
         "score": 2900
       },
       {
         "uid": 100876140,
         "name": "Scoundrel536",
-        "rank": 13,
-        "score": 2800
-      },
-      {
-        "uid": 26277677,
-        "name": "BobBobberson",
         "rank": 14,
         "score": 2800
       },
