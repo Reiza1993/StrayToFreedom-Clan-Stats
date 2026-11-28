@@ -3,10 +3,10 @@
   "startAt": "2026-11-24T03:00:00+11:00",
   "endAt": "2026-12-08T02:59:59+11:00",
   "max": 1200,
-  "total": 1128,
-  "nodesDone": 35,
+  "total": 1177,
+  "nodesDone": 39,
   "nodes": 40,
-  "updatedAt": "2026-11-28T21:22:20.906164+11:00",
+  "updatedAt": "2026-11-29T03:22:22.932132+11:00",
   "members": [
     {
       "uid": 29904762,
@@ -33,184 +33,190 @@
       "rank": 4
     },
     {
+      "uid": 64676255,
+      "name": "盾Heathcliff剣",
+      "points": 43,
+      "rank": 5
+    },
+    {
+      "uid": 106162623,
+      "name": "gubrax",
+      "points": 42,
+      "rank": 7
+    },
+    {
       "uid": 112772047,
       "name": "VictorMolusco",
       "points": 42,
-      "rank": 5
+      "rank": 6
     },
     {
       "uid": 115742768,
       "name": "SterbyTools",
       "points": 40,
-      "rank": 6
-    },
-    {
-      "uid": 64676255,
-      "name": "盾Heathcliff剣",
-      "points": 39,
-      "rank": 7
+      "rank": 8
     },
     {
       "uid": 80972473,
       "name": "Cunner88",
       "points": 38,
-      "rank": 8
+      "rank": 9
     },
     {
       "uid": 80018314,
       "name": "Player 80018314",
       "points": 38,
-      "rank": 9
+      "rank": 10
     },
     {
       "uid": 70603922,
       "name": "BlackFlamE",
       "points": 37,
-      "rank": 10
+      "rank": 11
     },
     {
       "uid": 75174428,
       "name": "PastalaVista",
       "points": 35,
-      "rank": 11
+      "rank": 12
     },
     {
       "uid": 61865023,
       "name": "RexPanda",
       "points": 35,
-      "rank": 12
+      "rank": 13
     },
     {
       "uid": 88203044,
       "name": "p88203044",
       "points": 33,
-      "rank": 13
+      "rank": 14
+    },
+    {
+      "uid": 29321884,
+      "name": "RABBIT5",
+      "points": 32,
+      "rank": 15
     },
     {
       "uid": 83339881,
       "name": "Fl3xas",
       "points": 31,
-      "rank": 14
+      "rank": 16
     },
     {
       "uid": 30658936,
       "name": "Gritchen",
       "points": 31,
-      "rank": 17
+      "rank": 19
     },
     {
       "uid": 108860725,
       "name": "RetinaDNA",
       "points": 31,
-      "rank": 15
+      "rank": 17
     },
     {
       "uid": 87954282,
       "name": "SngphO",
       "points": 31,
-      "rank": 16
+      "rank": 18
     },
     {
       "uid": 113690788,
       "name": "Apathy_",
       "points": 30,
-      "rank": 19
+      "rank": 21
     },
     {
       "uid": 36484758,
       "name": "Belthazar",
       "points": 30,
-      "rank": 21
+      "rank": 23
     },
     {
       "uid": 26277677,
       "name": "BobBobberson",
       "points": 30,
-      "rank": 24
+      "rank": 26
     },
     {
       "uid": 59566866,
       "name": "FlyingDutchy",
       "points": 30,
-      "rank": 27
+      "rank": 28
     },
     {
       "uid": 83861839,
       "name": "groggen",
       "points": 30,
-      "rank": 22
+      "rank": 24
     },
     {
       "uid": 10754439,
       "name": "HakiLuffy",
       "points": 30,
-      "rank": 29
+      "rank": 30
     },
     {
       "uid": 18115624,
       "name": "Oopsie-Daisy",
       "points": 30,
-      "rank": 23
+      "rank": 25
     },
     {
       "uid": 66607264,
       "name": "Player 66607264",
       "points": 30,
-      "rank": 20
+      "rank": 22
     },
     {
       "uid": 108546985,
       "name": "pumpenjoe",
       "points": 30,
-      "rank": 31
-    },
-    {
-      "uid": 29321884,
-      "name": "RABBIT5",
-      "points": 30,
-      "rank": 26
+      "rank": 32
     },
     {
       "uid": 51071110,
       "name": "samwise08",
       "points": 30,
-      "rank": 25
+      "rank": 27
     },
     {
       "uid": 100876140,
       "name": "Scoundrel536",
       "points": 30,
-      "rank": 18
+      "rank": 20
+    },
+    {
+      "uid": 79510960,
+      "name": "theLP",
+      "points": 30,
+      "rank": 33
     },
     {
       "uid": 35869301,
       "name": "Toddlerr",
       "points": 30,
-      "rank": 28
+      "rank": 29
     },
     {
       "uid": 40001195,
       "name": "Ӂ-ShhImB☆tm☆n",
       "points": 30,
-      "rank": 30
-    },
-    {
-      "uid": 106162623,
-      "name": "gubrax",
-      "points": 29,
-      "rank": 32
+      "rank": 31
     },
     {
       "uid": 27113479,
       "name": "silverxz",
       "points": 6,
-      "rank": 33
+      "rank": 34
     },
     {
       "uid": 72894129,
       "name": "NeonCBV",
       "points": 4,
-      "rank": 34
+      "rank": 35
     }
   ],
   "notPlayed": [
@@ -225,10 +231,6 @@
     {
       "uid": "71028860",
       "name": "Rzzza"
-    },
-    {
-      "uid": "79510960",
-      "name": "theLP"
     }
   ],
   "history": [
@@ -295,6 +297,10 @@
     {
       "at": "2026-11-28T21:22:20.906164+11:00",
       "total": 1128
+    },
+    {
+      "at": "2026-11-29T03:22:22.932132+11:00",
+      "total": 1177
     }
   ]
 }
