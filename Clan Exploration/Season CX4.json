@@ -242,8 +242,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-11-29T00:50:22.797856+11:00",
-    "total": 78800,
+    "updatedAt": "2026-11-29T01:50:30.654479+11:00",
+    "total": 79600,
     "members": [
       {
         "uid": 29321884,
@@ -375,7 +375,7 @@
         "uid": 70603922,
         "name": "BlackFlamE",
         "rank": 22,
-        "score": 1600
+        "score": 2000
       },
       {
         "uid": 51071110,
@@ -384,20 +384,20 @@
         "score": 1600
       },
       {
+        "uid": 79510960,
+        "name": "theLP",
+        "rank": 24,
+        "score": 1600
+      },
+      {
         "uid": 27113479,
         "name": "silverxz",
-        "rank": 24,
+        "rank": 25,
         "score": 1200
       },
       {
         "uid": 61865023,
         "name": "RexPanda",
-        "rank": 25,
-        "score": 1200
-      },
-      {
-        "uid": 79510960,
-        "name": "theLP",
         "rank": 26,
         "score": 1200
       },
