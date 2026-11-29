@@ -6,7 +6,7 @@
   "total": 1181,
   "nodesDone": 39,
   "nodes": 40,
-  "updatedAt": "2026-11-29T17:30:02.027108+11:00",
+  "updatedAt": "2026-11-29T18:58:30.711314+11:00",
   "members": [
     {
       "uid": 29904762,
@@ -19,6 +19,12 @@
       "name": "DAYO-P",
       "points": 53,
       "rank": 2
+    },
+    {
+      "uid": 60687252,
+      "name": "һan",
+      "points": 45,
+      "rank": 3
     },
     {
       "uid": 87244358,
@@ -225,10 +231,6 @@
     {
       "uid": "71028860",
       "name": "Rzzza"
-    },
-    {
-      "uid": "60687252",
-      "name": "һan"
     }
   ],
   "history": [
@@ -304,5 +306,9 @@
       "at": "2026-11-29T08:46:22.491830+11:00",
       "total": 1181
     }
-  ]
+  ],
+  "rankingBehind": 0,
+  "leftPoints": 0,
+  "gapSince": null,
+  "gapValue": 0
 }
