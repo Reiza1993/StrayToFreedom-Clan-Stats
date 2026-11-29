@@ -3,10 +3,10 @@
   "startAt": "2026-11-24T03:00:00+11:00",
   "endAt": "2026-12-08T02:59:59+11:00",
   "max": 1200,
-  "total": 1190,
-  "nodesDone": 39,
+  "total": 1200,
+  "nodesDone": 40,
   "nodes": 40,
-  "updatedAt": "2026-11-29T23:30:08.724708+11:00",
+  "updatedAt": "2026-11-30T05:30:10.740206+11:00",
   "members": [
     {
       "uid": 29904762,
@@ -17,7 +17,7 @@
     {
       "uid": 103516442,
       "name": "DAYO-P",
-      "points": 53,
+      "points": 58,
       "rank": 2
     },
     {
@@ -75,39 +75,39 @@
       "rank": 11
     },
     {
+      "uid": 83339881,
+      "name": "Fl3xas",
+      "points": 36,
+      "rank": 12
+    },
+    {
       "uid": 75174428,
       "name": "PastalaVista",
       "points": 35,
-      "rank": 12
+      "rank": 13
     },
     {
       "uid": 61865023,
       "name": "RexPanda",
       "points": 35,
-      "rank": 13
+      "rank": 14
     },
     {
       "uid": 40001195,
       "name": "Ӂ-ShhImB☆tm☆n",
       "points": 34,
-      "rank": 14
+      "rank": 15
     },
     {
       "uid": 88203044,
       "name": "p88203044",
       "points": 33,
-      "rank": 15
+      "rank": 16
     },
     {
       "uid": 29321884,
       "name": "RABBIT5",
       "points": 32,
-      "rank": 16
-    },
-    {
-      "uid": 83339881,
-      "name": "Fl3xas",
-      "points": 31,
       "rank": 17
     },
     {
@@ -309,6 +309,10 @@
     {
       "at": "2026-11-29T23:30:08.724708+11:00",
       "total": 1190
+    },
+    {
+      "at": "2026-11-30T05:30:10.740206+11:00",
+      "total": 1200
     }
   ],
   "rankingBehind": 0,
