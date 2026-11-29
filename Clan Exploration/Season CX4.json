@@ -242,14 +242,14 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-11-29T18:43:16.413460+11:00",
-    "total": 93500,
+    "updatedAt": "2026-11-29T18:58:01.393404+11:00",
+    "total": 94000,
     "members": [
       {
         "uid": 36484758,
         "name": "Belthazar",
         "rank": 1,
-        "score": 7500
+        "score": 7600
       },
       {
         "uid": 29321884,
@@ -342,20 +342,20 @@
         "score": 2800
       },
       {
+        "uid": 70603922,
+        "name": "BlackFlamE",
+        "rank": 17,
+        "score": 2800
+      },
+      {
         "uid": 87244358,
         "name": "神Sterben死",
-        "rank": 17,
+        "rank": 18,
         "score": 2400
       },
       {
         "uid": 64676255,
         "name": "盾Heathcliff剣",
-        "rank": 18,
-        "score": 2400
-      },
-      {
-        "uid": 70603922,
-        "name": "BlackFlamE",
         "rank": 19,
         "score": 2400
       },
@@ -476,8 +476,8 @@
     ]
   },
   "cxBoss": {
-    "updatedAt": "2026-11-29T14:52:10.656822+11:00",
-    "total": 23224,
+    "updatedAt": "2026-11-29T18:58:01.393404+11:00",
+    "total": 23993,
     "members": [
       {
         "uid": 83339881,
@@ -624,62 +624,62 @@
         "score": 777
       },
       {
+        "uid": 70603922,
+        "name": "BlackFlamE",
+        "rank": 25,
+        "score": 769
+      },
+      {
         "uid": 106162623,
         "name": "gubrax",
-        "rank": 25,
+        "rank": 26,
         "score": 767
       },
       {
         "uid": 26277677,
         "name": "BobBobberson",
-        "rank": 26,
+        "rank": 27,
         "score": 753
       },
       {
         "uid": 80018314,
         "name": null,
-        "rank": 27,
+        "rank": 28,
         "score": 744
       },
       {
         "uid": 87244358,
         "name": "神Sterben死",
-        "rank": 28,
+        "rank": 29,
         "score": 743
       },
       {
         "uid": 36484758,
         "name": "Belthazar",
-        "rank": 29,
+        "rank": 30,
         "score": 711
       },
       {
         "uid": 115742768,
         "name": "SterbyTools",
-        "rank": 30,
+        "rank": 31,
         "score": 14
       },
       {
         "uid": 71028860,
         "name": "Rzzza",
-        "rank": 31,
+        "rank": 32,
         "score": 0
       },
       {
         "uid": 41742773,
         "name": "MadameMischief",
-        "rank": 32,
+        "rank": 33,
         "score": 0
       },
       {
         "uid": 79510960,
         "name": "theLP",
-        "rank": 33,
-        "score": 0
-      },
-      {
-        "uid": 70603922,
-        "name": "BlackFlamE",
         "rank": 34,
         "score": 0
       },
