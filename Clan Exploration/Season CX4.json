@@ -242,8 +242,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-11-30T04:06:26.996591+11:00",
-    "total": 101600,
+    "updatedAt": "2026-11-30T05:06:36.254774+11:00",
+    "total": 102400,
     "members": [
       {
         "uid": 29321884,
@@ -354,14 +354,14 @@
         "score": 2800
       },
       {
-        "uid": 87244358,
-        "name": "神Sterben死",
-        "rank": 19,
-        "score": 2400
-      },
-      {
         "uid": 59566866,
         "name": "FlyingDutchy",
+        "rank": 19,
+        "score": 2800
+      },
+      {
+        "uid": 87244358,
+        "name": "神Sterben死",
         "rank": 20,
         "score": 2400
       },
@@ -438,46 +438,46 @@
         "score": 400
       },
       {
+        "uid": 11463573,
+        "name": "faxnem",
+        "rank": 33,
+        "score": 400
+      },
+      {
         "uid": 71028860,
         "name": "Rzzza",
-        "rank": 33,
+        "rank": 34,
         "score": 0
       },
       {
         "uid": 41742773,
         "name": "MadameMischief",
-        "rank": 34,
+        "rank": 35,
         "score": 0
       },
       {
         "uid": 115742768,
         "name": "SterbyTools",
-        "rank": 35,
+        "rank": 36,
         "score": 0
       },
       {
         "uid": 75174428,
         "name": "PastalaVista",
-        "rank": 36,
+        "rank": 37,
         "score": 0
       },
       {
         "uid": 29904762,
         "name": "Cheeselife",
-        "rank": 37,
-        "score": 0
-      },
-      {
-        "uid": 11463573,
-        "name": "faxnem",
         "rank": 38,
         "score": 0
       }
     ]
   },
   "cxBoss": {
-    "updatedAt": "2026-11-29T18:58:01.393404+11:00",
-    "total": 23993,
+    "updatedAt": "2026-11-30T05:06:36.254774+11:00",
+    "total": 24755,
     "members": [
       {
         "uid": 83339881,
@@ -636,68 +636,68 @@
         "score": 767
       },
       {
+        "uid": 11463573,
+        "name": "faxnem",
+        "rank": 27,
+        "score": 762
+      },
+      {
         "uid": 26277677,
         "name": "BobBobberson",
-        "rank": 27,
+        "rank": 28,
         "score": 753
       },
       {
         "uid": 80018314,
         "name": null,
-        "rank": 28,
+        "rank": 29,
         "score": 744
       },
       {
         "uid": 87244358,
         "name": "神Sterben死",
-        "rank": 29,
+        "rank": 30,
         "score": 743
       },
       {
         "uid": 36484758,
         "name": "Belthazar",
-        "rank": 30,
+        "rank": 31,
         "score": 711
       },
       {
         "uid": 115742768,
         "name": "SterbyTools",
-        "rank": 31,
+        "rank": 32,
         "score": 14
       },
       {
         "uid": 71028860,
         "name": "Rzzza",
-        "rank": 32,
+        "rank": 33,
         "score": 0
       },
       {
         "uid": 41742773,
         "name": "MadameMischief",
-        "rank": 33,
+        "rank": 34,
         "score": 0
       },
       {
         "uid": 79510960,
         "name": "theLP",
-        "rank": 34,
+        "rank": 35,
         "score": 0
       },
       {
         "uid": 72894129,
         "name": "NeonCBV",
-        "rank": 35,
+        "rank": 36,
         "score": 0
       },
       {
         "uid": 29904762,
         "name": "Cheeselife",
-        "rank": 36,
-        "score": 0
-      },
-      {
-        "uid": 11463573,
-        "name": "faxnem",
         "rank": 37,
         "score": 0
       },
