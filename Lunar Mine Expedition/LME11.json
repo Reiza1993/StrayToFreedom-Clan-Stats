@@ -1,0 +1,445 @@
+{
+  "finalRanking": [
+    {
+      "clanId": 34857,
+      "clanName": "v\u035f\u035fi\u035f\u035fp\u035f\u035f",
+      "medals": 164146,
+      "p1TotalScore": 108000,
+      "points": 4,
+      "rank": 1
+    },
+    {
+      "clanId": 10229,
+      "clanName": "\u01b5\u205f\u205fWarriors",
+      "medals": 105913,
+      "p1TotalScore": 105086,
+      "points": 4,
+      "rank": 2
+    },
+    {
+      "clanId": 44262,
+      "clanName": "Freedom\u02e2\u1d57\u02b3\u1d43\u02b8",
+      "medals": 78076,
+      "p1TotalScore": 92983,
+      "points": 3,
+      "rank": 3
+    },
+    {
+      "clanId": 15565,
+      "clanName": "VNChicken",
+      "medals": 61393,
+      "p1TotalScore": 102078,
+      "points": 1,
+      "rank": 4
+    }
+  ],
+  "freedomClanId": 44262,
+  "freedomClanName": "Freedom\u02e2\u1d57\u02b3\u1d43\u02b8",
+  "generatedAt": "2026-11-29T16:07:13.121450+00:00",
+  "lmeNumber": 11,
+  "lunarDetails": {
+    "10229": {
+      "clanId": 10229,
+      "ladder": {
+        "change": -20,
+        "ladderAt": "2026-W48",
+        "lastPlace": 4,
+        "lunarPoints": 1665,
+        "rank": 42,
+        "rankFactor": 0.94,
+        "secretScore": 1565.1,
+        "weeks": 1
+      },
+      "lunarPoints": 1665,
+      "name": "\u01b5\u205f\u205fWarriors",
+      "totalAtk": 102057918,
+      "totalAwakeningCores": 5531,
+      "totalChips": 4522,
+      "totalEe": null,
+      "totalRelicCores": 6915,
+      "totalTechResonance": 838930,
+      "totalTransmuteCores": 1915
+    },
+    "15565": {
+      "clanId": 15565,
+      "ladder": {
+        "change": -10,
+        "ladderAt": "2026-W48",
+        "lastPlace": 3,
+        "lunarPoints": 1635,
+        "rank": 63,
+        "rankFactor": 0.96,
+        "secretScore": 1569.6,
+        "weeks": 1
+      },
+      "lunarPoints": 1635,
+      "name": "VNChicken",
+      "totalAtk": 85080652,
+      "totalAwakeningCores": 4899,
+      "totalChips": 3754,
+      "totalEe": null,
+      "totalRelicCores": 6895,
+      "totalTechResonance": 809090,
+      "totalTransmuteCores": 897
+    },
+    "34857": {
+      "clanId": 34857,
+      "ladder": {
+        "change": -20,
+        "ladderAt": "2026-W48",
+        "lastPlace": 4,
+        "lunarPoints": 1670,
+        "rank": 40,
+        "rankFactor": 0.94,
+        "secretScore": 1569.8,
+        "weeks": 1
+      },
+      "lunarPoints": 1670,
+      "name": "v\u035f\u035fi\u035f\u035fp\u035f\u035f",
+      "totalAtk": 111891189,
+      "totalAwakeningCores": 6298,
+      "totalChips": 5100,
+      "totalEe": null,
+      "totalRelicCores": 8090,
+      "totalTechResonance": 876350,
+      "totalTransmuteCores": 1884
+    },
+    "44262": {
+      "clanId": 44262,
+      "ladder": {
+        "change": 20,
+        "ladderAt": "2026-W48",
+        "lastPlace": 1,
+        "lunarPoints": 1565,
+        "rank": 140,
+        "rankFactor": 1.0,
+        "secretScore": 1565.0,
+        "weeks": 1
+      },
+      "lunarPoints": 1565,
+      "name": "Freedom\u02e2\u1d57\u02b3\u1d43\u02b8",
+      "totalAtk": 84902938,
+      "totalAwakeningCores": 3772,
+      "totalChips": 2719,
+      "totalEe": null,
+      "totalRelicCores": 6011,
+      "totalTechResonance": 644120,
+      "totalTransmuteCores": 1157
+    }
+  },
+  "members": [
+    {
+      "lmeScore": 3900,
+      "name": "Fl3xas",
+      "round1": 1988,
+      "round2": 1868,
+      "round3": 1164,
+      "uid": 83339881
+    },
+    {
+      "lmeScore": 3851,
+      "name": "\u04bban",
+      "round1": 2234,
+      "round2": 2118,
+      "round3": 1315,
+      "uid": 60687252
+    },
+    {
+      "lmeScore": 3837,
+      "name": "\u04c1-ShhImB\u2606tm\u2606n",
+      "round1": 1706,
+      "round2": 834,
+      "round3": 0,
+      "uid": 40001195
+    },
+    {
+      "lmeScore": 3573,
+      "name": "Oopsie-Daisy",
+      "round1": 1506,
+      "round2": 1502,
+      "round3": 799,
+      "uid": 18115624
+    },
+    {
+      "lmeScore": 3537,
+      "name": "DAYO-P",
+      "round1": 1496,
+      "round2": 1602,
+      "round3": 790,
+      "uid": 103516442
+    },
+    {
+      "lmeScore": 3455,
+      "name": "\u795eSterben\u6b7b",
+      "round1": 1366,
+      "round2": 1194,
+      "round3": 632,
+      "uid": 87244358
+    },
+    {
+      "lmeScore": 3424,
+      "name": "RABBIT5",
+      "round1": 1238,
+      "round2": 0,
+      "round3": 606,
+      "uid": 29321884
+    },
+    {
+      "lmeScore": 3325,
+      "name": "Cunner88",
+      "round1": 1342,
+      "round2": 0,
+      "round3": 687,
+      "uid": 80972473
+    },
+    {
+      "lmeScore": 3279,
+      "name": "pumpenjoe",
+      "round1": 1442,
+      "round2": 1466,
+      "round3": 727,
+      "uid": 108546985
+    },
+    {
+      "lmeScore": 3218,
+      "name": "Scoundrel536",
+      "round1": 1254,
+      "round2": 1178,
+      "round3": 591,
+      "uid": 100876140
+    },
+    {
+      "lmeScore": 3195,
+      "name": "NeonCBV",
+      "round1": 0,
+      "round2": 0,
+      "round3": 0,
+      "uid": 72894129
+    },
+    {
+      "lmeScore": 3142,
+      "name": "RetinaDNA",
+      "round1": 602,
+      "round2": 0,
+      "round3": 593,
+      "uid": 108860725
+    },
+    {
+      "lmeScore": 3118,
+      "name": "SngphO",
+      "round1": 553,
+      "round2": 1054,
+      "round3": 551,
+      "uid": 87954282
+    },
+    {
+      "lmeScore": 3023,
+      "name": "Toddlerr",
+      "round1": 1042,
+      "round2": 1112,
+      "round3": 563,
+      "uid": 35869301
+    },
+    {
+      "lmeScore": 2943,
+      "name": "\u76feHeathcliff\u5263",
+      "round1": 1016,
+      "round2": 1000,
+      "round3": 516,
+      "uid": 64676255
+    },
+    {
+      "lmeScore": 2940,
+      "name": "RexPanda",
+      "round1": 0,
+      "round2": 954,
+      "round3": 503,
+      "uid": 61865023
+    },
+    {
+      "lmeScore": 2921,
+      "name": "PastalaVista",
+      "round1": 505,
+      "round2": 506,
+      "round3": 508,
+      "uid": 75174428
+    },
+    {
+      "lmeScore": 2916,
+      "name": "Player 66607264",
+      "round1": 1042,
+      "round2": 1018,
+      "round3": 528,
+      "uid": 66607264
+    },
+    {
+      "lmeScore": 2904,
+      "name": "Gritchen",
+      "round1": 1016,
+      "round2": 1026,
+      "round3": 536,
+      "uid": 30658936
+    },
+    {
+      "lmeScore": 2888,
+      "name": "p88203044",
+      "round1": 916,
+      "round2": 457,
+      "round3": 508,
+      "uid": 88203044
+    },
+    {
+      "lmeScore": 2880,
+      "name": "BobBobberson",
+      "round1": 1008,
+      "round2": 988,
+      "round3": 507,
+      "uid": 26277677
+    },
+    {
+      "lmeScore": 2850,
+      "name": "samwise08",
+      "round1": 0,
+      "round2": 922,
+      "round3": 484,
+      "uid": 51071110
+    },
+    {
+      "lmeScore": 2847,
+      "name": "FlyingDutchy",
+      "round1": 0,
+      "round2": 512,
+      "round3": 0,
+      "uid": 59566866
+    },
+    {
+      "lmeScore": 2827,
+      "name": "Apathy_",
+      "round1": 490,
+      "round2": 952,
+      "round3": 503,
+      "uid": 113690788
+    },
+    {
+      "lmeScore": 2803,
+      "name": "theLP",
+      "round1": 0,
+      "round2": 1002,
+      "round3": 515,
+      "uid": 79510960
+    },
+    {
+      "lmeScore": 2790,
+      "name": "groggen",
+      "round1": 1016,
+      "round2": 1010,
+      "round3": 510,
+      "uid": 83861839
+    },
+    {
+      "lmeScore": 2768,
+      "name": "HakiLuffy",
+      "round1": 910,
+      "round2": 882,
+      "round3": 479,
+      "uid": 10754439
+    },
+    {
+      "lmeScore": 2694,
+      "name": "VictorMolusco",
+      "round1": 950,
+      "round2": 0,
+      "round3": 501,
+      "uid": 112772047
+    },
+    {
+      "lmeScore": 2595,
+      "name": "silverxz",
+      "round1": 466,
+      "round2": 866,
+      "round3": 406,
+      "uid": 27113479
+    },
+    {
+      "lmeScore": 2540,
+      "name": "Cheeselife",
+      "round1": 0,
+      "round2": 0,
+      "round3": 0,
+      "uid": 29904762
+    },
+    {
+      "lmeScore": 2525,
+      "name": "gubrax",
+      "round1": 824,
+      "round2": 790,
+      "round3": 0,
+      "uid": 106162623
+    },
+    {
+      "lmeScore": 2514,
+      "name": "BlackFlamE",
+      "round1": 986,
+      "round2": 922,
+      "round3": 479,
+      "uid": 70603922
+    },
+    {
+      "lmeScore": 2370,
+      "name": "Player 80018314",
+      "round1": 826,
+      "round2": 388,
+      "round3": 403,
+      "uid": 80018314
+    },
+    {
+      "lmeScore": 2320,
+      "name": "Belthazar",
+      "round1": 407,
+      "round2": 786,
+      "round3": 407,
+      "uid": 36484758
+    },
+    {
+      "lmeScore": 0,
+      "name": "faxnem",
+      "round1": 437,
+      "round2": 832,
+      "round3": 440,
+      "uid": 11463573
+    },
+    {
+      "lmeScore": 0,
+      "name": "MadameMischief",
+      "round1": 0,
+      "round2": 0,
+      "round3": 0,
+      "uid": 41742773
+    },
+    {
+      "lmeScore": 0,
+      "name": "Rzzza",
+      "round1": 0,
+      "round2": 0,
+      "round3": 0,
+      "uid": 71028860
+    },
+    {
+      "lmeScore": 0,
+      "name": "EMBALOCO",
+      "round1": 0,
+      "round2": 0,
+      "round3": 0,
+      "uid": 89511116
+    },
+    {
+      "lmeScore": 0,
+      "name": "SterbyTools",
+      "round1": 0,
+      "round2": 0,
+      "round3": 0,
+      "uid": 115742768
+    }
+  ],
+  "warnings": []
+}
