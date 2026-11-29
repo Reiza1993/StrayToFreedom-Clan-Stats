@@ -242,14 +242,14 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-11-29T12:51:55.889205+11:00",
-    "total": 89100,
+    "updatedAt": "2026-11-29T13:52:03.441981+11:00",
+    "total": 90200,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 6800
+        "score": 7100
       },
       {
         "uid": 36484758,
@@ -300,20 +300,20 @@
         "score": 3600
       },
       {
+        "uid": 26277677,
+        "name": "BobBobberson",
+        "rank": 10,
+        "score": 3600
+      },
+      {
         "uid": 88203044,
         "name": "p88203044",
-        "rank": 10,
+        "rank": 11,
         "score": 3200
       },
       {
         "uid": 113690788,
         "name": "Apathy_",
-        "rank": 11,
-        "score": 3200
-      },
-      {
-        "uid": 26277677,
-        "name": "BobBobberson",
         "rank": 12,
         "score": 3200
       },
@@ -390,14 +390,14 @@
         "score": 1600
       },
       {
-        "uid": 27113479,
-        "name": "silverxz",
-        "rank": 25,
-        "score": 1200
-      },
-      {
         "uid": 61865023,
         "name": "RexPanda",
+        "rank": 25,
+        "score": 1600
+      },
+      {
+        "uid": 27113479,
+        "name": "silverxz",
         "rank": 26,
         "score": 1200
       },
