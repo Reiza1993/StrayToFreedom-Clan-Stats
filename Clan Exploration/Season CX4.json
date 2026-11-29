@@ -242,14 +242,14 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-11-29T21:39:21.713811+11:00",
-    "total": 95700,
+    "updatedAt": "2026-11-29T22:39:29.336461+11:00",
+    "total": 96600,
     "members": [
       {
         "uid": 36484758,
         "name": "Belthazar",
         "rank": 1,
-        "score": 7600
+        "score": 7700
       },
       {
         "uid": 29321884,
@@ -273,7 +273,7 @@
         "uid": 10754439,
         "name": "HakiLuffy",
         "rank": 5,
-        "score": 5600
+        "score": 6000
       },
       {
         "uid": 80018314,
@@ -432,26 +432,26 @@
         "score": 400
       },
       {
+        "uid": 35869301,
+        "name": "Toddlerr",
+        "rank": 32,
+        "score": 400
+      },
+      {
         "uid": 71028860,
         "name": "Rzzza",
-        "rank": 32,
+        "rank": 33,
         "score": 0
       },
       {
         "uid": 41742773,
         "name": "MadameMischief",
-        "rank": 33,
+        "rank": 34,
         "score": 0
       },
       {
         "uid": 115742768,
         "name": "SterbyTools",
-        "rank": 34,
-        "score": 0
-      },
-      {
-        "uid": 35869301,
-        "name": "Toddlerr",
         "rank": 35,
         "score": 0
       },
