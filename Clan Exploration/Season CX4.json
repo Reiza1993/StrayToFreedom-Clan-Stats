@@ -242,8 +242,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-11-30T02:06:12.250225+11:00",
-    "total": 99500,
+    "updatedAt": "2026-11-30T03:06:19.487354+11:00",
+    "total": 100600,
     "members": [
       {
         "uid": 36484758,
@@ -261,19 +261,19 @@
         "uid": 66607264,
         "name": null,
         "rank": 3,
-        "score": 6600
-      },
-      {
-        "uid": 103516442,
-        "name": "DAYO-P",
-        "rank": 4,
-        "score": 6200
+        "score": 7000
       },
       {
         "uid": 10754439,
         "name": "HakiLuffy",
+        "rank": 4,
+        "score": 6300
+      },
+      {
+        "uid": 103516442,
+        "name": "DAYO-P",
         "rank": 5,
-        "score": 6000
+        "score": 6200
       },
       {
         "uid": 80018314,
@@ -318,32 +318,32 @@
         "score": 3200
       },
       {
+        "uid": 70603922,
+        "name": "BlackFlamE",
+        "rank": 13,
+        "score": 3200
+      },
+      {
         "uid": 83339881,
         "name": "Fl3xas",
-        "rank": 13,
+        "rank": 14,
         "score": 2900
       },
       {
         "uid": 100876140,
         "name": "Scoundrel536",
-        "rank": 14,
+        "rank": 15,
         "score": 2800
       },
       {
         "uid": 83861839,
         "name": "groggen",
-        "rank": 15,
+        "rank": 16,
         "score": 2800
       },
       {
         "uid": 30658936,
         "name": "Gritchen",
-        "rank": 16,
-        "score": 2800
-      },
-      {
-        "uid": 70603922,
-        "name": "BlackFlamE",
         "rank": 17,
         "score": 2800
       },
