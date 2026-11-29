@@ -3,10 +3,10 @@
   "startAt": "2026-11-24T03:00:00+11:00",
   "endAt": "2026-12-08T02:59:59+11:00",
   "max": 1200,
-  "total": 1181,
+  "total": 1190,
   "nodesDone": 39,
   "nodes": 40,
-  "updatedAt": "2026-11-29T18:58:30.711314+11:00",
+  "updatedAt": "2026-11-29T23:30:08.724708+11:00",
   "members": [
     {
       "uid": 29904762,
@@ -21,50 +21,50 @@
       "rank": 2
     },
     {
+      "uid": 80018314,
+      "name": "Player 80018314",
+      "points": 47,
+      "rank": 3
+    },
+    {
       "uid": 60687252,
       "name": "һan",
       "points": 45,
-      "rank": 3
+      "rank": 4
     },
     {
       "uid": 87244358,
       "name": "神Sterben死",
       "points": 45,
-      "rank": 4
+      "rank": 5
     },
     {
       "uid": 64676255,
       "name": "盾Heathcliff剣",
       "points": 43,
-      "rank": 5
+      "rank": 6
     },
     {
       "uid": 106162623,
       "name": "gubrax",
       "points": 42,
-      "rank": 7
+      "rank": 8
     },
     {
       "uid": 112772047,
       "name": "VictorMolusco",
       "points": 42,
-      "rank": 6
+      "rank": 7
     },
     {
       "uid": 115742768,
       "name": "SterbyTools",
       "points": 40,
-      "rank": 8
+      "rank": 9
     },
     {
       "uid": 80972473,
       "name": "Cunner88",
-      "points": 38,
-      "rank": 9
-    },
-    {
-      "uid": 80018314,
-      "name": "Player 80018314",
       "points": 38,
       "rank": 10
     },
@@ -305,6 +305,10 @@
     {
       "at": "2026-11-29T08:46:22.491830+11:00",
       "total": 1181
+    },
+    {
+      "at": "2026-11-29T23:30:08.724708+11:00",
+      "total": 1190
     }
   ],
   "rankingBehind": 0,
