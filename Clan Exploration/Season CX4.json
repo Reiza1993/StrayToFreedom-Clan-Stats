@@ -242,18 +242,18 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-11-30T03:06:19.487354+11:00",
-    "total": 100600,
+    "updatedAt": "2026-11-30T04:06:26.996591+11:00",
+    "total": 101600,
     "members": [
-      {
-        "uid": 36484758,
-        "name": "Belthazar",
-        "rank": 1,
-        "score": 8000
-      },
       {
         "uid": 29321884,
         "name": "RABBIT5",
+        "rank": 1,
+        "score": 8300
+      },
+      {
+        "uid": 36484758,
+        "name": "Belthazar",
         "rank": 2,
         "score": 8000
       },
@@ -264,16 +264,16 @@
         "score": 7000
       },
       {
-        "uid": 10754439,
-        "name": "HakiLuffy",
-        "rank": 4,
-        "score": 6300
-      },
-      {
         "uid": 103516442,
         "name": "DAYO-P",
+        "rank": 4,
+        "score": 6400
+      },
+      {
+        "uid": 10754439,
+        "name": "HakiLuffy",
         "rank": 5,
-        "score": 6200
+        "score": 6300
       },
       {
         "uid": 80018314,
@@ -285,7 +285,7 @@
         "uid": 18115624,
         "name": "Oopsie-Daisy",
         "rank": 7,
-        "score": 4800
+        "score": 4900
       },
       {
         "uid": 80972473,
@@ -324,32 +324,32 @@
         "score": 3200
       },
       {
+        "uid": 64676255,
+        "name": "盾Heathcliff剣",
+        "rank": 14,
+        "score": 3200
+      },
+      {
         "uid": 83339881,
         "name": "Fl3xas",
-        "rank": 14,
+        "rank": 15,
         "score": 2900
       },
       {
         "uid": 100876140,
         "name": "Scoundrel536",
-        "rank": 15,
+        "rank": 16,
         "score": 2800
       },
       {
         "uid": 83861839,
         "name": "groggen",
-        "rank": 16,
+        "rank": 17,
         "score": 2800
       },
       {
         "uid": 30658936,
         "name": "Gritchen",
-        "rank": 17,
-        "score": 2800
-      },
-      {
-        "uid": 64676255,
-        "name": "盾Heathcliff剣",
         "rank": 18,
         "score": 2800
       },
