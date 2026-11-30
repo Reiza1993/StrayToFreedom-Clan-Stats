@@ -242,26 +242,26 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-11-30T17:08:07.803399+11:00",
-    "total": 111600,
+    "updatedAt": "2026-11-30T18:08:14.641914+11:00",
+    "total": 113000,
     "members": [
-      {
-        "uid": 36484758,
-        "name": "Belthazar",
-        "rank": 1,
-        "score": 9600
-      },
       {
         "uid": 29321884,
         "name": "RABBIT5",
+        "rank": 1,
+        "score": 9700
+      },
+      {
+        "uid": 36484758,
+        "name": "Belthazar",
         "rank": 2,
-        "score": 9500
+        "score": 9600
       },
       {
         "uid": 66607264,
         "name": null,
         "rank": 3,
-        "score": 7800
+        "score": 8200
       },
       {
         "uid": 103516442,
@@ -273,7 +273,7 @@
         "uid": 10754439,
         "name": "HakiLuffy",
         "rank": 5,
-        "score": 6700
+        "score": 7100
       },
       {
         "uid": 18115624,
@@ -363,7 +363,7 @@
         "uid": 87244358,
         "name": "神Sterben死",
         "rank": 20,
-        "score": 2400
+        "score": 2800
       },
       {
         "uid": 51071110,
