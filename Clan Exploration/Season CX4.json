@@ -242,20 +242,20 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-11-30T21:08:39.614884+11:00",
-    "total": 114600,
+    "updatedAt": "2026-11-30T22:08:47.937141+11:00",
+    "total": 116100,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 9900
+        "score": 10000
       },
       {
         "uid": 36484758,
         "name": "Belthazar",
         "rank": 2,
-        "score": 9600
+        "score": 10000
       },
       {
         "uid": 66607264,
@@ -267,13 +267,13 @@
         "uid": 103516442,
         "name": "DAYO-P",
         "rank": 4,
-        "score": 7600
+        "score": 7800
       },
       {
         "uid": 10754439,
         "name": "HakiLuffy",
         "rank": 5,
-        "score": 7100
+        "score": 7500
       },
       {
         "uid": 18115624,
@@ -414,26 +414,26 @@
         "score": 800
       },
       {
+        "uid": 35869301,
+        "name": "Toddlerr",
+        "rank": 29,
+        "score": 800
+      },
+      {
         "uid": 108546985,
         "name": "pumpenjoe",
-        "rank": 29,
+        "rank": 30,
         "score": 400
       },
       {
         "uid": 87954282,
         "name": "SngphO",
-        "rank": 30,
+        "rank": 31,
         "score": 400
       },
       {
         "uid": 40001195,
         "name": "Ӂ-ShhImB☆tm☆n",
-        "rank": 31,
-        "score": 400
-      },
-      {
-        "uid": 35869301,
-        "name": "Toddlerr",
         "rank": 32,
         "score": 400
       },
