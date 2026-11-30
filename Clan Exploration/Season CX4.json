@@ -242,8 +242,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-01T07:09:58.665341+11:00",
-    "total": 123200,
+    "updatedAt": "2026-12-01T08:10:06.009670+11:00",
+    "total": 124000,
     "members": [
       {
         "uid": 29321884,
@@ -255,13 +255,13 @@
         "uid": 36484758,
         "name": "Belthazar",
         "rank": 2,
-        "score": 10000
+        "score": 10400
       },
       {
         "uid": 66607264,
         "name": null,
         "rank": 3,
-        "score": 9100
+        "score": 9200
       },
       {
         "uid": 103516442,
@@ -279,7 +279,7 @@
         "uid": 18115624,
         "name": "Oopsie-Daisy",
         "rank": 6,
-        "score": 6600
+        "score": 6900
       },
       {
         "uid": 80018314,
@@ -482,8 +482,8 @@
     ]
   },
   "cxBoss": {
-    "updatedAt": "2026-11-30T15:07:54.680835+11:00",
-    "total": 25538,
+    "updatedAt": "2026-12-01T08:10:06.009670+11:00",
+    "total": 25930,
     "members": [
       {
         "uid": 83339881,
@@ -678,44 +678,44 @@
         "score": 711
       },
       {
+        "uid": 18115624,
+        "name": "Oopsie-Daisy",
+        "rank": 33,
+        "score": 392
+      },
+      {
         "uid": 115742768,
         "name": "SterbyTools",
-        "rank": 33,
+        "rank": 34,
         "score": 14
       },
       {
         "uid": 71028860,
         "name": "Rzzza",
-        "rank": 34,
+        "rank": 35,
         "score": 0
       },
       {
         "uid": 41742773,
         "name": "Player§23456",
-        "rank": 35,
+        "rank": 36,
         "score": 0
       },
       {
         "uid": 119191315,
         "name": "Gol.D.蒂咪",
-        "rank": 36,
+        "rank": 37,
         "score": 0
       },
       {
         "uid": 72894129,
         "name": "NeonCBV",
-        "rank": 37,
+        "rank": 38,
         "score": 0
       },
       {
         "uid": 29904762,
         "name": "Cheeselife",
-        "rank": 38,
-        "score": 0
-      },
-      {
-        "uid": 18115624,
-        "name": "Oopsie-Daisy",
         "rank": 39,
         "score": 0
       }
