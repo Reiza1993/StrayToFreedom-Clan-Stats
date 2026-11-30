@@ -242,8 +242,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-11-30T20:08:32.154016+11:00",
-    "total": 113400,
+    "updatedAt": "2026-11-30T21:08:39.614884+11:00",
+    "total": 114600,
     "members": [
       {
         "uid": 29321884,
@@ -279,7 +279,7 @@
         "uid": 18115624,
         "name": "Oopsie-Daisy",
         "rank": 6,
-        "score": 5700
+        "score": 6100
       },
       {
         "uid": 80018314,
@@ -312,32 +312,32 @@
         "score": 3600
       },
       {
+        "uid": 59566866,
+        "name": "FlyingDutchy",
+        "rank": 12,
+        "score": 3300
+      },
+      {
         "uid": 88203044,
         "name": "p88203044",
-        "rank": 12,
+        "rank": 13,
         "score": 3200
       },
       {
         "uid": 113690788,
         "name": "Apathy_",
-        "rank": 13,
+        "rank": 14,
         "score": 3200
       },
       {
         "uid": 70603922,
         "name": "BlackFlamE",
-        "rank": 14,
+        "rank": 15,
         "score": 3200
       },
       {
         "uid": 83339881,
         "name": "Fl3xas",
-        "rank": 15,
-        "score": 2900
-      },
-      {
-        "uid": 59566866,
-        "name": "FlyingDutchy",
         "rank": 16,
         "score": 2900
       },
@@ -378,20 +378,20 @@
         "score": 2400
       },
       {
+        "uid": 79510960,
+        "name": "theLP",
+        "rank": 23,
+        "score": 2400
+      },
+      {
         "uid": 60687252,
         "name": "һan",
-        "rank": 23,
+        "rank": 24,
         "score": 2200
       },
       {
         "uid": 108860725,
         "name": "RetinaDNA",
-        "rank": 24,
-        "score": 2000
-      },
-      {
-        "uid": 79510960,
-        "name": "theLP",
         "rank": 25,
         "score": 2000
       },
