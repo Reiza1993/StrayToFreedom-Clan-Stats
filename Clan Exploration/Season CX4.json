@@ -242,8 +242,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-01T04:09:35.760181+11:00",
-    "total": 119900,
+    "updatedAt": "2026-12-01T05:09:43.689398+11:00",
+    "total": 121300,
     "members": [
       {
         "uid": 29321884,
@@ -261,7 +261,7 @@
         "uid": 66607264,
         "name": null,
         "rank": 3,
-        "score": 8600
+        "score": 8800
       },
       {
         "uid": 103516442,
@@ -309,13 +309,13 @@
         "uid": 64676255,
         "name": "盾Heathcliff剣",
         "rank": 11,
-        "score": 3600
+        "score": 4000
       },
       {
         "uid": 59566866,
         "name": "FlyingDutchy",
         "rank": 12,
-        "score": 3300
+        "score": 3700
       },
       {
         "uid": 88203044,
@@ -366,20 +366,20 @@
         "score": 2800
       },
       {
+        "uid": 79510960,
+        "name": "theLP",
+        "rank": 21,
+        "score": 2800
+      },
+      {
         "uid": 51071110,
         "name": "samwise08",
-        "rank": 21,
+        "rank": 22,
         "score": 2400
       },
       {
         "uid": 61865023,
         "name": "RexPanda",
-        "rank": 22,
-        "score": 2400
-      },
-      {
-        "uid": 79510960,
-        "name": "theLP",
         "rank": 23,
         "score": 2400
       },
