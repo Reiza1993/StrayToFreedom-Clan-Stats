@@ -242,8 +242,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-01T22:53:54.988424+11:00",
-    "total": 132000,
+    "updatedAt": "2026-12-02T00:54:08.807293+11:00",
+    "total": 133100,
     "members": [
       {
         "uid": 29321884,
@@ -255,13 +255,13 @@
         "uid": 36484758,
         "name": "Belthazar",
         "rank": 2,
-        "score": 11800
+        "score": 12000
       },
       {
         "uid": 66607264,
         "name": null,
         "rank": 3,
-        "score": 9900
+        "score": 10300
       },
       {
         "uid": 103516442,
@@ -279,7 +279,7 @@
         "uid": 18115624,
         "name": "Oopsie-Daisy",
         "rank": 6,
-        "score": 7300
+        "score": 7400
       },
       {
         "uid": 112772047,
@@ -309,7 +309,7 @@
         "uid": 64676255,
         "name": "盾Heathcliff剣",
         "rank": 11,
-        "score": 4000
+        "score": 4400
       },
       {
         "uid": 59566866,
