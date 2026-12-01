@@ -242,8 +242,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-02T03:54:32.468770+11:00",
-    "total": 135600,
+    "updatedAt": "2026-12-02T05:54:45.669792+11:00",
+    "total": 136100,
     "members": [
       {
         "uid": 29321884,
@@ -279,7 +279,7 @@
         "uid": 18115624,
         "name": "Oopsie-Daisy",
         "rank": 6,
-        "score": 7700
+        "score": 7800
       },
       {
         "uid": 112772047,
@@ -300,14 +300,14 @@
         "score": 5700
       },
       {
-        "uid": 80972473,
-        "name": "Cunner88",
-        "rank": 10,
-        "score": 4400
-      },
-      {
         "uid": 64676255,
         "name": "盾Heathcliff剣",
+        "rank": 10,
+        "score": 4800
+      },
+      {
+        "uid": 80972473,
+        "name": "Cunner88",
         "rank": 11,
         "score": 4400
       },
