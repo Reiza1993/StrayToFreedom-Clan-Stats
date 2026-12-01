@@ -1,4 +1,4 @@
-const CACHE_NAME = 'freedom-protocol-v32';
+const CACHE_NAME = 'freedom-protocol-v33';
 
 const STATIC_ASSETS = [
     './',

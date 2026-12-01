@@ -1169,6 +1169,8 @@
                     // (the true total can be a little higher): shown "169+".
                     awakeningCores: core.awakeningCores ?? null,
                     prevAwakeningCores: prevCore ? (prevCore.awakeningCores ?? null) : null,
+                    // Xeno Pet assist slots unlocked (0-6) - SterbyToolsGo; null if absent.
+                    xenoAssists: core.xenoAssists ?? null,
                     prevRelicCores:     prevCore ? (prevCore.relicCores     ?? 0) : null,
                     prevTransmuteCores: prevCore ? (prevCore.transmuteCores ?? 0) : null,
                     prevResonanceChips: prevCore ? (prevCore.chipsCount ?? 0) : null,
@@ -1246,6 +1248,7 @@
                 { value: 'resonance', key: 'ctrl.sort_resonance' },
                 { value: 'techResonance', key: 'ctrl.sort_tech_resonance' },
                 { value: 'awakening', key: 'ctrl.sort_awakening' },
+                { value: 'xeno',      key: 'ctrl.sort_xeno' },
                 { value: 'name',      key: 'ctrl.sort_name' },
                 { value: 'role',      key: 'ctrl.sort_role' }
             ],
@@ -2888,7 +2891,7 @@
             if (currentSubTab === 'stats') {
                 tr.innerHTML = `
                     <th data-i18n="table.col.rank">#</th>
-                    <th data-i18n="table.col.player_name">Player Name</th>${statsHeaderCells()}`;
+                    <th data-i18n="table.col.player_name">Player Name</th>${statsHeaderCells(true)}`;
             } else if (currentSubTab === 'lme') {
                 tr.innerHTML = `
                     <th data-i18n="table.col.rank">#</th>
@@ -2945,6 +2948,7 @@
                     <td class="cores-cell" style="color:#4fc3f7;">${player.awakeningCores === null ? '—' : player.awakeningCores.toLocaleString() + '+'}
                         <span style="font-size:10px;display:block;">${player.awakeningCores === null || player.prevAwakeningCores === null ? '' : formatGainHTML(player.awakeningCores - player.prevAwakeningCores)}</span>
                     </td>
+                    ${xenoCell(player.xenoAssists)}
                     <td style="text-align:center;font-weight:600;color:#e7ecfa;">${formatNumber(player.atk)}
                         <span style="font-size:10px;display:block;">${formatGainHTML(atkGain, true)}</span>
                     </td>`;
@@ -3041,6 +3045,9 @@
                     break;
                 case 'awakening':
                     filteredData.sort((a, b) => (b.awakeningCores ?? -1) - (a.awakeningCores ?? -1));
+                    break;
+                case 'xeno':
+                    filteredData.sort((a, b) => (b.xenoAssists ?? -1) - (a.xenoAssists ?? -1) || b.atk - a.atk);
                     break;
                 case 'attack':
                     filteredData.sort((a, b) => b.atk - a.atk);
