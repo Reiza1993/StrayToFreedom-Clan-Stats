@@ -6,7 +6,7 @@
   "total": 1200,
   "nodesDone": 40,
   "nodes": 40,
-  "updatedAt": "2026-12-01T20:18:39.575828+11:00",
+  "updatedAt": "2026-12-01T22:18:41.601410+11:00",
   "members": [
     {
       "uid": 29904762,
@@ -19,12 +19,6 @@
       "name": "DAYO-P",
       "points": 58,
       "rank": 2
-    },
-    {
-      "uid": 80018314,
-      "name": "Player 80018314",
-      "points": 47,
-      "rank": 3
     },
     {
       "uid": 60687252,
@@ -233,6 +227,10 @@
       "name": "Player 42702947"
     },
     {
+      "uid": "80018314",
+      "name": "Player 80018314"
+    },
+    {
       "uid": "41742773",
       "name": "Player§23456"
     },
@@ -323,8 +321,8 @@
       "total": 1200
     }
   ],
-  "rankingBehind": 0,
+  "rankingBehind": 47,
   "leftPoints": 0,
-  "gapSince": null,
-  "gapValue": 0
+  "gapSince": "2026-12-01T22:18:41.601410+11:00",
+  "gapValue": 47
 }
