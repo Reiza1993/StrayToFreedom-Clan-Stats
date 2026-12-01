@@ -2768,7 +2768,7 @@
                             <table>
                                 <thead><tr>
                                     <th data-i18n="table.col.rank">#</th>
-                                    <th data-i18n="table.col.player_name">Player Name</th>${statsHeaderCells()}
+                                    <th data-i18n="table.col.player_name">Player Name</th>${statsHeaderCells(true)}
                                 </tr></thead>
                                 <tbody></tbody>
                             </table>
@@ -2801,6 +2801,7 @@
                     <td class="cores-cell">${num(m.chipsCount)}</td>
                     <td class="cores-cell" style="color:#8bc34a;">${m.techResonance === null || m.techResonance === undefined ? '—' : formatNumber(m.techResonance)}</td>
                     <td class="cores-cell" style="color:#4fc3f7;">${m.awakeningCores === null || m.awakeningCores === undefined ? '—' : m.awakeningCores.toLocaleString() + '+'}</td>
+                    ${xenoCell(m.xenoAssists)}
                     <td style="text-align:center;font-weight:600;color:#e7ecfa;">${formatNumber(m.atk || 0)}</td>
                 </tr>`).join('');
                 card._resync = attachStickyHead(head, wrap);
@@ -2860,13 +2861,25 @@
 
         // Stats columns (# and Player Name excluded) - shared by the main
         // player table and the Lunar Details player tables.
-        function statsHeaderCells() {
+        // Xeno Pet assist slots unlocked (max 6) - Lunar Details player tables.
+        const XENO_ASSIST_MAX = 6;
+        function xenoHeaderCell() {
+            return `<th title="Xeno Pet assist slots unlocked"><img src="${ICON_BASE}Xeno%20Core.png" alt="Xeno Assists" style="width:20px;height:20px;vertical-align:middle;" onerror="this.style.display='none';this.nextElementSibling.style.display='inline'"><span style="display:none;">Xeno</span></th>`;
+        }
+        function xenoCell(n) {
+            if (n === null || n === undefined) return '<td class="cores-cell" style="color:#7a85a8;">—</td>';
+            return n >= XENO_ASSIST_MAX
+                ? `<td class="cores-cell" style="color:#68d391;font-weight:700;white-space:nowrap;">✓ ${n}/${XENO_ASSIST_MAX}</td>`
+                : `<td class="cores-cell" style="color:#7a85a8;white-space:nowrap;">✗ ${n}/${XENO_ASSIST_MAX}</td>`;
+        }
+
+        function statsHeaderCells(withXeno = false) {
             return `
                     <th><img src="${ICON_BASE}Relic%20Cores.png" alt="Relic Cores" style="width:20px;height:20px;vertical-align:middle;" onerror="this.style.display='none';this.nextElementSibling.style.display='inline'"><span style="display:none;" data-i18n="table.col.relic_cores">Relic Cores</span></th>
                     <th><img src="${ICON_BASE}TransmutaCore.png" alt="Transmute Cores" style="width:20px;height:20px;vertical-align:middle;" onerror="this.style.display='none';this.nextElementSibling.style.display='inline'"><span style="display:none;" data-i18n="table.col.transmute_cores">Transmute Cores</span></th>
                     <th><img src="${ICON_BASE}Resonance%20Chips.png" alt="Resonance Chips" style="width:20px;height:20px;vertical-align:middle;" onerror="this.style.display='none';this.nextElementSibling.style.display='inline'"><span style="display:none;" data-i18n="table.col.resonance_chips">Resonance Chips</span></th>
                     <th title="Tech Resonance"><span style="color:#8bc34a;font-size:16px;">⚡</span></th>
-                    <th title="Awakening Cores"><img src="${ICON_BASE}Awakening%20Core.png" alt="Awakening Cores" style="width:20px;height:20px;vertical-align:middle;" onerror="this.style.display='none';this.nextElementSibling.style.display='inline'"><span style="display:none;">Awakening</span></th>
+                    <th title="Awakening Cores"><img src="${ICON_BASE}Awakening%20Core.png" alt="Awakening Cores" style="width:20px;height:20px;vertical-align:middle;" onerror="this.style.display='none';this.nextElementSibling.style.display='inline'"><span style="display:none;">Awakening</span></th>${withXeno ? xenoHeaderCell() : ''}
                     <th><img src="${ICON_BASE}ATK.png" alt="ATK" style="width:20px;height:20px;vertical-align:middle;" onerror="this.style.display='none';this.nextElementSibling.style.display='inline'"><span style="display:none;" data-i18n="table.col.atk">ATK</span></th>`;
         }
 
