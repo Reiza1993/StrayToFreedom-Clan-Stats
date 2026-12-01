@@ -242,8 +242,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-02T02:54:23.899985+11:00",
-    "total": 134200,
+    "updatedAt": "2026-12-02T03:54:32.468770+11:00",
+    "total": 135600,
     "members": [
       {
         "uid": 29321884,
@@ -267,25 +267,25 @@
         "uid": 103516442,
         "name": "DAYO-P",
         "rank": 4,
-        "score": 9400
+        "score": 9600
       },
       {
         "uid": 10754439,
         "name": "HakiLuffy",
         "rank": 5,
-        "score": 9400
+        "score": 9500
       },
       {
         "uid": 18115624,
         "name": "Oopsie-Daisy",
         "rank": 6,
-        "score": 7400
+        "score": 7700
       },
       {
         "uid": 112772047,
         "name": "VictorMolusco",
         "rank": 7,
-        "score": 6800
+        "score": 7200
       },
       {
         "uid": 80018314,
@@ -315,7 +315,7 @@
         "uid": 59566866,
         "name": "FlyingDutchy",
         "rank": 12,
-        "score": 3700
+        "score": 4100
       },
       {
         "uid": 70603922,
