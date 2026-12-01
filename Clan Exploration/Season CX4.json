@@ -242,14 +242,14 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-01T11:52:32.247496+11:00",
-    "total": 125900,
+    "updatedAt": "2026-12-01T12:52:43.181030+11:00",
+    "total": 126300,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 10800
+        "score": 11200
       },
       {
         "uid": 36484758,
@@ -474,15 +474,21 @@
         "score": 0
       },
       {
+        "uid": 42702947,
+        "name": null,
+        "rank": 39,
+        "score": 0
+      },
+      {
         "uid": 29904762,
         "name": "Cheeselife",
-        "rank": 39,
+        "rank": 40,
         "score": 0
       }
     ]
   },
   "cxBoss": {
-    "updatedAt": "2026-12-01T08:10:06.009670+11:00",
+    "updatedAt": "2026-12-01T12:52:43.181030+11:00",
     "total": 25930,
     "members": [
       {
@@ -708,15 +714,21 @@
         "score": 0
       },
       {
+        "uid": 42702947,
+        "name": null,
+        "rank": 38,
+        "score": 0
+      },
+      {
         "uid": 72894129,
         "name": "NeonCBV",
-        "rank": 38,
+        "rank": 39,
         "score": 0
       },
       {
         "uid": 29904762,
         "name": "Cheeselife",
-        "rank": 39,
+        "rank": 40,
         "score": 0
       }
     ]
