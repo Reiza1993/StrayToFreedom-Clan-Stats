@@ -13,14 +13,14 @@ const lunarDetails = {
         "10229": {
             "clanId": 10229,
             "ladder": {
-                "change": -20,
-                "ladderAt": "2026-W48",
-                "lastPlace": 4,
-                "lunarPoints": 1665,
-                "rank": 42,
-                "rankFactor": 0.94,
-                "secretScore": 1565.1,
-                "weeks": 1
+                "change": 10,
+                "ladderAt": "2026-W49",
+                "lastPlace": 2,
+                "lunarPoints": 1675,
+                "rank": 41,
+                "rankFactor": 0.9212,
+                "secretScore": 1533.8,
+                "weeks": 2
             },
             "lunarPoints": 1665,
             "members": {
@@ -437,14 +437,14 @@ const lunarDetails = {
         "15565": {
             "clanId": 15565,
             "ladder": {
-                "change": -10,
-                "ladderAt": "2026-W48",
-                "lastPlace": 3,
-                "lunarPoints": 1635,
-                "rank": 63,
-                "rankFactor": 0.96,
-                "secretScore": 1569.6,
-                "weeks": 1
+                "change": -20,
+                "ladderAt": "2026-W49",
+                "lastPlace": 4,
+                "lunarPoints": 1615,
+                "rank": 89,
+                "rankFactor": 0.9024,
+                "secretScore": 1475.4,
+                "weeks": 2
             },
             "lunarPoints": 1635,
             "members": {
@@ -861,14 +861,14 @@ const lunarDetails = {
         "34857": {
             "clanId": 34857,
             "ladder": {
-                "change": -20,
-                "ladderAt": "2026-W48",
-                "lastPlace": 4,
-                "lunarPoints": 1670,
-                "rank": 40,
-                "rankFactor": 0.94,
-                "secretScore": 1569.8,
-                "weeks": 1
+                "change": 20,
+                "ladderAt": "2026-W49",
+                "lastPlace": 1,
+                "lunarPoints": 1690,
+                "rank": 35,
+                "rankFactor": 1.0,
+                "secretScore": 1670.0,
+                "weeks": 2
             },
             "lunarPoints": 1670,
             "members": {
@@ -1285,14 +1285,14 @@ const lunarDetails = {
         "44262": {
             "clanId": 44262,
             "ladder": {
-                "change": 20,
-                "ladderAt": "2026-W48",
-                "lastPlace": 1,
-                "lunarPoints": 1565,
-                "rank": 140,
-                "rankFactor": 1.0,
-                "secretScore": 1565.0,
-                "weeks": 1
+                "change": -10,
+                "ladderAt": "2026-W49",
+                "lastPlace": 3,
+                "lunarPoints": 1555,
+                "rank": 165,
+                "rankFactor": 0.96,
+                "secretScore": 1502.4,
+                "weeks": 2
             },
             "lunarPoints": 1565,
             "members": {
