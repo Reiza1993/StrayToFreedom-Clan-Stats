@@ -242,8 +242,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-01T12:52:43.181030+11:00",
-    "total": 126300,
+    "updatedAt": "2026-12-01T13:52:52.633160+11:00",
+    "total": 126700,
     "members": [
       {
         "uid": 29321884,
@@ -336,38 +336,38 @@
         "score": 3200
       },
       {
+        "uid": 79510960,
+        "name": "theLP",
+        "rank": 16,
+        "score": 3200
+      },
+      {
         "uid": 83339881,
         "name": "Fl3xas",
-        "rank": 16,
+        "rank": 17,
         "score": 2900
       },
       {
         "uid": 100876140,
         "name": "Scoundrel536",
-        "rank": 17,
+        "rank": 18,
         "score": 2800
       },
       {
         "uid": 83861839,
         "name": "groggen",
-        "rank": 18,
+        "rank": 19,
         "score": 2800
       },
       {
         "uid": 30658936,
         "name": "Gritchen",
-        "rank": 19,
+        "rank": 20,
         "score": 2800
       },
       {
         "uid": 87244358,
         "name": "神Sterben死",
-        "rank": 20,
-        "score": 2800
-      },
-      {
-        "uid": 79510960,
-        "name": "theLP",
         "rank": 21,
         "score": 2800
       },
