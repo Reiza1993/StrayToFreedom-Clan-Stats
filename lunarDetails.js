@@ -1,7 +1,7 @@
 // lunarDetails.js
 // PRO Lunar Details — Prep Day clan scouting (own clan + up to 3 scouted opponents,
 // or manually entered clan ids)
-// Last Updated: 2026-11-26
+// Last Updated: 2026-12-03
 // Keyed by Clan ID (string); each clan's "members" is keyed by account ID (UID).
 // totalAtk/totalRelicCores/totalTransmuteCores/totalChips/totalEe each only
 // count that clan's own top 30 members BY THAT SAME STAT - e.g. totalRelicCores
@@ -10,1277 +10,1320 @@
 // totalEe/eeBestScore is each member's single highest individual Ender's Echo
 // attempt, not a per-day total (see LunarClanMember.ee_best_score).
 const lunarDetails = {
-        "10229": {
-            "clanId": 10229,
-            "ladder": {
-                "change": 10,
-                "ladderAt": "2026-W49",
-                "lastPlace": 2,
-                "lunarPoints": 1675,
-                "rank": 41,
-                "rankFactor": 0.9212,
-                "secretScore": 1533.8,
-                "weeks": 2
-            },
-            "lunarPoints": 1665,
-            "members": {
-                "11726766": {
-                    "atk": 3117045,
-                    "awakeningCores": 141,
-                    "chipsCount": 92,
-                    "eeBestScore": null,
-                    "name": "ƵㆍJonatan",
-                    "relicCores": 179,
-                    "techResonance": 19850,
-                    "transmuteCores": 42
-                },
-                "119394801": {
-                    "atk": 1574967,
-                    "awakeningCores": 20,
-                    "chipsCount": 6,
-                    "eeBestScore": null,
-                    "name": "Ƶ•Lakosti",
-                    "relicCores": 57,
-                    "techResonance": 5240,
-                    "transmuteCores": 2
-                },
-                "123653417": {
-                    "atk": 44756,
-                    "awakeningCores": null,
-                    "chipsCount": 0,
-                    "eeBestScore": null,
-                    "name": "CampoMinado",
-                    "relicCores": 0,
-                    "techResonance": null,
-                    "transmuteCores": 0
-                },
-                "22658790": {
-                    "atk": 2879492,
-                    "awakeningCores": 109,
-                    "chipsCount": 67,
-                    "eeBestScore": null,
-                    "name": "ƵㆍB҉Яüꋊ0",
-                    "relicCores": 189,
-                    "techResonance": 22780,
-                    "transmuteCores": 54
-                },
-                "25640793": {
-                    "atk": 3465594,
-                    "awakeningCores": 145,
-                    "chipsCount": 164,
-                    "eeBestScore": null,
-                    "name": "Ƶ | SrKaioh",
-                    "relicCores": 181,
-                    "techResonance": 28280,
-                    "transmuteCores": 80
-                },
-                "29180674": {
-                    "atk": 2733672,
-                    "awakeningCores": 148,
-                    "chipsCount": 113,
-                    "eeBestScore": null,
-                    "name": "ƵㆍSoulless",
-                    "relicCores": 208,
-                    "techResonance": 25700,
-                    "transmuteCores": 16
-                },
-                "33257478": {
-                    "atk": 3667297,
-                    "awakeningCores": 222,
-                    "chipsCount": 153,
-                    "eeBestScore": null,
-                    "name": "EleKTraVoTƵ",
-                    "relicCores": 298,
-                    "techResonance": 29300,
-                    "transmuteCores": 64
-                },
-                "35377329": {
-                    "atk": 3635516,
-                    "awakeningCores": 201,
-                    "chipsCount": 165,
-                    "eeBestScore": null,
-                    "name": "Ƶ•mahdi",
-                    "relicCores": 253,
-                    "techResonance": 29700,
-                    "transmuteCores": 54
-                },
-                "39660658": {
-                    "atk": 3952647,
-                    "awakeningCores": 231,
-                    "chipsCount": 192,
-                    "eeBestScore": null,
-                    "name": "Clebinho0303",
-                    "relicCores": 311,
-                    "techResonance": 31050,
-                    "transmuteCores": 72
-                },
-                "40460697": {
-                    "atk": 3492803,
-                    "awakeningCores": 150,
-                    "chipsCount": 123,
-                    "eeBestScore": null,
-                    "name": "Ƶ☆$4nTh$☆Ƶ",
-                    "relicCores": 190,
-                    "techResonance": 29430,
-                    "transmuteCores": 72
-                },
-                "47614404": {
-                    "atk": 3261726,
-                    "awakeningCores": 168,
-                    "chipsCount": 192,
-                    "eeBestScore": null,
-                    "name": "Ƶ•TM89",
-                    "relicCores": 190,
-                    "techResonance": 28560,
-                    "transmuteCores": 68
-                },
-                "48317751": {
-                    "atk": 3540821,
-                    "awakeningCores": 193,
-                    "chipsCount": 150,
-                    "eeBestScore": null,
-                    "name": "ƵㅤRobben",
-                    "relicCores": 236,
-                    "techResonance": 27600,
-                    "transmuteCores": 72
-                },
-                "52102683": {
-                    "atk": 3415796,
-                    "awakeningCores": 193,
-                    "chipsCount": 110,
-                    "eeBestScore": null,
-                    "name": "Ƶ•B@NE",
-                    "relicCores": 256,
-                    "techResonance": 24400,
-                    "transmuteCores": 40
-                },
-                "52123821": {
-                    "atk": 2341774,
-                    "awakeningCores": 199,
-                    "chipsCount": 60,
-                    "eeBestScore": null,
-                    "name": "Ƶakk",
-                    "relicCores": 118,
-                    "techResonance": 20640,
-                    "transmuteCores": 20
-                },
-                "52460229": {
-                    "atk": 2499605,
-                    "awakeningCores": 123,
-                    "chipsCount": 116,
-                    "eeBestScore": null,
-                    "name": "Ƶㅤmp",
-                    "relicCores": 168,
-                    "techResonance": 24860,
-                    "transmuteCores": 30
-                },
-                "52752805": {
-                    "atk": 2427025,
-                    "awakeningCores": 120,
-                    "chipsCount": 140,
-                    "eeBestScore": null,
-                    "name": "ƵㆍZØRDΛN",
-                    "relicCores": 153,
-                    "techResonance": 24330,
-                    "transmuteCores": 40
-                },
-                "53248171": {
-                    "atk": 2839251,
-                    "awakeningCores": 155,
-                    "chipsCount": 151,
-                    "eeBestScore": null,
-                    "name": "ƵKobaTeruakiƵ",
-                    "relicCores": 142,
-                    "techResonance": 26260,
-                    "transmuteCores": 72
-                },
-                "54916735": {
-                    "atk": 3386279,
-                    "awakeningCores": 230,
-                    "chipsCount": 113,
-                    "eeBestScore": null,
-                    "name": "QueméRenanSantoƵ",
-                    "relicCores": 257,
-                    "techResonance": 26850,
-                    "transmuteCores": 73
-                },
-                "56328784": {
-                    "atk": 4326169,
-                    "awakeningCores": 217,
-                    "chipsCount": 238,
-                    "eeBestScore": null,
-                    "name": "Ƶ・Bαnkαi",
-                    "relicCores": 333,
-                    "techResonance": 34800,
-                    "transmuteCores": 104
-                },
-                "56520639": {
-                    "atk": 3740829,
-                    "awakeningCores": 230,
-                    "chipsCount": 169,
-                    "eeBestScore": null,
-                    "name": "ƵㆍLindaa:)",
-                    "relicCores": 305,
-                    "techResonance": 33600,
-                    "transmuteCores": 60
-                },
-                "57609990": {
-                    "atk": 3055872,
-                    "awakeningCores": 145,
-                    "chipsCount": 165,
-                    "eeBestScore": null,
-                    "name": "RogérinhoDaRabi",
-                    "relicCores": 182,
-                    "techResonance": 28130,
-                    "transmuteCores": 76
-                },
-                "58364274": {
-                    "atk": 3034158,
-                    "awakeningCores": 125,
-                    "chipsCount": 77,
-                    "eeBestScore": null,
-                    "name": "ƵㅤRabbitㅤƵ",
-                    "relicCores": 148,
-                    "techResonance": 22830,
-                    "transmuteCores": 50
-                },
-                "59076220": {
-                    "atk": 2611771,
-                    "awakeningCores": 158,
-                    "chipsCount": 105,
-                    "eeBestScore": null,
-                    "name": "ƵㆍAllanBlack",
-                    "relicCores": 208,
-                    "techResonance": 28590,
-                    "transmuteCores": 58
-                },
-                "59162455": {
-                    "atk": 3234987,
-                    "awakeningCores": 171,
-                    "chipsCount": 139,
-                    "eeBestScore": null,
-                    "name": "Ƶ ㆍYonƊaimé",
-                    "relicCores": 164,
-                    "techResonance": 27410,
-                    "transmuteCores": 58
-                },
-                "61961216": {
-                    "atk": 2950846,
-                    "awakeningCores": 130,
-                    "chipsCount": 64,
-                    "eeBestScore": null,
-                    "name": "ERICK•Ƶ",
-                    "relicCores": 220,
-                    "techResonance": 19410,
-                    "transmuteCores": 30
-                },
-                "66983925": {
-                    "atk": 2701856,
-                    "awakeningCores": 177,
-                    "chipsCount": 71,
-                    "eeBestScore": null,
-                    "name": "FlameƵ ",
-                    "relicCores": 305,
-                    "techResonance": 23720,
-                    "transmuteCores": 30
-                },
-                "67379369": {
-                    "atk": 2950009,
-                    "awakeningCores": 112,
-                    "chipsCount": 75,
-                    "eeBestScore": null,
-                    "name": "Ƶ•DrakeDonavan",
-                    "relicCores": 150,
-                    "techResonance": 21350,
-                    "transmuteCores": 42
-                },
-                "67463447": {
-                    "atk": 2338587,
-                    "awakeningCores": 80,
-                    "chipsCount": 43,
-                    "eeBestScore": null,
-                    "name": "Bunitaumᵀᴺᵀ",
-                    "relicCores": 138,
-                    "techResonance": 16300,
-                    "transmuteCores": 28
-                },
-                "71753132": {
-                    "atk": 3247120,
-                    "awakeningCores": 171,
-                    "chipsCount": 163,
-                    "eeBestScore": null,
-                    "name": "Ƶ•Ghoruk",
-                    "relicCores": 200,
-                    "techResonance": 29610,
-                    "transmuteCores": 38
-                },
-                "72795139": {
-                    "atk": 3543078,
-                    "awakeningCores": 193,
-                    "chipsCount": 183,
-                    "eeBestScore": null,
-                    "name": "ƵㆍRafa",
-                    "relicCores": 250,
-                    "techResonance": 33630,
-                    "transmuteCores": 80
-                },
-                "73472977": {
-                    "atk": 2392285,
-                    "awakeningCores": 95,
-                    "chipsCount": 52,
-                    "eeBestScore": null,
-                    "name": "ShakugantzGX",
-                    "relicCores": 163,
-                    "techResonance": 13400,
-                    "transmuteCores": 38
-                },
-                "74583223": {
-                    "atk": 3727947,
-                    "awakeningCores": 185,
-                    "chipsCount": 151,
-                    "eeBestScore": null,
-                    "name": "Ƶathroth",
-                    "relicCores": 234,
-                    "techResonance": 27500,
-                    "transmuteCores": 80
-                },
-                "77376513": {
-                    "atk": 3410372,
-                    "awakeningCores": 217,
-                    "chipsCount": 197,
-                    "eeBestScore": null,
-                    "name": "ByMaiKㆍƵㅤ",
-                    "relicCores": 248,
-                    "techResonance": 30960,
-                    "transmuteCores": 34
-                },
-                "77742600": {
-                    "atk": 2798733,
-                    "awakeningCores": 157,
-                    "chipsCount": 150,
-                    "eeBestScore": null,
-                    "name": "BorghiƵㅤ",
-                    "relicCores": 174,
-                    "techResonance": 24850,
-                    "transmuteCores": 72
-                },
-                "78078126": {
-                    "atk": 3469299,
-                    "awakeningCores": 184,
-                    "chipsCount": 113,
-                    "eeBestScore": null,
-                    "name": "ƵㅤGUIXUMAㅤƵ",
-                    "relicCores": 242,
-                    "techResonance": 26390,
-                    "transmuteCores": 54
-                },
-                "78343372": {
-                    "atk": 4041163,
-                    "awakeningCores": 237,
-                    "chipsCount": 152,
-                    "eeBestScore": null,
-                    "name": "Ƶ-Chrono-Ƶ",
-                    "relicCores": 240,
-                    "techResonance": 26500,
-                    "transmuteCores": 80
-                },
-                "78578892": {
-                    "atk": 2896672,
-                    "awakeningCores": 137,
-                    "chipsCount": 100,
-                    "eeBestScore": null,
-                    "name": "Ƶ_€$QU€L€TO",
-                    "relicCores": 174,
-                    "techResonance": 20400,
-                    "transmuteCores": 38
-                },
-                "79919710": {
-                    "atk": 5059673,
-                    "awakeningCores": 277,
-                    "chipsCount": 295,
-                    "eeBestScore": null,
-                    "name": "CloudƵ",
-                    "relicCores": 313,
-                    "techResonance": 30000,
-                    "transmuteCores": 104
-                },
-                "83891931": {
-                    "atk": 2534900,
-                    "awakeningCores": 148,
-                    "chipsCount": 81,
-                    "eeBestScore": null,
-                    "name": "Ƶ•P1",
-                    "relicCores": 181,
-                    "techResonance": 23360,
-                    "transmuteCores": 34
-                },
-                "89091171": {
-                    "atk": 3183052,
-                    "awakeningCores": 151,
-                    "chipsCount": 147,
-                    "eeBestScore": null,
-                    "name": "BABAYAGAƵㅤ",
-                    "relicCores": 190,
-                    "techResonance": 30730,
-                    "transmuteCores": 80
-                }
-            },
-            "name": "Ƶ  Warriors",
-            "totalAtk": 102057918,
-            "totalAwakeningCores": 5531,
-            "totalChips": 4522,
-            "totalEe": null,
-            "totalRelicCores": 6915,
-            "totalTechResonance": 838930,
-            "totalTransmuteCores": 1915
-        },
-        "15565": {
-            "clanId": 15565,
-            "ladder": {
-                "change": -20,
-                "ladderAt": "2026-W49",
-                "lastPlace": 4,
-                "lunarPoints": 1615,
-                "rank": 89,
-                "rankFactor": 0.9024,
-                "secretScore": 1475.4,
-                "weeks": 2
-            },
-            "lunarPoints": 1635,
-            "members": {
-                "101903512": {
-                    "atk": 2763818,
-                    "awakeningCores": 141,
-                    "chipsCount": 124,
-                    "eeBestScore": null,
-                    "name": "_SiêuNhânĐen_",
-                    "relicCores": 226,
-                    "techResonance": 26160,
-                    "transmuteCores": 38
-                },
-                "10787637": {
-                    "atk": 2678098,
-                    "awakeningCores": 157,
-                    "chipsCount": 137,
-                    "eeBestScore": null,
-                    "name": "TTNTT",
-                    "relicCores": 248,
-                    "techResonance": 29690,
-                    "transmuteCores": 13
-                },
-                "118488634": {
-                    "atk": 1174962,
-                    "awakeningCores": 30,
-                    "chipsCount": 6,
-                    "eeBestScore": null,
-                    "name": "フィ_H5N1",
-                    "relicCores": 124,
-                    "techResonance": 6120,
-                    "transmuteCores": 3
-                },
-                "13239501": {
-                    "atk": 2494894,
-                    "awakeningCores": 149,
-                    "chipsCount": 115,
-                    "eeBestScore": null,
-                    "name": "BéBi",
-                    "relicCores": 200,
-                    "techResonance": 24330,
-                    "transmuteCores": 17
-                },
-                "16351546": {
-                    "atk": 2516260,
-                    "awakeningCores": 133,
-                    "chipsCount": 119,
-                    "eeBestScore": null,
-                    "name": "Hooleesheett",
-                    "relicCores": 206,
-                    "techResonance": 25530,
-                    "transmuteCores": 8
-                },
-                "16438264": {
-                    "atk": 2571791,
-                    "awakeningCores": 156,
-                    "chipsCount": 102,
-                    "eeBestScore": null,
-                    "name": "IamYasuo",
-                    "relicCores": 195,
-                    "techResonance": 25230,
-                    "transmuteCores": 11
-                },
-                "17150032": {
-                    "atk": 2777470,
-                    "awakeningCores": 147,
-                    "chipsCount": 80,
-                    "eeBestScore": null,
-                    "name": "TônHoaShen",
-                    "relicCores": 169,
-                    "techResonance": 22820,
-                    "transmuteCores": 44
-                },
-                "17591202": {
-                    "atk": 2945799,
-                    "awakeningCores": 140,
-                    "chipsCount": 67,
-                    "eeBestScore": null,
-                    "name": "GiGaChⓐd",
-                    "relicCores": 220,
-                    "techResonance": 20250,
-                    "transmuteCores": 28
-                },
-                "18401159": {
-                    "atk": 3686366,
-                    "awakeningCores": 216,
-                    "chipsCount": 217,
-                    "eeBestScore": null,
-                    "name": "Sell.Acc.500$",
-                    "relicCores": 245,
-                    "techResonance": 33000,
-                    "transmuteCores": 52
-                },
-                "19321580": {
-                    "atk": 2402655,
-                    "awakeningCores": 125,
-                    "chipsCount": 92,
-                    "eeBestScore": null,
-                    "name": "_SiêuNhânCam_",
-                    "relicCores": 171,
-                    "techResonance": 24660,
-                    "transmuteCores": 30
-                },
-                "19426778": {
-                    "atk": 2654381,
-                    "awakeningCores": 140,
-                    "chipsCount": 108,
-                    "eeBestScore": null,
-                    "name": "ɓɑɖɓσყ",
-                    "relicCores": 207,
-                    "techResonance": 23610,
-                    "transmuteCores": 25
-                },
-                "19426976": {
-                    "atk": 2643162,
-                    "awakeningCores": 231,
-                    "chipsCount": 148,
-                    "eeBestScore": null,
-                    "name": "B҉á҉n҉h҉B҉ao",
-                    "relicCores": 147,
-                    "techResonance": 31800,
-                    "transmuteCores": 0
-                },
-                "20053889": {
-                    "atk": 3447036,
-                    "awakeningCores": 193,
-                    "chipsCount": 165,
-                    "eeBestScore": null,
-                    "name": "DTNズン",
-                    "relicCores": 303,
-                    "techResonance": 26750,
-                    "transmuteCores": 42
-                },
-                "20230362": {
-                    "atk": 3212567,
-                    "awakeningCores": 140,
-                    "chipsCount": 128,
-                    "eeBestScore": null,
-                    "name": "Nekoᵛᴺ",
-                    "relicCores": 213,
-                    "techResonance": 25530,
-                    "transmuteCores": 5
-                },
-                "21099028": {
-                    "atk": 2825453,
-                    "awakeningCores": 176,
-                    "chipsCount": 112,
-                    "eeBestScore": null,
-                    "name": "Carrotㅤㅤㅤㅤ",
-                    "relicCores": 240,
-                    "techResonance": 26670,
-                    "transmuteCores": 50
-                },
-                "21505178": {
-                    "atk": 2307056,
-                    "awakeningCores": 64,
-                    "chipsCount": 42,
-                    "eeBestScore": null,
-                    "name": "VNChicken3",
-                    "relicCores": 190,
-                    "techResonance": 17520,
-                    "transmuteCores": 4
-                },
-                "21735616": {
-                    "atk": 2033604,
-                    "awakeningCores": 117,
-                    "chipsCount": 59,
-                    "eeBestScore": null,
-                    "name": "SuMi",
-                    "relicCores": 182,
-                    "techResonance": 20640,
-                    "transmuteCores": 7
-                },
-                "23748293": {
-                    "atk": 2661800,
-                    "awakeningCores": 148,
-                    "chipsCount": 89,
-                    "eeBestScore": null,
-                    "name": "²ᵏ⁵",
-                    "relicCores": 204,
-                    "techResonance": 21500,
-                    "transmuteCores": 30
-                },
-                "25527317": {
-                    "atk": 2778812,
-                    "awakeningCores": 142,
-                    "chipsCount": 128,
-                    "eeBestScore": null,
-                    "name": "HợpHoanTông",
-                    "relicCores": 220,
-                    "techResonance": 26020,
-                    "transmuteCores": 17
-                },
-                "25878414": {
-                    "atk": 2648372,
-                    "awakeningCores": 149,
-                    "chipsCount": 108,
-                    "eeBestScore": null,
-                    "name": " ღღღ",
-                    "relicCores": 149,
-                    "techResonance": 25150,
-                    "transmuteCores": 10
-                },
-                "26226892": {
-                    "atk": 1434452,
-                    "awakeningCores": 34,
-                    "chipsCount": 11,
-                    "eeBestScore": null,
-                    "name": "__BéHộtLu",
-                    "relicCores": 129,
-                    "techResonance": 7800,
-                    "transmuteCores": 6
-                },
-                "26538017": {
-                    "atk": 2778963,
-                    "awakeningCores": 133,
-                    "chipsCount": 76,
-                    "eeBestScore": null,
-                    "name": "Archie",
-                    "relicCores": 213,
-                    "techResonance": 20370,
-                    "transmuteCores": 30
-                },
-                "27028885": {
-                    "atk": 3531442,
-                    "awakeningCores": 193,
-                    "chipsCount": 185,
-                    "eeBestScore": null,
-                    "name": "Giốngᵛᴺ",
-                    "relicCores": 325,
-                    "techResonance": 34950,
-                    "transmuteCores": 34
-                },
-                "27495434": {
-                    "atk": 2622303,
-                    "awakeningCores": 157,
-                    "chipsCount": 107,
-                    "eeBestScore": null,
-                    "name": "_SiêuNhânBạc_",
-                    "relicCores": 196,
-                    "techResonance": 26660,
-                    "transmuteCores": 38
-                },
-                "28636012": {
-                    "atk": 2699572,
-                    "awakeningCores": 147,
-                    "chipsCount": 51,
-                    "eeBestScore": null,
-                    "name": "Héo",
-                    "relicCores": 171,
-                    "techResonance": 20710,
-                    "transmuteCores": 22
-                },
-                "29110701": {
-                    "atk": 2543513,
-                    "awakeningCores": 148,
-                    "chipsCount": 101,
-                    "eeBestScore": null,
-                    "name": "nthvn",
-                    "relicCores": 236,
-                    "techResonance": 25080,
-                    "transmuteCores": 17
-                },
-                "31914113": {
-                    "atk": 2651315,
-                    "awakeningCores": 156,
-                    "chipsCount": 127,
-                    "eeBestScore": null,
-                    "name": "VNChicken",
-                    "relicCores": 220,
-                    "techResonance": 26910,
-                    "transmuteCores": 16
-                },
-                "32081630": {
-                    "atk": 968298,
-                    "awakeningCores": 42,
-                    "chipsCount": 14,
-                    "eeBestScore": null,
-                    "name": "IDILI",
-                    "relicCores": 64,
-                    "techResonance": 8020,
-                    "transmuteCores": 0
-                },
-                "34665430": {
-                    "atk": 2025574,
-                    "awakeningCores": 93,
-                    "chipsCount": 57,
-                    "eeBestScore": null,
-                    "name": "BoyLangThangᵃ꜀",
-                    "relicCores": 169,
-                    "techResonance": 15680,
-                    "transmuteCores": 25
-                },
-                "34747097": {
-                    "atk": 2818353,
-                    "awakeningCores": 168,
-                    "chipsCount": 120,
-                    "eeBestScore": null,
-                    "name": "KaBoy",
-                    "relicCores": 254,
-                    "techResonance": 27390,
-                    "transmuteCores": 30
-                },
-                "36548181": {
-                    "atk": 2870452,
-                    "awakeningCores": 215,
-                    "chipsCount": 133,
-                    "eeBestScore": null,
-                    "name": "_SiêuNhânXanh_",
-                    "relicCores": 283,
-                    "techResonance": 30600,
-                    "transmuteCores": 14
-                },
-                "37135292": {
-                    "atk": 2659193,
-                    "awakeningCores": 149,
-                    "chipsCount": 110,
-                    "eeBestScore": null,
-                    "name": "PhongHamster",
-                    "relicCores": 228,
-                    "techResonance": 25040,
-                    "transmuteCores": 9
-                },
-                "38967928": {
-                    "atk": 3081295,
-                    "awakeningCores": 201,
-                    "chipsCount": 172,
-                    "eeBestScore": null,
-                    "name": "_SiêuNhânĐỏ_",
-                    "relicCores": 240,
-                    "techResonance": 33780,
-                    "transmuteCores": 62
-                },
-                "43914118": {
-                    "atk": 2712847,
-                    "awakeningCores": 176,
-                    "chipsCount": 131,
-                    "eeBestScore": null,
-                    "name": "_SiêuNhânTrắng",
-                    "relicCores": 244,
-                    "techResonance": 27710,
-                    "transmuteCores": 34
-                },
-                "51475886": {
-                    "atk": 2584413,
-                    "awakeningCores": 156,
-                    "chipsCount": 140,
-                    "eeBestScore": null,
-                    "name": "DinhTu",
-                    "relicCores": 226,
-                    "techResonance": 27480,
-                    "transmuteCores": 24
-                },
-                "59216368": {
-                    "atk": 2845624,
-                    "awakeningCores": 145,
-                    "chipsCount": 121,
-                    "eeBestScore": null,
-                    "name": "Quá",
-                    "relicCores": 269,
-                    "techResonance": 27900,
-                    "transmuteCores": 30
-                },
-                "60549746": {
-                    "atk": 2406247,
-                    "awakeningCores": 133,
-                    "chipsCount": 97,
-                    "eeBestScore": null,
-                    "name": "VNChicken3.6",
-                    "relicCores": 218,
-                    "techResonance": 24300,
-                    "transmuteCores": 9
-                },
-                "62765080": {
-                    "atk": 2795441,
-                    "awakeningCores": 168,
-                    "chipsCount": 124,
-                    "eeBestScore": null,
-                    "name": "_SiêuNhânVàng_",
-                    "relicCores": 236,
-                    "techResonance": 28090,
-                    "transmuteCores": 46
-                },
-                "70366896": {
-                    "atk": 2736861,
-                    "awakeningCores": 162,
-                    "chipsCount": 114,
-                    "eeBestScore": null,
-                    "name": "_SiêuNhânHồng_",
-                    "relicCores": 208,
-                    "techResonance": 24750,
-                    "transmuteCores": 34
-                },
-                "77240411": {
-                    "atk": 2854140,
-                    "awakeningCores": 132,
-                    "chipsCount": 59,
-                    "eeBestScore": null,
-                    "name": "anhba1995",
-                    "relicCores": 182,
-                    "techResonance": 19320,
-                    "transmuteCores": 34
-                }
-            },
-            "name": "VNChicken",
-            "totalAtk": 85080652,
-            "totalAwakeningCores": 4899,
-            "totalChips": 3754,
-            "totalEe": null,
-            "totalRelicCores": 6895,
-            "totalTechResonance": 809090,
-            "totalTransmuteCores": 897
-        },
-        "34857": {
-            "clanId": 34857,
+        "11454": {
+            "clanId": 11454,
             "ladder": {
                 "change": 20,
                 "ladderAt": "2026-W49",
                 "lastPlace": 1,
-                "lunarPoints": 1690,
-                "rank": 35,
+                "lunarPoints": 1495,
+                "rank": 308,
                 "rankFactor": 1.0,
-                "secretScore": 1670.0,
+                "secretScore": 1495.0,
                 "weeks": 2
             },
-            "lunarPoints": 1670,
+            "lunarPoints": 1495,
             "members": {
-                "108232570": {
-                    "atk": 2786898,
-                    "awakeningCores": 119,
-                    "chipsCount": 64,
+                "102377631": {
+                    "atk": 2303790,
+                    "awakeningCores": 111,
+                    "chipsCount": 16,
                     "eeBestScore": null,
-                    "name": "vip로로",
-                    "relicCores": 189,
-                    "techResonance": 16540,
-                    "transmuteCores": 24
+                    "name": "『RM』┕Greedy",
+                    "relicCores": 220,
+                    "techResonance": 11650,
+                    "transmuteCores": 13,
+                    "xenoAssists": 5
                 },
-                "13614815": {
-                    "atk": 3269130,
-                    "awakeningCores": 140,
-                    "chipsCount": 76,
+                "13201768": {
+                    "atk": 2642268,
+                    "awakeningCores": 85,
+                    "chipsCount": 55,
                     "eeBestScore": null,
-                    "name": "vip썬블",
-                    "relicCores": 230,
-                    "techResonance": 19800,
-                    "transmuteCores": 62
+                    "name": "『RM』LUXBIE",
+                    "relicCores": 177,
+                    "techResonance": 16620,
+                    "transmuteCores": 32,
+                    "xenoAssists": 5
                 },
-                "13682508": {
-                    "atk": 2585592,
-                    "awakeningCores": 157,
-                    "chipsCount": 100,
+                "16710685": {
+                    "atk": 2193960,
+                    "awakeningCores": 42,
+                    "chipsCount": 95,
                     "eeBestScore": null,
-                    "name": "vip류진탱",
-                    "relicCores": 205,
-                    "techResonance": 22500,
-                    "transmuteCores": 48
+                    "name": "『RM』1212",
+                    "relicCores": 145,
+                    "techResonance": 16500,
+                    "transmuteCores": 14,
+                    "xenoAssists": 5
                 },
-                "15122179": {
-                    "atk": 2890255,
-                    "awakeningCores": 184,
-                    "chipsCount": 159,
+                "17090809": {
+                    "atk": 2974529,
+                    "awakeningCores": 149,
+                    "chipsCount": 50,
                     "eeBestScore": null,
-                    "name": "vip통풍",
-                    "relicCores": 208,
-                    "techResonance": 28170,
-                    "transmuteCores": 42
+                    "name": "『RM』l2andom002",
+                    "relicCores": 187,
+                    "techResonance": 12540,
+                    "transmuteCores": 38,
+                    "xenoAssists": 5
                 },
-                "16760510": {
-                    "atk": 3660122,
-                    "awakeningCores": 193,
-                    "chipsCount": 150,
+                "19798032": {
+                    "atk": 2442238,
+                    "awakeningCores": 107,
+                    "chipsCount": 30,
                     "eeBestScore": null,
-                    "name": "vip호미",
-                    "relicCores": 257,
-                    "techResonance": 26350,
-                    "transmuteCores": 60
+                    "name": "『RM』HeeYai",
+                    "relicCores": 215,
+                    "techResonance": 15390,
+                    "transmuteCores": 4,
+                    "xenoAssists": 5
                 },
-                "19084873": {
-                    "atk": 3737973,
-                    "awakeningCores": 201,
-                    "chipsCount": 172,
+                "21175318": {
+                    "atk": 2690196,
+                    "awakeningCores": 124,
+                    "chipsCount": 42,
                     "eeBestScore": null,
-                    "name": "vip로이",
-                    "relicCores": 269,
-                    "techResonance": 30500,
-                    "transmuteCores": 76
+                    "name": "『RM』ottmar151",
+                    "relicCores": 136,
+                    "techResonance": 17690,
+                    "transmuteCores": 54,
+                    "xenoAssists": 6
                 },
-                "26876255": {
-                    "atk": 3804496,
-                    "awakeningCores": 215,
-                    "chipsCount": 121,
+                "21623876": {
+                    "atk": 2110115,
+                    "awakeningCores": 81,
+                    "chipsCount": 27,
                     "eeBestScore": null,
-                    "name": "vip자갈치",
-                    "relicCores": 261,
-                    "techResonance": 25880,
-                    "transmuteCores": 68
+                    "name": "『RM』Satibler",
+                    "relicCores": 161,
+                    "techResonance": 6240,
+                    "transmuteCores": 7,
+                    "xenoAssists": 5
                 },
-                "28222137": {
-                    "atk": 5097426,
-                    "awakeningCores": 315,
-                    "chipsCount": 372,
+                "22636279": {
+                    "atk": 2653576,
+                    "awakeningCores": 95,
+                    "chipsCount": 27,
                     "eeBestScore": null,
-                    "name": "vip바우",
-                    "relicCores": 412,
-                    "techResonance": 46800,
-                    "transmuteCores": 120
+                    "name": "『RM』kook",
+                    "relicCores": 162,
+                    "techResonance": 14240,
+                    "transmuteCores": 5,
+                    "xenoAssists": 5
                 },
-                "32296231": {
-                    "atk": 2271758,
-                    "awakeningCores": 89,
-                    "chipsCount": 18,
+                "23778303": {
+                    "atk": 2396715,
+                    "awakeningCores": 117,
+                    "chipsCount": 32,
                     "eeBestScore": null,
-                    "name": "vip슥삭",
-                    "relicCores": 109,
-                    "techResonance": 7640,
-                    "transmuteCores": 10
+                    "name": "『RM』Virus",
+                    "relicCores": 191,
+                    "techResonance": 16160,
+                    "transmuteCores": 11,
+                    "xenoAssists": 4
                 },
-                "33674054": {
-                    "atk": 3309355,
-                    "awakeningCores": 152,
-                    "chipsCount": 142,
+                "26293453": {
+                    "atk": 3069662,
+                    "awakeningCores": 137,
+                    "chipsCount": 29,
                     "eeBestScore": null,
-                    "name": "vip아인파더",
-                    "relicCores": 217,
-                    "techResonance": 28560,
-                    "transmuteCores": 38
+                    "name": "『RM』MoBiMoBi",
+                    "relicCores": 195,
+                    "techResonance": 11380,
+                    "transmuteCores": 21,
+                    "xenoAssists": 5
                 },
-                "34792313": {
-                    "atk": 2845131,
-                    "awakeningCores": 125,
-                    "chipsCount": 87,
-                    "eeBestScore": null,
-                    "name": "vip방산",
-                    "relicCores": 181,
-                    "techResonance": 20700,
-                    "transmuteCores": 44
-                },
-                "36143422": {
-                    "atk": 5913244,
-                    "awakeningCores": 541,
-                    "chipsCount": 622,
-                    "eeBestScore": null,
-                    "name": "vip옼케발",
-                    "relicCores": 498,
-                    "techResonance": 42000,
-                    "transmuteCores": 180
-                },
-                "36546913": {
-                    "atk": 3214782,
-                    "awakeningCores": 140,
-                    "chipsCount": 87,
-                    "eeBestScore": null,
-                    "name": "vip국회단지",
-                    "relicCores": 190,
-                    "techResonance": 23740,
-                    "transmuteCores": 34
-                },
-                "37049528": {
-                    "atk": 3600097,
-                    "awakeningCores": 200,
-                    "chipsCount": 133,
-                    "eeBestScore": null,
-                    "name": "vip혀니",
-                    "relicCores": 243,
-                    "techResonance": 24940,
-                    "transmuteCores": 80
-                },
-                "37778562": {
-                    "atk": 2805211,
-                    "awakeningCores": 79,
-                    "chipsCount": 62,
-                    "eeBestScore": null,
-                    "name": "vip뇽이",
-                    "relicCores": 155,
-                    "techResonance": 19370,
-                    "transmuteCores": 56
-                },
-                "37953557": {
-                    "atk": 4137858,
-                    "awakeningCores": 216,
-                    "chipsCount": 174,
-                    "eeBestScore": null,
-                    "name": "vip지니",
-                    "relicCores": 286,
-                    "techResonance": 32400,
-                    "transmuteCores": 76
-                },
-                "38141898": {
-                    "atk": 4309251,
-                    "awakeningCores": 232,
-                    "chipsCount": 196,
-                    "eeBestScore": null,
-                    "name": "vip마포지박령",
-                    "relicCores": 344,
-                    "techResonance": 36000,
-                    "transmuteCores": 76
-                },
-                "40135512": {
-                    "atk": 3541870,
-                    "awakeningCores": 156,
-                    "chipsCount": 110,
-                    "eeBestScore": null,
-                    "name": "vip프밍",
-                    "relicCores": 190,
-                    "techResonance": 23860,
-                    "transmuteCores": 38
-                },
-                "41226371": {
-                    "atk": 3209891,
-                    "awakeningCores": 87,
+                "29420347": {
+                    "atk": 2856719,
+                    "awakeningCores": 124,
                     "chipsCount": 51,
                     "eeBestScore": null,
-                    "name": "vipMMIXIX",
-                    "relicCores": 88,
-                    "techResonance": 18260,
-                    "transmuteCores": 34
+                    "name": "『RM』CEO☆MïN",
+                    "relicCores": 208,
+                    "techResonance": 19300,
+                    "transmuteCores": 42,
+                    "xenoAssists": 5
                 },
-                "41382193": {
-                    "atk": 3009765,
-                    "awakeningCores": 249,
-                    "chipsCount": 161,
+                "29873090": {
+                    "atk": 2521301,
+                    "awakeningCores": 146,
+                    "chipsCount": 88,
                     "eeBestScore": null,
-                    "name": "vip전집탁주",
-                    "relicCores": 280,
-                    "techResonance": 29400,
-                    "transmuteCores": 38
+                    "name": "『RM』Khanomko",
+                    "relicCores": 236,
+                    "techResonance": 23050,
+                    "transmuteCores": 42,
+                    "xenoAssists": 6
                 },
-                "41923502": {
-                    "atk": 3400853,
-                    "awakeningCores": 185,
-                    "chipsCount": 80,
+                "30455165": {
+                    "atk": 2736262,
+                    "awakeningCores": 139,
+                    "chipsCount": 36,
                     "eeBestScore": null,
-                    "name": "vipNiN7a",
-                    "relicCores": 187,
-                    "techResonance": 22780,
-                    "transmuteCores": 36
+                    "name": "『RM』Storyman",
+                    "relicCores": 180,
+                    "techResonance": 15540,
+                    "transmuteCores": 38,
+                    "xenoAssists": 5
                 },
-                "42701128": {
-                    "atk": 3489617,
-                    "awakeningCores": 216,
-                    "chipsCount": 162,
+                "31177419": {
+                    "atk": 1813286,
+                    "awakeningCores": 134,
+                    "chipsCount": 32,
                     "eeBestScore": null,
-                    "name": "vip복길",
-                    "relicCores": 256,
-                    "techResonance": 29800,
-                    "transmuteCores": 80
+                    "name": "『RM』V.Diecimo",
+                    "relicCores": 176,
+                    "techResonance": 15880,
+                    "transmuteCores": 11,
+                    "xenoAssists": 3
                 },
-                "46858591": {
-                    "atk": 3660371,
-                    "awakeningCores": 201,
-                    "chipsCount": 145,
+                "32357016": {
+                    "atk": 2372758,
+                    "awakeningCores": 107,
+                    "chipsCount": 30,
                     "eeBestScore": null,
-                    "name": "vip화치",
-                    "relicCores": 291,
-                    "techResonance": 33960,
-                    "transmuteCores": 32
+                    "name": "『RM』TeammiE",
+                    "relicCores": 206,
+                    "techResonance": 12720,
+                    "transmuteCores": 34,
+                    "xenoAssists": 4
                 },
-                "52566454": {
-                    "atk": 3204240,
-                    "awakeningCores": 127,
+                "35301399": {
+                    "atk": 2440742,
+                    "awakeningCores": 115,
                     "chipsCount": 71,
                     "eeBestScore": null,
-                    "name": "vipHappy",
-                    "relicCores": 218,
-                    "techResonance": 22670,
-                    "transmuteCores": 38
-                },
-                "54931186": {
-                    "atk": 3977337,
-                    "awakeningCores": 201,
-                    "chipsCount": 158,
-                    "eeBestScore": null,
-                    "name": "vip수배자",
-                    "relicCores": 286,
-                    "techResonance": 31800,
-                    "transmuteCores": 76
-                },
-                "59243337": {
-                    "atk": 3716076,
-                    "awakeningCores": 160,
-                    "chipsCount": 137,
-                    "eeBestScore": null,
-                    "name": "vip프로섬",
-                    "relicCores": 206,
-                    "techResonance": 26800,
-                    "transmuteCores": 54
-                },
-                "59772308": {
-                    "atk": 3506105,
-                    "awakeningCores": 158,
-                    "chipsCount": 145,
-                    "eeBestScore": null,
-                    "name": "vip평화",
-                    "relicCores": 272,
-                    "techResonance": 29570,
-                    "transmuteCores": 44
-                },
-                "61003490": {
-                    "atk": 3324543,
-                    "awakeningCores": 238,
-                    "chipsCount": 177,
-                    "eeBestScore": null,
-                    "name": "vip돌식이",
-                    "relicCores": 304,
-                    "techResonance": 29200,
-                    "transmuteCores": 50
-                },
-                "62037126": {
-                    "atk": 3548359,
-                    "awakeningCores": 186,
-                    "chipsCount": 170,
-                    "eeBestScore": null,
-                    "name": "vip익스",
-                    "relicCores": 260,
-                    "techResonance": 28100,
-                    "transmuteCores": 44
-                },
-                "62449092": {
-                    "atk": 3001522,
-                    "awakeningCores": 124,
-                    "chipsCount": 93,
-                    "eeBestScore": null,
-                    "name": "vip육이",
+                    "name": "『RM』PinOcChio",
                     "relicCores": 212,
-                    "techResonance": 22440,
-                    "transmuteCores": 30
+                    "techResonance": 25150,
+                    "transmuteCores": 25,
+                    "xenoAssists": 5
                 },
-                "65144569": {
-                    "atk": 3088760,
-                    "awakeningCores": 156,
-                    "chipsCount": 98,
+                "42324247": {
+                    "atk": 2009132,
+                    "awakeningCores": 64,
+                    "chipsCount": 24,
                     "eeBestScore": null,
-                    "name": "vipJJJ",
-                    "relicCores": 227,
-                    "techResonance": 27650,
-                    "transmuteCores": 28
+                    "name": "『RM』RedBoxs",
+                    "relicCores": 186,
+                    "techResonance": 11300,
+                    "transmuteCores": 5,
+                    "xenoAssists": 5
                 },
-                "65480352": {
-                    "atk": 2837211,
-                    "awakeningCores": 156,
-                    "chipsCount": 65,
+                "43793411": {
+                    "atk": 2467035,
+                    "awakeningCores": 184,
+                    "chipsCount": 70,
                     "eeBestScore": null,
-                    "name": "vip뽀또",
-                    "relicCores": 203,
-                    "techResonance": 18960,
-                    "transmuteCores": 28
+                    "name": "『RM』MIGHTY",
+                    "relicCores": 236,
+                    "techResonance": 24320,
+                    "transmuteCores": 13,
+                    "xenoAssists": 6
                 },
-                "65583040": {
-                    "atk": 3471111,
-                    "awakeningCores": 171,
-                    "chipsCount": 67,
+                "45091026": {
+                    "atk": 2588107,
+                    "awakeningCores": 123,
+                    "chipsCount": 53,
                     "eeBestScore": null,
-                    "name": "vip뻥이요",
-                    "relicCores": 182,
-                    "techResonance": 19480,
-                    "transmuteCores": 54
+                    "name": "『RM』28282828",
+                    "relicCores": 225,
+                    "techResonance": 21100,
+                    "transmuteCores": 18,
+                    "xenoAssists": 5
                 },
-                "66456851": {
-                    "atk": 3285390,
-                    "awakeningCores": 172,
-                    "chipsCount": 154,
+                "47154982": {
+                    "atk": 2327875,
+                    "awakeningCores": 115,
+                    "chipsCount": 25,
                     "eeBestScore": null,
-                    "name": "vip소년",
-                    "relicCores": 215,
-                    "techResonance": 23240,
-                    "transmuteCores": 38
+                    "name": "『RM』SiaMTH",
+                    "relicCores": 204,
+                    "techResonance": 13250,
+                    "transmuteCores": 34,
+                    "xenoAssists": 5
                 },
-                "71363822": {
-                    "atk": 3272934,
-                    "awakeningCores": 204,
-                    "chipsCount": 97,
+                "53638464": {
+                    "atk": 2929263,
+                    "awakeningCores": 145,
+                    "chipsCount": 50,
                     "eeBestScore": null,
-                    "name": "vip절탈안",
-                    "relicCores": 202,
-                    "techResonance": 22860,
-                    "transmuteCores": 50
+                    "name": "『RM』MiyagiOne",
+                    "relicCores": 226,
+                    "techResonance": 22100,
+                    "transmuteCores": 18,
+                    "xenoAssists": 5
                 },
-                "73383916": {
-                    "atk": 2734240,
-                    "awakeningCores": 147,
-                    "chipsCount": 86,
+                "62306741": {
+                    "atk": 2208463,
+                    "awakeningCores": 90,
+                    "chipsCount": 55,
                     "eeBestScore": null,
-                    "name": "vip김팡",
+                    "name": "『RM』tideza555",
+                    "relicCores": 187,
+                    "techResonance": 15300,
+                    "transmuteCores": 13,
+                    "xenoAssists": 5
+                },
+                "64508264": {
+                    "atk": 2350198,
+                    "awakeningCores": 90,
+                    "chipsCount": 44,
+                    "eeBestScore": null,
+                    "name": "『RM』ᶻᶤᶰ",
+                    "relicCores": 179,
+                    "techResonance": 14470,
+                    "transmuteCores": 34,
+                    "xenoAssists": 5
+                },
+                "65340466": {
+                    "atk": 2984653,
+                    "awakeningCores": 97,
+                    "chipsCount": 37,
+                    "eeBestScore": null,
+                    "name": "『RM』JSM",
+                    "relicCores": 197,
+                    "techResonance": 16540,
+                    "transmuteCores": 18,
+                    "xenoAssists": 5
+                },
+                "68919781": {
+                    "atk": 2984560,
+                    "awakeningCores": 127,
+                    "chipsCount": 61,
+                    "eeBestScore": null,
+                    "name": "『RM』MOMO",
                     "relicCores": 192,
-                    "techResonance": 34380,
-                    "transmuteCores": 10
+                    "techResonance": 19440,
+                    "transmuteCores": 46,
+                    "xenoAssists": 5
                 },
-                "75338248": {
-                    "atk": 4522984,
-                    "awakeningCores": 246,
-                    "chipsCount": 279,
+                "69238460": {
+                    "atk": 2754164,
+                    "awakeningCores": 130,
+                    "chipsCount": 61,
                     "eeBestScore": null,
-                    "name": "vip박시언",
-                    "relicCores": 353,
-                    "techResonance": 36000,
-                    "transmuteCores": 84
+                    "name": "『RM』Tae007",
+                    "relicCores": 226,
+                    "techResonance": 18400,
+                    "transmuteCores": 46,
+                    "xenoAssists": 5
                 },
-                "76776208": {
-                    "atk": 4839436,
-                    "awakeningCores": 300,
-                    "chipsCount": 304,
+                "69323655": {
+                    "atk": 3458172,
+                    "awakeningCores": 192,
+                    "chipsCount": 161,
                     "eeBestScore": null,
-                    "name": "vip꼬로",
-                    "relicCores": 455,
-                    "techResonance": 30000,
-                    "transmuteCores": 96
+                    "name": "『RM』Marian",
+                    "relicCores": 257,
+                    "techResonance": 29220,
+                    "transmuteCores": 58,
+                    "xenoAssists": 5
                 },
-                "80140387": {
-                    "atk": 3767813,
-                    "awakeningCores": 190,
-                    "chipsCount": 109,
+                "69735949": {
+                    "atk": 2277145,
+                    "awakeningCores": 64,
+                    "chipsCount": 22,
                     "eeBestScore": null,
-                    "name": "vip쿠오우",
-                    "relicCores": 228,
-                    "techResonance": 26440,
-                    "transmuteCores": 38
+                    "name": "『RM』MoonShadow",
+                    "relicCores": 147,
+                    "techResonance": 18170,
+                    "transmuteCores": 17,
+                    "xenoAssists": 5
                 },
-                "86804175": {
-                    "atk": 2854301,
-                    "awakeningCores": 132,
-                    "chipsCount": 72,
+                "71015429": {
+                    "atk": 2454418,
+                    "awakeningCores": 138,
+                    "chipsCount": 60,
                     "eeBestScore": null,
-                    "name": "vip클래스",
-                    "relicCores": 145,
-                    "techResonance": 20550,
-                    "transmuteCores": 10
+                    "name": "『RM』twenty4",
+                    "relicCores": 182,
+                    "techResonance": 20590,
+                    "transmuteCores": 18,
+                    "xenoAssists": 5
+                },
+                "72907851": {
+                    "atk": 2133629,
+                    "awakeningCores": 79,
+                    "chipsCount": 55,
+                    "eeBestScore": null,
+                    "name": "『RM』Thanatos'",
+                    "relicCores": 236,
+                    "techResonance": 18240,
+                    "transmuteCores": 22,
+                    "xenoAssists": 5
+                },
+                "74058071": {
+                    "atk": 2437467,
+                    "awakeningCores": 118,
+                    "chipsCount": 51,
+                    "eeBestScore": null,
+                    "name": "『RM』kapongna",
+                    "relicCores": 214,
+                    "techResonance": 15410,
+                    "transmuteCores": 40,
+                    "xenoAssists": 5
+                },
+                "75161549": {
+                    "atk": 2525639,
+                    "awakeningCores": 111,
+                    "chipsCount": 57,
+                    "eeBestScore": null,
+                    "name": "『RM』choco",
+                    "relicCores": 200,
+                    "techResonance": 15720,
+                    "transmuteCores": 58,
+                    "xenoAssists": 5
+                },
+                "83207626": {
+                    "atk": 2050725,
+                    "awakeningCores": 133,
+                    "chipsCount": 51,
+                    "eeBestScore": null,
+                    "name": "『RM』BB",
+                    "relicCores": 126,
+                    "techResonance": 18460,
+                    "transmuteCores": 1,
+                    "xenoAssists": 5
+                },
+                "88133795": {
+                    "atk": 3226780,
+                    "awakeningCores": 185,
+                    "chipsCount": 238,
+                    "eeBestScore": null,
+                    "name": "『RM』Mb199ix",
+                    "relicCores": 278,
+                    "techResonance": 36980,
+                    "transmuteCores": 38,
+                    "xenoAssists": 6
                 }
             },
-            "name": "v͟͟i͟͟p͟͟",
-            "totalAtk": 111891189,
-            "totalAwakeningCores": 6298,
-            "totalChips": 5100,
+            "name": " The Roommate",
+            "totalAtk": 78402284,
+            "totalAwakeningCores": 3749,
+            "totalChips": 1799,
             "totalEe": null,
-            "totalRelicCores": 8090,
-            "totalTechResonance": 876350,
-            "totalTransmuteCores": 1884
+            "totalRelicCores": 6151,
+            "totalTechResonance": 558490,
+            "totalTransmuteCores": 873
+        },
+        "19505": {
+            "clanId": 19505,
+            "ladder": {
+                "change": -10,
+                "ladderAt": "2026-W49",
+                "lastPlace": 3,
+                "lunarPoints": 1590,
+                "rank": 116,
+                "rankFactor": 0.9408,
+                "secretScore": 1495.9,
+                "weeks": 2
+            },
+            "lunarPoints": 1590,
+            "members": {
+                "100880173": {
+                    "atk": 3435423,
+                    "awakeningCores": 185,
+                    "chipsCount": 183,
+                    "eeBestScore": null,
+                    "name": "soucha",
+                    "relicCores": 265,
+                    "techResonance": 28600,
+                    "transmuteCores": 38,
+                    "xenoAssists": 6
+                },
+                "101975618": {
+                    "atk": 3014191,
+                    "awakeningCores": 93,
+                    "chipsCount": 64,
+                    "eeBestScore": null,
+                    "name": "結卯さん",
+                    "relicCores": 258,
+                    "techResonance": 23250,
+                    "transmuteCores": 42,
+                    "xenoAssists": 5
+                },
+                "104371557": {
+                    "atk": 3510446,
+                    "awakeningCores": 161,
+                    "chipsCount": 192,
+                    "eeBestScore": null,
+                    "name": "dadaᴮˢᵛ",
+                    "relicCores": 253,
+                    "techResonance": 32550,
+                    "transmuteCores": 50,
+                    "xenoAssists": 6
+                },
+                "109961409": {
+                    "atk": 3189353,
+                    "awakeningCores": 156,
+                    "chipsCount": 152,
+                    "eeBestScore": null,
+                    "name": "こ-はくᴮˢᵛ",
+                    "relicCores": 190,
+                    "techResonance": 25650,
+                    "transmuteCores": 50,
+                    "xenoAssists": 6
+                },
+                "113465755": {
+                    "atk": 46766,
+                    "awakeningCores": null,
+                    "chipsCount": 0,
+                    "eeBestScore": null,
+                    "name": "チンフリ",
+                    "relicCores": 0,
+                    "techResonance": 100,
+                    "transmuteCores": 0,
+                    "xenoAssists": null
+                },
+                "115981287": {
+                    "atk": 1880001,
+                    "awakeningCores": 38,
+                    "chipsCount": 1,
+                    "eeBestScore": null,
+                    "name": "subendy",
+                    "relicCores": 77,
+                    "techResonance": 6000,
+                    "transmuteCores": 5,
+                    "xenoAssists": 4
+                },
+                "116710013": {
+                    "atk": 1483,
+                    "awakeningCores": null,
+                    "chipsCount": 0,
+                    "eeBestScore": null,
+                    "name": "掘削機3",
+                    "relicCores": 0,
+                    "techResonance": null,
+                    "transmuteCores": 0,
+                    "xenoAssists": null
+                },
+                "19019928": {
+                    "atk": 2579444,
+                    "awakeningCores": 63,
+                    "chipsCount": 70,
+                    "eeBestScore": null,
+                    "name": "えんでぃー",
+                    "relicCores": 117,
+                    "techResonance": 18360,
+                    "transmuteCores": 21,
+                    "xenoAssists": 5
+                },
+                "23972997": {
+                    "atk": 2588334,
+                    "awakeningCores": 152,
+                    "chipsCount": 119,
+                    "eeBestScore": null,
+                    "name": "フルカッチ",
+                    "relicCores": 261,
+                    "techResonance": 17920,
+                    "transmuteCores": 10,
+                    "xenoAssists": 1
+                },
+                "25941929": {
+                    "atk": 3259111,
+                    "awakeningCores": 148,
+                    "chipsCount": 142,
+                    "eeBestScore": null,
+                    "name": "虎目ᴮˢᵛ",
+                    "relicCores": 163,
+                    "techResonance": 26060,
+                    "transmuteCores": 40,
+                    "xenoAssists": 6
+                },
+                "30846253": {
+                    "atk": 2313816,
+                    "awakeningCores": 146,
+                    "chipsCount": 60,
+                    "eeBestScore": null,
+                    "name": "正坊ゲームch",
+                    "relicCores": 99,
+                    "techResonance": 18970,
+                    "transmuteCores": 9,
+                    "xenoAssists": 4
+                },
+                "323490616": {
+                    "atk": 712,
+                    "awakeningCores": null,
+                    "chipsCount": 0,
+                    "eeBestScore": null,
+                    "name": "掘削機bsv",
+                    "relicCores": 0,
+                    "techResonance": null,
+                    "transmuteCores": 0,
+                    "xenoAssists": null
+                },
+                "327408175": {
+                    "atk": 522,
+                    "awakeningCores": null,
+                    "chipsCount": 0,
+                    "eeBestScore": null,
+                    "name": "Calamiti",
+                    "relicCores": 0,
+                    "techResonance": null,
+                    "transmuteCores": 0,
+                    "xenoAssists": null
+                },
+                "337400890": {
+                    "atk": 317,
+                    "awakeningCores": null,
+                    "chipsCount": 0,
+                    "eeBestScore": null,
+                    "name": "掘削機4",
+                    "relicCores": 0,
+                    "techResonance": null,
+                    "transmuteCores": 0,
+                    "xenoAssists": null
+                },
+                "337628888": {
+                    "atk": 251,
+                    "awakeningCores": null,
+                    "chipsCount": 0,
+                    "eeBestScore": null,
+                    "name": "掘削機2",
+                    "relicCores": 0,
+                    "techResonance": null,
+                    "transmuteCores": 0,
+                    "xenoAssists": null
+                },
+                "33950724": {
+                    "atk": 2825800,
+                    "awakeningCores": 104,
+                    "chipsCount": 71,
+                    "eeBestScore": null,
+                    "name": "ぽちよむきん",
+                    "relicCores": 171,
+                    "techResonance": 20350,
+                    "transmuteCores": 42,
+                    "xenoAssists": 5
+                },
+                "40753630": {
+                    "atk": 3011319,
+                    "awakeningCores": 162,
+                    "chipsCount": 140,
+                    "eeBestScore": null,
+                    "name": "小作人ᴮˢᵛ",
+                    "relicCores": 241,
+                    "techResonance": 22550,
+                    "transmuteCores": 44,
+                    "xenoAssists": 5
+                },
+                "54254008": {
+                    "atk": 2455436,
+                    "awakeningCores": 125,
+                    "chipsCount": 74,
+                    "eeBestScore": null,
+                    "name": "FAZZ張子の虎",
+                    "relicCores": 188,
+                    "techResonance": 19570,
+                    "transmuteCores": 38,
+                    "xenoAssists": 5
+                },
+                "58035366": {
+                    "atk": 1121711,
+                    "awakeningCores": 52,
+                    "chipsCount": 29,
+                    "eeBestScore": null,
+                    "name": "遅\"漏",
+                    "relicCores": 91,
+                    "techResonance": 13760,
+                    "transmuteCores": 0,
+                    "xenoAssists": 2
+                },
+                "58762696": {
+                    "atk": 1758597,
+                    "awakeningCores": 40,
+                    "chipsCount": 31,
+                    "eeBestScore": null,
+                    "name": "火乃",
+                    "relicCores": 120,
+                    "techResonance": 11180,
+                    "transmuteCores": 17,
+                    "xenoAssists": 4
+                },
+                "59264607": {
+                    "atk": 3317919,
+                    "awakeningCores": 177,
+                    "chipsCount": 143,
+                    "eeBestScore": null,
+                    "name": "しけのる",
+                    "relicCores": 201,
+                    "techResonance": 27700,
+                    "transmuteCores": 54,
+                    "xenoAssists": 6
+                },
+                "61784385": {
+                    "atk": 3352662,
+                    "awakeningCores": 157,
+                    "chipsCount": 151,
+                    "eeBestScore": null,
+                    "name": "なごやさん",
+                    "relicCores": 215,
+                    "techResonance": 30500,
+                    "transmuteCores": 50,
+                    "xenoAssists": 6
+                },
+                "64186289": {
+                    "atk": 2449579,
+                    "awakeningCores": 119,
+                    "chipsCount": 34,
+                    "eeBestScore": null,
+                    "name": "アーリャさん",
+                    "relicCores": 139,
+                    "techResonance": 11970,
+                    "transmuteCores": 20,
+                    "xenoAssists": 4
+                },
+                "64992999": {
+                    "atk": 2630851,
+                    "awakeningCores": 109,
+                    "chipsCount": 69,
+                    "eeBestScore": null,
+                    "name": "サボ丸",
+                    "relicCores": 163,
+                    "techResonance": 12700,
+                    "transmuteCores": 26,
+                    "xenoAssists": 5
+                },
+                "66888309": {
+                    "atk": 4437977,
+                    "awakeningCores": 232,
+                    "chipsCount": 368,
+                    "eeBestScore": null,
+                    "name": "kumazo",
+                    "relicCores": 383,
+                    "techResonance": 33000,
+                    "transmuteCores": 118,
+                    "xenoAssists": 6
+                },
+                "67971885": {
+                    "atk": 3601309,
+                    "awakeningCores": 177,
+                    "chipsCount": 244,
+                    "eeBestScore": null,
+                    "name": "まぁーとん",
+                    "relicCores": 274,
+                    "techResonance": 39900,
+                    "transmuteCores": 56,
+                    "xenoAssists": 5
+                },
+                "71047163": {
+                    "atk": 2917756,
+                    "awakeningCores": 121,
+                    "chipsCount": 57,
+                    "eeBestScore": null,
+                    "name": "ロッキー",
+                    "relicCores": 156,
+                    "techResonance": 12220,
+                    "transmuteCores": 44,
+                    "xenoAssists": 5
+                },
+                "71735201": {
+                    "atk": 3077409,
+                    "awakeningCores": 132,
+                    "chipsCount": 114,
+                    "eeBestScore": null,
+                    "name": "パパひげ",
+                    "relicCores": 145,
+                    "techResonance": 24790,
+                    "transmuteCores": 30,
+                    "xenoAssists": 6
+                },
+                "72639359": {
+                    "atk": 3525859,
+                    "awakeningCores": 156,
+                    "chipsCount": 106,
+                    "eeBestScore": null,
+                    "name": "いそのなみへ",
+                    "relicCores": 195,
+                    "techResonance": 24450,
+                    "transmuteCores": 44,
+                    "xenoAssists": 6
+                },
+                "72862578": {
+                    "atk": 2184818,
+                    "awakeningCores": 69,
+                    "chipsCount": 40,
+                    "eeBestScore": null,
+                    "name": "Senal_Axᴮˢᵛ",
+                    "relicCores": 160,
+                    "techResonance": 11590,
+                    "transmuteCores": 10,
+                    "xenoAssists": 4
+                },
+                "74133835": {
+                    "atk": 2955788,
+                    "awakeningCores": 87,
+                    "chipsCount": 102,
+                    "eeBestScore": null,
+                    "name": "ヤスちん",
+                    "relicCores": 160,
+                    "techResonance": 19710,
+                    "transmuteCores": 26,
+                    "xenoAssists": 5
+                },
+                "75111685": {
+                    "atk": 2731907,
+                    "awakeningCores": 87,
+                    "chipsCount": 59,
+                    "eeBestScore": null,
+                    "name": "JINFREEKS",
+                    "relicCores": 141,
+                    "techResonance": 17990,
+                    "transmuteCores": 32,
+                    "xenoAssists": 5
+                },
+                "75469776": {
+                    "atk": 3259854,
+                    "awakeningCores": 177,
+                    "chipsCount": 56,
+                    "eeBestScore": null,
+                    "name": "トマトᴮˢᵛ",
+                    "relicCores": 200,
+                    "techResonance": 22660,
+                    "transmuteCores": 38,
+                    "xenoAssists": 6
+                },
+                "77687521": {
+                    "atk": 3770735,
+                    "awakeningCores": 201,
+                    "chipsCount": 175,
+                    "eeBestScore": null,
+                    "name": "high二郎ᴮˢᵛ",
+                    "relicCores": 305,
+                    "techResonance": 27900,
+                    "transmuteCores": 76,
+                    "xenoAssists": 6
+                },
+                "79264237": {
+                    "atk": 3384355,
+                    "awakeningCores": 169,
+                    "chipsCount": 152,
+                    "eeBestScore": null,
+                    "name": "ぱぶダム",
+                    "relicCores": 248,
+                    "techResonance": 27200,
+                    "transmuteCores": 58,
+                    "xenoAssists": 6
+                },
+                "83335368": {
+                    "atk": 3554658,
+                    "awakeningCores": 177,
+                    "chipsCount": 169,
+                    "eeBestScore": null,
+                    "name": "༒あきちゃ༒",
+                    "relicCores": 265,
+                    "techResonance": 30750,
+                    "transmuteCores": 56,
+                    "xenoAssists": 6
+                },
+                "84371074": {
+                    "atk": 2936875,
+                    "awakeningCores": 129,
+                    "chipsCount": 46,
+                    "eeBestScore": null,
+                    "name": "短小HOKEYSORO",
+                    "relicCores": 238,
+                    "techResonance": 18810,
+                    "transmuteCores": 18,
+                    "xenoAssists": 5
+                },
+                "85127666": {
+                    "atk": 2425791,
+                    "awakeningCores": 79,
+                    "chipsCount": 72,
+                    "eeBestScore": null,
+                    "name": "dada三郎ᴮˢᵛ",
+                    "relicCores": 160,
+                    "techResonance": 21120,
+                    "transmuteCores": 30,
+                    "xenoAssists": 5
+                },
+                "89557978": {
+                    "atk": 2549785,
+                    "awakeningCores": 77,
+                    "chipsCount": 67,
+                    "eeBestScore": null,
+                    "name": "辛味茶",
+                    "relicCores": 137,
+                    "techResonance": 19360,
+                    "transmuteCores": 42,
+                    "xenoAssists": 6
+                }
+            },
+            "name": "バ力サパイバー",
+            "totalAtk": 91248560,
+            "totalAwakeningCores": 4127,
+            "totalChips": 3491,
+            "totalEe": null,
+            "totalRelicCores": 6112,
+            "totalTechResonance": 690320,
+            "totalTransmuteCores": 1220
+        },
+        "33564": {
+            "clanId": 33564,
+            "ladder": {
+                "change": 20,
+                "ladderAt": "2026-W49",
+                "lastPlace": 1,
+                "lunarPoints": 1490,
+                "rank": 325,
+                "rankFactor": 1.0,
+                "secretScore": 1490.0,
+                "weeks": 2
+            },
+            "lunarPoints": 1490,
+            "members": {
+                "101417888": {
+                    "atk": 1634764,
+                    "awakeningCores": 37,
+                    "chipsCount": 30,
+                    "eeBestScore": null,
+                    "name": "Axzion.7Ⓥ",
+                    "relicCores": 112,
+                    "techResonance": 14580,
+                    "transmuteCores": 12,
+                    "xenoAssists": 0
+                },
+                "103020850": {
+                    "atk": 1522904,
+                    "awakeningCores": 57,
+                    "chipsCount": 33,
+                    "eeBestScore": null,
+                    "name": "Hanyole.7Ⓥ",
+                    "relicCores": 119,
+                    "techResonance": 16770,
+                    "transmuteCores": 30,
+                    "xenoAssists": 5
+                },
+                "10546078": {
+                    "atk": 2392381,
+                    "awakeningCores": 115,
+                    "chipsCount": 39,
+                    "eeBestScore": null,
+                    "name": "Lexrou",
+                    "relicCores": 197,
+                    "techResonance": 15500,
+                    "transmuteCores": 10,
+                    "xenoAssists": 4
+                },
+                "105975448": {
+                    "atk": 1438690,
+                    "awakeningCores": 35,
+                    "chipsCount": 41,
+                    "eeBestScore": null,
+                    "name": "OBÉLIX7Ⓥ",
+                    "relicCores": 93,
+                    "techResonance": 13040,
+                    "transmuteCores": 7,
+                    "xenoAssists": 4
+                },
+                "106303981": {
+                    "atk": 2137261,
+                    "awakeningCores": 116,
+                    "chipsCount": 38,
+                    "eeBestScore": null,
+                    "name": "จิดา—DA",
+                    "relicCores": 190,
+                    "techResonance": 13560,
+                    "transmuteCores": 12,
+                    "xenoAssists": 1
+                },
+                "107695530": {
+                    "atk": 1523500,
+                    "awakeningCores": 54,
+                    "chipsCount": 66,
+                    "eeBestScore": null,
+                    "name": "LaChiieuse.7Ⓥ",
+                    "relicCores": 88,
+                    "techResonance": 17690,
+                    "transmuteCores": 4,
+                    "xenoAssists": 4
+                },
+                "107981225": {
+                    "atk": 583247,
+                    "awakeningCores": 16,
+                    "chipsCount": 0,
+                    "eeBestScore": null,
+                    "name": "Yazan_surv",
+                    "relicCores": 27,
+                    "techResonance": 4500,
+                    "transmuteCores": 0,
+                    "xenoAssists": 3
+                },
+                "111679548": {
+                    "atk": 1748572,
+                    "awakeningCores": 78,
+                    "chipsCount": 29,
+                    "eeBestScore": null,
+                    "name": "benatapero",
+                    "relicCores": 227,
+                    "techResonance": 10790,
+                    "transmuteCores": 2,
+                    "xenoAssists": 3
+                },
+                "11362179": {
+                    "atk": 1546796,
+                    "awakeningCores": 79,
+                    "chipsCount": 36,
+                    "eeBestScore": null,
+                    "name": "Watateur",
+                    "relicCores": 151,
+                    "techResonance": 14640,
+                    "transmuteCores": 1,
+                    "xenoAssists": 4
+                },
+                "116602903": {
+                    "atk": 1579161,
+                    "awakeningCores": 55,
+                    "chipsCount": 43,
+                    "eeBestScore": null,
+                    "name": "ROMAIN25™7Ⓥ",
+                    "relicCores": 105,
+                    "techResonance": 13350,
+                    "transmuteCores": 2,
+                    "xenoAssists": 4
+                },
+                "117605841": {
+                    "atk": 1635827,
+                    "awakeningCores": 54,
+                    "chipsCount": 22,
+                    "eeBestScore": null,
+                    "name": "BadGuy.7Ⓥ",
+                    "relicCores": 126,
+                    "techResonance": 11940,
+                    "transmuteCores": 2,
+                    "xenoAssists": 4
+                },
+                "17654502": {
+                    "atk": 2321093,
+                    "awakeningCores": 63,
+                    "chipsCount": 62,
+                    "eeBestScore": null,
+                    "name": "Vanhoutte",
+                    "relicCores": 136,
+                    "techResonance": 17750,
+                    "transmuteCores": 18,
+                    "xenoAssists": 0
+                },
+                "19059799": {
+                    "atk": 1588025,
+                    "awakeningCores": 89,
+                    "chipsCount": 19,
+                    "eeBestScore": null,
+                    "name": "Breeth.7Ⓥ",
+                    "relicCores": 139,
+                    "techResonance": 6900,
+                    "transmuteCores": 34,
+                    "xenoAssists": 4
+                },
+                "19153767": {
+                    "atk": 2021770,
+                    "awakeningCores": 58,
+                    "chipsCount": 15,
+                    "eeBestScore": null,
+                    "name": "Lifuus",
+                    "relicCores": 129,
+                    "techResonance": 8360,
+                    "transmuteCores": 2,
+                    "xenoAssists": 1
+                },
+                "19209532": {
+                    "atk": 930942,
+                    "awakeningCores": 23,
+                    "chipsCount": 9,
+                    "eeBestScore": null,
+                    "name": "Aron94",
+                    "relicCores": 113,
+                    "techResonance": 4400,
+                    "transmuteCores": 3,
+                    "xenoAssists": 2
+                },
+                "21615163": {
+                    "atk": 1547697,
+                    "awakeningCores": 29,
+                    "chipsCount": 54,
+                    "eeBestScore": null,
+                    "name": "ºƙịng.7Ⓥ",
+                    "relicCores": 156,
+                    "techResonance": 11240,
+                    "transmuteCores": 10,
+                    "xenoAssists": 4
+                },
+                "28215902": {
+                    "atk": 2077606,
+                    "awakeningCores": 62,
+                    "chipsCount": 31,
+                    "eeBestScore": null,
+                    "name": "KyaPemBarya",
+                    "relicCores": 177,
+                    "techResonance": 13240,
+                    "transmuteCores": 32,
+                    "xenoAssists": 4
+                },
+                "28686499": {
+                    "atk": 1871522,
+                    "awakeningCores": 57,
+                    "chipsCount": 54,
+                    "eeBestScore": null,
+                    "name": "PafLeChien.7Ⓥ",
+                    "relicCores": 119,
+                    "techResonance": 15850,
+                    "transmuteCores": 16,
+                    "xenoAssists": 5
+                },
+                "33064075": {
+                    "atk": 1694235,
+                    "awakeningCores": 72,
+                    "chipsCount": 41,
+                    "eeBestScore": null,
+                    "name": "ZerenoR.7Ⓥ",
+                    "relicCores": 151,
+                    "techResonance": 13090,
+                    "transmuteCores": 5,
+                    "xenoAssists": 5
+                },
+                "38478520": {
+                    "atk": 2193911,
+                    "awakeningCores": 209,
+                    "chipsCount": 87,
+                    "eeBestScore": null,
+                    "name": "Esme10",
+                    "relicCores": 168,
+                    "techResonance": 22920,
+                    "transmuteCores": 4,
+                    "xenoAssists": 4
+                },
+                "40696684": {
+                    "atk": 2267269,
+                    "awakeningCores": 125,
+                    "chipsCount": 32,
+                    "eeBestScore": null,
+                    "name": "Delphatir",
+                    "relicCores": 147,
+                    "techResonance": 17200,
+                    "transmuteCores": 24,
+                    "xenoAssists": 1
+                },
+                "47537536": {
+                    "atk": 2054843,
+                    "awakeningCores": 127,
+                    "chipsCount": 31,
+                    "eeBestScore": null,
+                    "name": "Tragoedia",
+                    "relicCores": 156,
+                    "techResonance": 9400,
+                    "transmuteCores": 30,
+                    "xenoAssists": 4
+                },
+                "50219412": {
+                    "atk": 1789159,
+                    "awakeningCores": 47,
+                    "chipsCount": 66,
+                    "eeBestScore": null,
+                    "name": "D0nny.7Ⓥ",
+                    "relicCores": 95,
+                    "techResonance": 18940,
+                    "transmuteCores": 15,
+                    "xenoAssists": 4
+                },
+                "51859955": {
+                    "atk": 1549319,
+                    "awakeningCores": 70,
+                    "chipsCount": 25,
+                    "eeBestScore": null,
+                    "name": "CBPiuma.7ⓥ",
+                    "relicCores": 117,
+                    "techResonance": 12390,
+                    "transmuteCores": 17,
+                    "xenoAssists": 4
+                },
+                "55435485": {
+                    "atk": 2289234,
+                    "awakeningCores": 77,
+                    "chipsCount": 44,
+                    "eeBestScore": null,
+                    "name": "DrKucabara.7Ⓥ",
+                    "relicCores": 182,
+                    "techResonance": 20320,
+                    "transmuteCores": 5,
+                    "xenoAssists": 2
+                },
+                "57793484": {
+                    "atk": 1982289,
+                    "awakeningCores": 49,
+                    "chipsCount": 13,
+                    "eeBestScore": null,
+                    "name": "NAESH",
+                    "relicCores": 211,
+                    "techResonance": 6220,
+                    "transmuteCores": 20,
+                    "xenoAssists": 4
+                },
+                "59228775": {
+                    "atk": 2032348,
+                    "awakeningCores": 87,
+                    "chipsCount": 60,
+                    "eeBestScore": null,
+                    "name": "Roramax",
+                    "relicCores": 99,
+                    "techResonance": 12020,
+                    "transmuteCores": 32,
+                    "xenoAssists": 6
+                },
+                "61856618": {
+                    "atk": 2289985,
+                    "awakeningCores": 88,
+                    "chipsCount": 36,
+                    "eeBestScore": null,
+                    "name": "umdanwait.7Ⓥ",
+                    "relicCores": 158,
+                    "techResonance": 18750,
+                    "transmuteCores": 11,
+                    "xenoAssists": 4
+                },
+                "63959862": {
+                    "atk": 2299443,
+                    "awakeningCores": 130,
+                    "chipsCount": 116,
+                    "eeBestScore": null,
+                    "name": "64ICE.7ⓥ",
+                    "relicCores": 203,
+                    "techResonance": 27620,
+                    "transmuteCores": 26,
+                    "xenoAssists": 4
+                },
+                "69548095": {
+                    "atk": 1749184,
+                    "awakeningCores": 52,
+                    "chipsCount": 25,
+                    "eeBestScore": null,
+                    "name": "Bartte",
+                    "relicCores": 94,
+                    "techResonance": 9760,
+                    "transmuteCores": 24,
+                    "xenoAssists": 5
+                },
+                "73253307": {
+                    "atk": 2564708,
+                    "awakeningCores": 71,
+                    "chipsCount": 92,
+                    "eeBestScore": null,
+                    "name": "UnPetFoireux-Kill",
+                    "relicCores": 137,
+                    "techResonance": 24880,
+                    "transmuteCores": 29,
+                    "xenoAssists": 5
+                },
+                "73550408": {
+                    "atk": 2137439,
+                    "awakeningCores": 79,
+                    "chipsCount": 38,
+                    "eeBestScore": null,
+                    "name": "Curt27",
+                    "relicCores": 143,
+                    "techResonance": 16380,
+                    "transmuteCores": 38,
+                    "xenoAssists": 4
+                },
+                "74415415": {
+                    "atk": 2176167,
+                    "awakeningCores": 51,
+                    "chipsCount": 62,
+                    "eeBestScore": null,
+                    "name": "Pibzz",
+                    "relicCores": 145,
+                    "techResonance": 20640,
+                    "transmuteCores": 26,
+                    "xenoAssists": 1
+                },
+                "78237696": {
+                    "atk": 1562002,
+                    "awakeningCores": 92,
+                    "chipsCount": 38,
+                    "eeBestScore": null,
+                    "name": "Rafalepoint.7Ⓥ",
+                    "relicCores": 89,
+                    "techResonance": 18350,
+                    "transmuteCores": 10,
+                    "xenoAssists": 5
+                },
+                "78861200": {
+                    "atk": 2778291,
+                    "awakeningCores": 94,
+                    "chipsCount": 23,
+                    "eeBestScore": null,
+                    "name": "Armorexe",
+                    "relicCores": 189,
+                    "techResonance": 9750,
+                    "transmuteCores": 4,
+                    "xenoAssists": 6
+                },
+                "81557217": {
+                    "atk": 1861500,
+                    "awakeningCores": 87,
+                    "chipsCount": 65,
+                    "eeBestScore": null,
+                    "name": "Coco81557217",
+                    "relicCores": 147,
+                    "techResonance": 19440,
+                    "transmuteCores": 21,
+                    "xenoAssists": 4
+                },
+                "81670399": {
+                    "atk": 2208112,
+                    "awakeningCores": 130,
+                    "chipsCount": 55,
+                    "eeBestScore": null,
+                    "name": "feijian.7Ⓥ",
+                    "relicCores": 133,
+                    "techResonance": 20150,
+                    "transmuteCores": 30,
+                    "xenoAssists": 6
+                },
+                "83755966": {
+                    "atk": 2663304,
+                    "awakeningCores": 77,
+                    "chipsCount": 57,
+                    "eeBestScore": null,
+                    "name": "Strat0V.7Ⓥ",
+                    "relicCores": 108,
+                    "techResonance": 20190,
+                    "transmuteCores": 30,
+                    "xenoAssists": 1
+                },
+                "85291082": {
+                    "atk": 2398777,
+                    "awakeningCores": 76,
+                    "chipsCount": 56,
+                    "eeBestScore": null,
+                    "name": "NecroBucket.7Ⓥ",
+                    "relicCores": 127,
+                    "techResonance": 8560,
+                    "transmuteCores": 10,
+                    "xenoAssists": 5
+                },
+                "88284780": {
+                    "atk": 2287926,
+                    "awakeningCores": 121,
+                    "chipsCount": 55,
+                    "eeBestScore": null,
+                    "name": "Teldrae",
+                    "relicCores": 116,
+                    "techResonance": 14360,
+                    "transmuteCores": 16,
+                    "xenoAssists": 5
+                }
+            },
+            "name": "7Ⓥ-Kill",
+            "totalAtk": 63146945,
+            "totalAwakeningCores": 2695,
+            "totalChips": 1558,
+            "totalEe": null,
+            "totalRelicCores": 4609,
+            "totalTechResonance": 506790,
+            "totalTransmuteCores": 600
         },
         "44262": {
             "clanId": 44262,
@@ -1291,100 +1334,109 @@ const lunarDetails = {
                 "lunarPoints": 1555,
                 "rank": 165,
                 "rankFactor": 0.96,
-                "secretScore": 1502.4,
+                "secretScore": 1492.8,
                 "weeks": 2
             },
-            "lunarPoints": 1565,
+            "lunarPoints": 1555,
             "members": {
                 "100876140": {
-                    "atk": 3011526,
+                    "atk": 3025006,
                     "awakeningCores": 118,
-                    "chipsCount": 67,
+                    "chipsCount": 72,
                     "eeBestScore": null,
                     "name": "Scoundrel536",
                     "relicCores": 189,
-                    "techResonance": 15450,
-                    "transmuteCores": 34
+                    "techResonance": 17940,
+                    "transmuteCores": 34,
+                    "xenoAssists": 6
                 },
                 "103516442": {
-                    "atk": 3387280,
+                    "atk": 3400819,
                     "awakeningCores": 139,
                     "chipsCount": 110,
                     "eeBestScore": null,
                     "name": "DAYO-P",
-                    "relicCores": 280,
-                    "techResonance": 25050,
-                    "transmuteCores": 64
+                    "relicCores": 296,
+                    "techResonance": 25200,
+                    "transmuteCores": 64,
+                    "xenoAssists": 6
                 },
                 "106162623": {
-                    "atk": 2055747,
+                    "atk": 2056047,
                     "awakeningCores": 47,
                     "chipsCount": 23,
                     "eeBestScore": null,
                     "name": "gubrax",
                     "relicCores": 111,
                     "techResonance": 13030,
-                    "transmuteCores": 20
+                    "transmuteCores": 20,
+                    "xenoAssists": 5
                 },
                 "10754439": {
-                    "atk": 2500705,
+                    "atk": 2506931,
                     "awakeningCores": 88,
                     "chipsCount": 51,
                     "eeBestScore": null,
                     "name": "HakiLuffy",
                     "relicCores": 158,
-                    "techResonance": 16950,
-                    "transmuteCores": 18
+                    "techResonance": 17100,
+                    "transmuteCores": 18,
+                    "xenoAssists": 5
                 },
                 "108546985": {
-                    "atk": 2488731,
+                    "atk": 2533313,
                     "awakeningCores": 155,
-                    "chipsCount": 73,
+                    "chipsCount": 72,
                     "eeBestScore": null,
                     "name": "pumpenjoe",
                     "relicCores": 211,
-                    "techResonance": 19790,
-                    "transmuteCores": 44
+                    "techResonance": 21000,
+                    "transmuteCores": 48,
+                    "xenoAssists": 6
                 },
                 "108860725": {
-                    "atk": 2772365,
+                    "atk": 2791243,
                     "awakeningCores": 87,
-                    "chipsCount": 62,
+                    "chipsCount": 63,
                     "eeBestScore": null,
                     "name": "RetinaDNA",
-                    "relicCores": 169,
-                    "techResonance": 19420,
-                    "transmuteCores": 42
+                    "relicCores": 174,
+                    "techResonance": 19050,
+                    "transmuteCores": 42,
+                    "xenoAssists": 6
                 },
                 "112772047": {
-                    "atk": 2055649,
+                    "atk": 2043261,
                     "awakeningCores": 53,
-                    "chipsCount": 40,
+                    "chipsCount": 41,
                     "eeBestScore": null,
                     "name": "VictorMolusco",
                     "relicCores": 127,
-                    "techResonance": 14250,
-                    "transmuteCores": 38
+                    "techResonance": 15250,
+                    "transmuteCores": 38,
+                    "xenoAssists": 5
                 },
                 "113690788": {
-                    "atk": 2287529,
+                    "atk": 2304829,
                     "awakeningCores": 71,
                     "chipsCount": 50,
                     "eeBestScore": null,
                     "name": "Apathy_",
                     "relicCores": 118,
                     "techResonance": 18780,
-                    "transmuteCores": 34
+                    "transmuteCores": 40,
+                    "xenoAssists": 5
                 },
                 "11463573": {
-                    "atk": 2110647,
+                    "atk": 2112457,
                     "awakeningCores": 79,
                     "chipsCount": 53,
                     "eeBestScore": null,
                     "name": "faxnem",
                     "relicCores": 124,
                     "techResonance": 17760,
-                    "transmuteCores": 54
+                    "transmuteCores": 54,
+                    "xenoAssists": 4
                 },
                 "115742768": {
                     "atk": 49403,
@@ -1394,47 +1446,63 @@ const lunarDetails = {
                     "name": "SterbyTools",
                     "relicCores": 0,
                     "techResonance": 630,
-                    "transmuteCores": 0
+                    "transmuteCores": 0,
+                    "xenoAssists": null
+                },
+                "119191315": {
+                    "atk": 2425271,
+                    "awakeningCores": 76,
+                    "chipsCount": 72,
+                    "eeBestScore": null,
+                    "name": "Gol.D.蒂咪",
+                    "relicCores": 131,
+                    "techResonance": 15280,
+                    "transmuteCores": 5,
+                    "xenoAssists": 5
                 },
                 "18115624": {
-                    "atk": 2290654,
-                    "awakeningCores": 41,
+                    "atk": 2296738,
+                    "awakeningCores": 42,
                     "chipsCount": 142,
                     "eeBestScore": null,
                     "name": "Oopsie-Daisy",
                     "relicCores": 207,
-                    "techResonance": 24410,
-                    "transmuteCores": 0
+                    "techResonance": 25310,
+                    "transmuteCores": 0,
+                    "xenoAssists": 6
                 },
                 "26277677": {
-                    "atk": 2846694,
+                    "atk": 2854889,
                     "awakeningCores": 95,
-                    "chipsCount": 34,
+                    "chipsCount": 38,
                     "eeBestScore": null,
                     "name": "BobBobberson",
-                    "relicCores": 142,
-                    "techResonance": 13400,
-                    "transmuteCores": 13
+                    "relicCores": 148,
+                    "techResonance": 16300,
+                    "transmuteCores": 13,
+                    "xenoAssists": 6
                 },
                 "27113479": {
-                    "atk": 2822142,
+                    "atk": 2841883,
                     "awakeningCores": 155,
-                    "chipsCount": 141,
+                    "chipsCount": 148,
                     "eeBestScore": null,
                     "name": "silverxz",
-                    "relicCores": 184,
-                    "techResonance": 17180,
-                    "transmuteCores": 7
+                    "relicCores": 186,
+                    "techResonance": 17160,
+                    "transmuteCores": 7,
+                    "xenoAssists": 4
                 },
                 "29321884": {
-                    "atk": 3395005,
+                    "atk": 3399405,
                     "awakeningCores": 185,
-                    "chipsCount": 111,
+                    "chipsCount": 114,
                     "eeBestScore": null,
                     "name": "RABBIT5",
-                    "relicCores": 228,
+                    "relicCores": 222,
                     "techResonance": 23900,
-                    "transmuteCores": 38
+                    "transmuteCores": 44,
+                    "xenoAssists": 6
                 },
                 "29904762": {
                     "atk": 1777563,
@@ -1444,257 +1512,282 @@ const lunarDetails = {
                     "name": "Cheeselife",
                     "relicCores": 139,
                     "techResonance": 7970,
-                    "transmuteCores": 50
+                    "transmuteCores": 50,
+                    "xenoAssists": 4
                 },
                 "30658936": {
-                    "atk": 2541247,
+                    "atk": 2585419,
                     "awakeningCores": 92,
                     "chipsCount": 93,
                     "eeBestScore": null,
                     "name": "Gritchen",
                     "relicCores": 188,
-                    "techResonance": 18790,
-                    "transmuteCores": 30
+                    "techResonance": 18890,
+                    "transmuteCores": 34,
+                    "xenoAssists": 5
                 },
                 "35869301": {
-                    "atk": 3022987,
-                    "awakeningCores": 205,
+                    "atk": 3070632,
+                    "awakeningCores": 200,
                     "chipsCount": 149,
                     "eeBestScore": null,
                     "name": "Toddlerr",
-                    "relicCores": 277,
-                    "techResonance": 25800,
-                    "transmuteCores": 32
+                    "relicCores": 276,
+                    "techResonance": 27300,
+                    "transmuteCores": 33,
+                    "xenoAssists": 4
                 },
                 "36484758": {
-                    "atk": 2262220,
+                    "atk": 2266540,
                     "awakeningCores": 79,
                     "chipsCount": 12,
                     "eeBestScore": null,
                     "name": "Belthazar",
                     "relicCores": 95,
                     "techResonance": 6220,
-                    "transmuteCores": 6
+                    "transmuteCores": 6,
+                    "xenoAssists": 6
                 },
                 "40001195": {
-                    "atk": 3756356,
+                    "atk": 3851530,
                     "awakeningCores": 217,
-                    "chipsCount": 185,
+                    "chipsCount": 187,
                     "eeBestScore": null,
                     "name": "Ӂ-ShhImB☆tm☆n",
-                    "relicCores": 313,
-                    "techResonance": 32850,
-                    "transmuteCores": 54
+                    "relicCores": 305,
+                    "techResonance": 33450,
+                    "transmuteCores": 46,
+                    "xenoAssists": 6
                 },
                 "41742773": {
-                    "atk": 1789705,
-                    "awakeningCores": 35,
+                    "atk": 2511705,
+                    "awakeningCores": 64,
                     "chipsCount": 55,
                     "eeBestScore": null,
-                    "name": "MadameMischief",
-                    "relicCores": 174,
+                    "name": "Player§23456",
+                    "relicCores": 220,
                     "techResonance": 15540,
-                    "transmuteCores": 0
+                    "transmuteCores": 38,
+                    "xenoAssists": 5
+                },
+                "42702947": {
+                    "atk": 1523761,
+                    "awakeningCores": 102,
+                    "chipsCount": 43,
+                    "eeBestScore": null,
+                    "name": null,
+                    "relicCores": 254,
+                    "techResonance": 14540,
+                    "transmuteCores": 32,
+                    "xenoAssists": 3
                 },
                 "51071110": {
-                    "atk": 2575592,
+                    "atk": 2631572,
                     "awakeningCores": 86,
-                    "chipsCount": 45,
+                    "chipsCount": 50,
                     "eeBestScore": null,
                     "name": "samwise08",
-                    "relicCores": 137,
-                    "techResonance": 18040,
-                    "transmuteCores": 38
+                    "relicCores": 132,
+                    "techResonance": 18860,
+                    "transmuteCores": 44,
+                    "xenoAssists": 5
                 },
                 "59566866": {
-                    "atk": 2540224,
+                    "atk": 2528862,
                     "awakeningCores": 95,
-                    "chipsCount": 70,
+                    "chipsCount": 74,
                     "eeBestScore": null,
                     "name": "FlyingDutchy",
-                    "relicCores": 157,
-                    "techResonance": 20050,
-                    "transmuteCores": 6
+                    "relicCores": 171,
+                    "techResonance": 20800,
+                    "transmuteCores": 12,
+                    "xenoAssists": 5
                 },
                 "60687252": {
-                    "atk": 4328929,
-                    "awakeningCores": 243,
-                    "chipsCount": 221,
+                    "atk": 4238359,
+                    "awakeningCores": 232,
+                    "chipsCount": 226,
                     "eeBestScore": null,
                     "name": "һan",
                     "relicCores": 383,
-                    "techResonance": 37800,
-                    "transmuteCores": 68
+                    "techResonance": 39000,
+                    "transmuteCores": 76,
+                    "xenoAssists": 6
                 },
                 "61865023": {
-                    "atk": 2881939,
+                    "atk": 2926017,
                     "awakeningCores": 95,
-                    "chipsCount": 67,
+                    "chipsCount": 68,
                     "eeBestScore": null,
                     "name": "RexPanda",
                     "relicCores": 181,
-                    "techResonance": 19740,
-                    "transmuteCores": 19
+                    "techResonance": 19990,
+                    "transmuteCores": 25,
+                    "xenoAssists": 5
                 },
                 "64676255": {
-                    "atk": 2643046,
+                    "atk": 2646560,
                     "awakeningCores": 93,
                     "chipsCount": 37,
                     "eeBestScore": null,
                     "name": "盾Heathcliff剣",
                     "relicCores": 159,
-                    "techResonance": 17520,
-                    "transmuteCores": 28
+                    "techResonance": 16940,
+                    "transmuteCores": 28,
+                    "xenoAssists": 6
                 },
                 "66607264": {
-                    "atk": 2365826,
-                    "awakeningCores": 76,
-                    "chipsCount": 41,
+                    "atk": 2783804,
+                    "awakeningCores": 80,
+                    "chipsCount": 42,
                     "eeBestScore": null,
                     "name": null,
-                    "relicCores": 128,
-                    "techResonance": 14160,
-                    "transmuteCores": 10
+                    "relicCores": 174,
+                    "techResonance": 14330,
+                    "transmuteCores": 38,
+                    "xenoAssists": 6
                 },
                 "70603922": {
-                    "atk": 2054625,
+                    "atk": 2056127,
                     "awakeningCores": 104,
                     "chipsCount": 47,
                     "eeBestScore": null,
                     "name": "BlackFlamE",
                     "relicCores": 138,
                     "techResonance": 17090,
-                    "transmuteCores": 2
+                    "transmuteCores": 2,
+                    "xenoAssists": 5
                 },
                 "71028860": {
-                    "atk": 2368619,
+                    "atk": 2377024,
                     "awakeningCores": 72,
                     "chipsCount": 36,
                     "eeBestScore": null,
                     "name": "Rzzza",
                     "relicCores": 143,
                     "techResonance": 11690,
-                    "transmuteCores": 20
+                    "transmuteCores": 20,
+                    "xenoAssists": 5
                 },
                 "72894129": {
-                    "atk": 2660716,
+                    "atk": 2661346,
                     "awakeningCores": 132,
                     "chipsCount": 111,
                     "eeBestScore": null,
                     "name": "NeonCBV",
                     "relicCores": 179,
                     "techResonance": 23370,
-                    "transmuteCores": 60
+                    "transmuteCores": 60,
+                    "xenoAssists": 5
                 },
                 "75174428": {
-                    "atk": 2468207,
+                    "atk": 2493897,
                     "awakeningCores": 154,
                     "chipsCount": 71,
                     "eeBestScore": null,
                     "name": "PastalaVista",
                     "relicCores": 192,
-                    "techResonance": 20310,
-                    "transmuteCores": 12
+                    "techResonance": 21070,
+                    "transmuteCores": 12,
+                    "xenoAssists": 6
                 },
                 "79510960": {
-                    "atk": 2407989,
+                    "atk": 2486301,
                     "awakeningCores": 88,
-                    "chipsCount": 60,
+                    "chipsCount": 61,
                     "eeBestScore": null,
                     "name": "theLP",
-                    "relicCores": 185,
-                    "techResonance": 17300,
-                    "transmuteCores": 11
+                    "relicCores": 186,
+                    "techResonance": 18400,
+                    "transmuteCores": 18,
+                    "xenoAssists": 5
                 },
                 "80018314": {
-                    "atk": 2032730,
-                    "awakeningCores": 113,
+                    "atk": 2061112,
+                    "awakeningCores": 116,
                     "chipsCount": 48,
                     "eeBestScore": null,
                     "name": null,
                     "relicCores": 185,
                     "techResonance": 20350,
-                    "transmuteCores": 8
+                    "transmuteCores": 8,
+                    "xenoAssists": 4
                 },
                 "80972473": {
-                    "atk": 3294265,
+                    "atk": 3364541,
                     "awakeningCores": 151,
-                    "chipsCount": 84,
+                    "chipsCount": 87,
                     "eeBestScore": null,
                     "name": "Cunner88",
                     "relicCores": 190,
-                    "techResonance": 25470,
-                    "transmuteCores": 50
+                    "techResonance": 25770,
+                    "transmuteCores": 50,
+                    "xenoAssists": 6
                 },
                 "83339881": {
-                    "atk": 3799296,
+                    "atk": 3844766,
                     "awakeningCores": 185,
-                    "chipsCount": 180,
+                    "chipsCount": 190,
                     "eeBestScore": null,
                     "name": "Fl3xas",
                     "relicCores": 305,
-                    "techResonance": 31300,
-                    "transmuteCores": 72
+                    "techResonance": 32100,
+                    "transmuteCores": 72,
+                    "xenoAssists": 6
                 },
                 "83861839": {
-                    "atk": 2484375,
+                    "atk": 2510975,
                     "awakeningCores": 54,
-                    "chipsCount": 55,
+                    "chipsCount": 56,
                     "eeBestScore": null,
                     "name": "groggen",
                     "relicCores": 121,
-                    "techResonance": 15260,
-                    "transmuteCores": 38
+                    "techResonance": 15970,
+                    "transmuteCores": 38,
+                    "xenoAssists": 5
                 },
                 "87244358": {
-                    "atk": 3414887,
+                    "atk": 3331607,
                     "awakeningCores": 177,
-                    "chipsCount": 119,
+                    "chipsCount": 134,
                     "eeBestScore": null,
                     "name": "神Sterben死",
                     "relicCores": 208,
-                    "techResonance": 28620,
-                    "transmuteCores": 48
+                    "techResonance": 30420,
+                    "transmuteCores": 54,
+                    "xenoAssists": 6
                 },
                 "87954282": {
-                    "atk": 2693725,
+                    "atk": 2707565,
                     "awakeningCores": 121,
-                    "chipsCount": 79,
+                    "chipsCount": 80,
                     "eeBestScore": null,
                     "name": "SngphO",
-                    "relicCores": 220,
-                    "techResonance": 22510,
-                    "transmuteCores": 80
+                    "relicCores": 228,
+                    "techResonance": 22630,
+                    "transmuteCores": 80,
+                    "xenoAssists": 5
                 },
                 "88203044": {
-                    "atk": 2562837,
+                    "atk": 2614861,
                     "awakeningCores": 71,
-                    "chipsCount": 63,
+                    "chipsCount": 68,
                     "eeBestScore": null,
                     "name": "p88203044",
                     "relicCores": 131,
-                    "techResonance": 16490,
-                    "transmuteCores": 26
-                },
-                "89511116": {
-                    "atk": 2289245,
-                    "awakeningCores": 93,
-                    "chipsCount": 57,
-                    "eeBestScore": null,
-                    "name": "EMBALOCO",
-                    "relicCores": 190,
-                    "techResonance": 16490,
-                    "transmuteCores": 22
+                    "techResonance": 16850,
+                    "transmuteCores": 38,
+                    "xenoAssists": 6
                 }
             },
             "name": "Freedomˢᵗʳᵃʸ",
-            "totalAtk": 84902938,
-            "totalAwakeningCores": 3772,
-            "totalChips": 2719,
+            "totalAtk": 86250932,
+            "totalAwakeningCores": 3776,
+            "totalChips": 2802,
             "totalEe": null,
-            "totalRelicCores": 6011,
-            "totalTechResonance": 644120,
-            "totalTransmuteCores": 1157
+            "totalRelicCores": 6195,
+            "totalTechResonance": 658750,
+            "totalTransmuteCores": 1276
         }
     };
 if (typeof module !== 'undefined' && module.exports) {
