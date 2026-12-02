@@ -242,14 +242,14 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-03T02:04:13.607777+11:00",
-    "total": 149600,
+    "updatedAt": "2026-12-03T02:57:05.008054+11:00",
+    "total": 150800,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 14100
+        "score": 14200
       },
       {
         "uid": 36484758,
@@ -273,7 +273,7 @@
         "uid": 10754439,
         "name": "HakiLuffy",
         "rank": 5,
-        "score": 10700
+        "score": 11000
       },
       {
         "uid": 18115624,
@@ -300,16 +300,16 @@
         "score": 6000
       },
       {
-        "uid": 59566866,
-        "name": "FlyingDutchy",
-        "rank": 10,
-        "score": 4900
-      },
-      {
         "uid": 64676255,
         "name": "盾Heathcliff剣",
+        "rank": 10,
+        "score": 5200
+      },
+      {
+        "uid": 59566866,
+        "name": "FlyingDutchy",
         "rank": 11,
-        "score": 4800
+        "score": 4900
       },
       {
         "uid": 80972473,
@@ -327,7 +327,7 @@
         "uid": 79510960,
         "name": "theLP",
         "rank": 14,
-        "score": 3600
+        "score": 4000
       },
       {
         "uid": 88203044,
