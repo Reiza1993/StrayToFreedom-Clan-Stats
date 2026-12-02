@@ -242,8 +242,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-02T23:03:53.382873+11:00",
-    "total": 148200,
+    "updatedAt": "2026-12-03T01:04:06.574323+11:00",
+    "total": 149000,
     "members": [
       {
         "uid": 36484758,
@@ -255,7 +255,7 @@
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 2,
-        "score": 13900
+        "score": 14000
       },
       {
         "uid": 66607264,
@@ -279,7 +279,7 @@
         "uid": 18115624,
         "name": "Oopsie-Daisy",
         "rank": 6,
-        "score": 8700
+        "score": 9000
       },
       {
         "uid": 112772047,
@@ -342,32 +342,32 @@
         "score": 3200
       },
       {
+        "uid": 87244358,
+        "name": "神Sterben死",
+        "rank": 17,
+        "score": 3200
+      },
+      {
         "uid": 83339881,
         "name": "Fl3xas",
-        "rank": 17,
+        "rank": 18,
         "score": 2900
       },
       {
         "uid": 100876140,
         "name": "Scoundrel536",
-        "rank": 18,
+        "rank": 19,
         "score": 2800
       },
       {
         "uid": 83861839,
         "name": "groggen",
-        "rank": 19,
+        "rank": 20,
         "score": 2800
       },
       {
         "uid": 30658936,
         "name": "Gritchen",
-        "rank": 20,
-        "score": 2800
-      },
-      {
-        "uid": 87244358,
-        "name": "神Sterben死",
         "rank": 21,
         "score": 2800
       },
