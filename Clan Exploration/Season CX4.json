@@ -242,18 +242,18 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-03T01:04:06.574323+11:00",
-    "total": 149000,
+    "updatedAt": "2026-12-03T02:04:13.607777+11:00",
+    "total": 149600,
     "members": [
-      {
-        "uid": 36484758,
-        "name": "Belthazar",
-        "rank": 1,
-        "score": 14000
-      },
       {
         "uid": 29321884,
         "name": "RABBIT5",
+        "rank": 1,
+        "score": 14100
+      },
+      {
+        "uid": 36484758,
+        "name": "Belthazar",
         "rank": 2,
         "score": 14000
       },
@@ -285,7 +285,7 @@
         "uid": 112772047,
         "name": "VictorMolusco",
         "rank": 7,
-        "score": 8400
+        "score": 8500
       },
       {
         "uid": 26277677,
@@ -300,16 +300,16 @@
         "score": 6000
       },
       {
-        "uid": 64676255,
-        "name": "盾Heathcliff剣",
-        "rank": 10,
-        "score": 4800
-      },
-      {
         "uid": 59566866,
         "name": "FlyingDutchy",
+        "rank": 10,
+        "score": 4900
+      },
+      {
+        "uid": 64676255,
+        "name": "盾Heathcliff剣",
         "rank": 11,
-        "score": 4500
+        "score": 4800
       },
       {
         "uid": 80972473,
