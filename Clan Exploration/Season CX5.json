@@ -7,14 +7,14 @@
   "previousSeasonFinalTotal": 150800,
   "milestoneSnapshot": null,
   "cxRank": {
-    "updatedAt": "2026-12-04T04:59:01.792186+11:00",
-    "total": 31700,
+    "updatedAt": "2026-12-04T05:59:07.151825+11:00",
+    "total": 32800,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 2500
+        "score": 2800
       },
       {
         "uid": 66607264,
@@ -35,16 +35,16 @@
         "score": 2000
       },
       {
-        "uid": 88203044,
-        "name": "p88203044",
-        "rank": 5,
-        "score": 1700
-      },
-      {
         "uid": 103516442,
         "name": "DAYO-P",
+        "rank": 5,
+        "score": 2000
+      },
+      {
+        "uid": 88203044,
+        "name": "p88203044",
         "rank": 6,
-        "score": 1600
+        "score": 1700
       },
       {
         "uid": 18115624,
@@ -152,7 +152,7 @@
         "uid": 30658936,
         "name": "Gritchen",
         "rank": 24,
-        "score": 400
+        "score": 800
       },
       {
         "uid": 11463573,
