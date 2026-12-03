@@ -7,14 +7,14 @@
   "previousSeasonFinalTotal": 150800,
   "milestoneSnapshot": null,
   "cxRank": {
-    "updatedAt": "2026-12-04T00:58:38.963809+11:00",
-    "total": 25400,
+    "updatedAt": "2026-12-04T01:58:43.321247+11:00",
+    "total": 25900,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 2100
+        "score": 2200
       },
       {
         "uid": 83339881,
@@ -113,38 +113,38 @@
         "score": 800
       },
       {
+        "uid": 79510960,
+        "name": "theLP",
+        "rank": 18,
+        "score": 800
+      },
+      {
         "uid": 112772047,
         "name": "VictorMolusco",
-        "rank": 18,
+        "rank": 19,
         "score": 600
       },
       {
         "uid": 30658936,
         "name": "Gritchen",
-        "rank": 19,
+        "rank": 20,
         "score": 400
       },
       {
         "uid": 64676255,
         "name": "盾Heathcliff剣",
-        "rank": 20,
+        "rank": 21,
         "score": 400
       },
       {
         "uid": 80972473,
         "name": "Cunner88",
-        "rank": 21,
+        "rank": 22,
         "score": 400
       },
       {
         "uid": 11463573,
         "name": "faxnem",
-        "rank": 22,
-        "score": 400
-      },
-      {
-        "uid": 79510960,
-        "name": "theLP",
         "rank": 23,
         "score": 400
       },
