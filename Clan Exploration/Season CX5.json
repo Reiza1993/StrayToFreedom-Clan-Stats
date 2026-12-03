@@ -7,8 +7,8 @@
   "previousSeasonFinalTotal": 150800,
   "milestoneSnapshot": null,
   "cxRank": {
-    "updatedAt": "2026-12-03T21:58:27.303082+11:00",
-    "total": 21100,
+    "updatedAt": "2026-12-03T22:58:31.234179+11:00",
+    "total": 23200,
     "members": [
       {
         "uid": 29321884,
@@ -20,19 +20,19 @@
         "uid": 83339881,
         "name": "Fl3xas",
         "rank": 2,
-        "score": 1600
-      },
-      {
-        "uid": 66607264,
-        "name": null,
-        "rank": 3,
-        "score": 1600
+        "score": 2000
       },
       {
         "uid": 36484758,
         "name": "Belthazar",
+        "rank": 3,
+        "score": 1900
+      },
+      {
+        "uid": 66607264,
+        "name": null,
         "rank": 4,
-        "score": 1600
+        "score": 1800
       },
       {
         "uid": 103516442,
@@ -47,46 +47,46 @@
         "score": 1300
       },
       {
-        "uid": 42702947,
-        "name": null,
-        "rank": 7,
-        "score": 1000
-      },
-      {
         "uid": 18115624,
         "name": "Oopsie-Daisy",
+        "rank": 7,
+        "score": 1300
+      },
+      {
+        "uid": 113690788,
+        "name": "Apathy_",
         "rank": 8,
-        "score": 900
+        "score": 1200
+      },
+      {
+        "uid": 10754439,
+        "name": "HakiLuffy",
+        "rank": 9,
+        "score": 1100
+      },
+      {
+        "uid": 42702947,
+        "name": null,
+        "rank": 10,
+        "score": 1000
       },
       {
         "uid": 59566866,
         "name": "FlyingDutchy",
-        "rank": 9,
+        "rank": 11,
         "score": 900
       },
       {
         "uid": 119191315,
         "name": "Gol.D.蒂咪",
-        "rank": 10,
+        "rank": 12,
         "score": 900
-      },
-      {
-        "uid": 113690788,
-        "name": "Apathy_",
-        "rank": 11,
-        "score": 800
       },
       {
         "uid": 80018314,
         "name": null,
-        "rank": 12,
-        "score": 800
-      },
-      {
-        "uid": 10754439,
-        "name": "HakiLuffy",
         "rank": 13,
-        "score": 700
+        "score": 800
       },
       {
         "uid": 112772047,
