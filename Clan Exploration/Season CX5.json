@@ -7,14 +7,14 @@
   "previousSeasonFinalTotal": 150800,
   "milestoneSnapshot": null,
   "cxRank": {
-    "updatedAt": "2026-12-03T19:58:18.761418+11:00",
-    "total": 19300,
+    "updatedAt": "2026-12-03T20:58:22.901307+11:00",
+    "total": 19900,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 1700
+        "score": 2100
       },
       {
         "uid": 83339881,
@@ -65,20 +65,20 @@
         "score": 900
       },
       {
+        "uid": 119191315,
+        "name": "Gol.D.蒂咪",
+        "rank": 10,
+        "score": 900
+      },
+      {
         "uid": 113690788,
         "name": "Apathy_",
-        "rank": 10,
+        "rank": 11,
         "score": 800
       },
       {
         "uid": 10754439,
         "name": "HakiLuffy",
-        "rank": 11,
-        "score": 700
-      },
-      {
-        "uid": 119191315,
-        "name": "Gol.D.蒂咪",
         "rank": 12,
         "score": 700
       },
