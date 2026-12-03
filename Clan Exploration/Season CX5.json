@@ -7,8 +7,8 @@
   "previousSeasonFinalTotal": 150800,
   "milestoneSnapshot": null,
   "cxRank": {
-    "updatedAt": "2026-12-03T13:57:52.064523+11:00",
-    "total": 10200,
+    "updatedAt": "2026-12-03T14:57:56.567453+11:00",
+    "total": 11500,
     "members": [
       {
         "uid": 29321884,
@@ -20,7 +20,7 @@
         "uid": 66607264,
         "name": null,
         "rank": 2,
-        "score": 1100
+        "score": 1200
       },
       {
         "uid": 83339881,
@@ -107,98 +107,98 @@
         "score": 400
       },
       {
+        "uid": 60687252,
+        "name": "һan",
+        "rank": 17,
+        "score": 400
+      },
+      {
+        "uid": 119191315,
+        "name": "Gol.D.蒂咪",
+        "rank": 18,
+        "score": 400
+      },
+      {
+        "uid": 10754439,
+        "name": "HakiLuffy",
+        "rank": 19,
+        "score": 400
+      },
+      {
         "uid": 71028860,
         "name": "Rzzza",
-        "rank": 17,
+        "rank": 20,
         "score": 0
       },
       {
         "uid": 108860725,
         "name": "RetinaDNA",
-        "rank": 18,
+        "rank": 21,
         "score": 0
       },
       {
         "uid": 41742773,
         "name": "Player§23456",
-        "rank": 19,
+        "rank": 22,
         "score": 0
       },
       {
         "uid": 40001195,
         "name": "Ӂ-ShhImB☆tm☆n",
-        "rank": 20,
-        "score": 0
-      },
-      {
-        "uid": 119191315,
-        "name": "Gol.D.蒂咪",
-        "rank": 21,
-        "score": 0
-      },
-      {
-        "uid": 60687252,
-        "name": "һan",
-        "rank": 22,
+        "rank": 23,
         "score": 0
       },
       {
         "uid": 51071110,
         "name": "samwise08",
-        "rank": 23,
+        "rank": 24,
         "score": 0
       },
       {
         "uid": 79510960,
         "name": "theLP",
-        "rank": 24,
+        "rank": 25,
         "score": 0
       },
       {
         "uid": 80018314,
         "name": null,
-        "rank": 25,
+        "rank": 26,
         "score": 0
       },
       {
         "uid": 61865023,
         "name": "RexPanda",
-        "rank": 26,
+        "rank": 27,
         "score": 0
       },
       {
         "uid": 108546985,
         "name": "pumpenjoe",
-        "rank": 27,
+        "rank": 28,
         "score": 0
       },
       {
         "uid": 87954282,
         "name": "SngphO",
-        "rank": 28,
+        "rank": 29,
         "score": 0
       },
       {
         "uid": 115742768,
         "name": "SterbyTools",
-        "rank": 29,
+        "rank": 30,
         "score": 0
       },
       {
         "uid": 35869301,
         "name": "Toddlerr",
-        "rank": 30,
+        "rank": 31,
         "score": 0
       },
       {
         "uid": 27113479,
         "name": "silverxz",
-        "rank": 31,
-        "score": 0
-      },
-      {
-        "uid": 10754439,
-        "name": "HakiLuffy",
         "rank": 32,
         "score": 0
       },
