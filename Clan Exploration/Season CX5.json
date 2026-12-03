@@ -7,8 +7,8 @@
   "previousSeasonFinalTotal": 150800,
   "milestoneSnapshot": null,
   "cxRank": {
-    "updatedAt": "2026-12-03T22:58:31.234179+11:00",
-    "total": 23200,
+    "updatedAt": "2026-12-03T23:58:35.780763+11:00",
+    "total": 25100,
     "members": [
       {
         "uid": 29321884,
@@ -26,7 +26,7 @@
         "uid": 36484758,
         "name": "Belthazar",
         "rank": 3,
-        "score": 1900
+        "score": 2000
       },
       {
         "uid": 66607264,
@@ -71,86 +71,86 @@
         "score": 1000
       },
       {
+        "uid": 80018314,
+        "name": null,
+        "rank": 11,
+        "score": 1000
+      },
+      {
         "uid": 59566866,
         "name": "FlyingDutchy",
-        "rank": 11,
+        "rank": 12,
         "score": 900
       },
       {
         "uid": 119191315,
         "name": "Gol.D.蒂咪",
-        "rank": 12,
+        "rank": 13,
         "score": 900
       },
       {
-        "uid": 80018314,
-        "name": null,
-        "rank": 13,
+        "uid": 83861839,
+        "name": "groggen",
+        "rank": 14,
+        "score": 800
+      },
+      {
+        "uid": 87244358,
+        "name": "神Sterben死",
+        "rank": 15,
+        "score": 800
+      },
+      {
+        "uid": 60687252,
+        "name": "һan",
+        "rank": 16,
+        "score": 800
+      },
+      {
+        "uid": 26277677,
+        "name": "BobBobberson",
+        "rank": 17,
         "score": 800
       },
       {
         "uid": 112772047,
         "name": "VictorMolusco",
-        "rank": 14,
+        "rank": 18,
         "score": 600
       },
       {
         "uid": 30658936,
         "name": "Gritchen",
-        "rank": 15,
+        "rank": 19,
         "score": 400
       },
       {
         "uid": 64676255,
         "name": "盾Heathcliff剣",
-        "rank": 16,
+        "rank": 20,
         "score": 400
       },
       {
         "uid": 80972473,
         "name": "Cunner88",
-        "rank": 17,
-        "score": 400
-      },
-      {
-        "uid": 26277677,
-        "name": "BobBobberson",
-        "rank": 18,
-        "score": 400
-      },
-      {
-        "uid": 87244358,
-        "name": "神Sterben死",
-        "rank": 19,
-        "score": 400
-      },
-      {
-        "uid": 60687252,
-        "name": "һan",
-        "rank": 20,
+        "rank": 21,
         "score": 400
       },
       {
         "uid": 11463573,
         "name": "faxnem",
-        "rank": 21,
+        "rank": 22,
         "score": 400
       },
       {
         "uid": 79510960,
         "name": "theLP",
-        "rank": 22,
+        "rank": 23,
         "score": 400
       },
       {
         "uid": 87954282,
         "name": "SngphO",
-        "rank": 23,
-        "score": 400
-      },
-      {
-        "uid": 83861839,
-        "name": "groggen",
         "rank": 24,
         "score": 400
       },
