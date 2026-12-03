@@ -7,8 +7,8 @@
   "previousSeasonFinalTotal": 150800,
   "milestoneSnapshot": null,
   "cxRank": {
-    "updatedAt": "2026-12-03T23:58:35.780763+11:00",
-    "total": 25100,
+    "updatedAt": "2026-12-04T00:58:38.963809+11:00",
+    "total": 25400,
     "members": [
       {
         "uid": 29321884,
@@ -59,32 +59,32 @@
         "score": 1200
       },
       {
+        "uid": 119191315,
+        "name": "Gol.D.蒂咪",
+        "rank": 9,
+        "score": 1200
+      },
+      {
         "uid": 10754439,
         "name": "HakiLuffy",
-        "rank": 9,
+        "rank": 10,
         "score": 1100
       },
       {
         "uid": 42702947,
         "name": null,
-        "rank": 10,
+        "rank": 11,
         "score": 1000
       },
       {
         "uid": 80018314,
         "name": null,
-        "rank": 11,
+        "rank": 12,
         "score": 1000
       },
       {
         "uid": 59566866,
         "name": "FlyingDutchy",
-        "rank": 12,
-        "score": 900
-      },
-      {
-        "uid": 119191315,
-        "name": "Gol.D.蒂咪",
         "rank": 13,
         "score": 900
       },
