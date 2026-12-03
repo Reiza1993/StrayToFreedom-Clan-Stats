@@ -7,8 +7,8 @@
   "previousSeasonFinalTotal": 150800,
   "milestoneSnapshot": null,
   "cxRank": {
-    "updatedAt": "2026-12-03T11:57:43.580927+11:00",
-    "total": 7900,
+    "updatedAt": "2026-12-03T12:57:47.314449+11:00",
+    "total": 8900,
     "members": [
       {
         "uid": 29321884,
@@ -17,74 +17,74 @@
         "score": 1200
       },
       {
+        "uid": 66607264,
+        "name": null,
+        "rank": 2,
+        "score": 1100
+      },
+      {
         "uid": 83339881,
         "name": "Fl3xas",
-        "rank": 2,
+        "rank": 3,
         "score": 800
       },
       {
-        "uid": 66607264,
-        "name": null,
-        "rank": 3,
+        "uid": 36484758,
+        "name": "Belthazar",
+        "rank": 4,
         "score": 800
       },
       {
         "uid": 103516442,
         "name": "DAYO-P",
-        "rank": 4,
+        "rank": 5,
+        "score": 700
+      },
+      {
+        "uid": 88203044,
+        "name": "p88203044",
+        "rank": 6,
         "score": 700
       },
       {
         "uid": 112772047,
         "name": "VictorMolusco",
-        "rank": 5,
+        "rank": 7,
         "score": 600
       },
       {
         "uid": 18115624,
         "name": "Oopsie-Daisy",
-        "rank": 6,
+        "rank": 8,
         "score": 500
       },
       {
         "uid": 59566866,
         "name": "FlyingDutchy",
-        "rank": 7,
+        "rank": 9,
         "score": 500
       },
       {
         "uid": 42702947,
         "name": null,
-        "rank": 8,
+        "rank": 10,
         "score": 400
       },
       {
         "uid": 30658936,
         "name": "Gritchen",
-        "rank": 9,
+        "rank": 11,
         "score": 400
       },
       {
         "uid": 113690788,
         "name": "Apathy_",
-        "rank": 10,
+        "rank": 12,
         "score": 400
       },
       {
         "uid": 64676255,
         "name": "盾Heathcliff剣",
-        "rank": 11,
-        "score": 400
-      },
-      {
-        "uid": 36484758,
-        "name": "Belthazar",
-        "rank": 12,
-        "score": 400
-      },
-      {
-        "uid": 88203044,
-        "name": "p88203044",
         "rank": 13,
         "score": 400
       },
