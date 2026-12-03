@@ -7,8 +7,8 @@
   "previousSeasonFinalTotal": 150800,
   "milestoneSnapshot": null,
   "cxRank": {
-    "updatedAt": "2026-12-03T18:58:14.189547+11:00",
-    "total": 17700,
+    "updatedAt": "2026-12-03T19:58:18.761418+11:00",
+    "total": 19300,
     "members": [
       {
         "uid": 29321884,
@@ -53,40 +53,40 @@
         "score": 1000
       },
       {
+        "uid": 18115624,
+        "name": "Oopsie-Daisy",
+        "rank": 8,
+        "score": 900
+      },
+      {
+        "uid": 59566866,
+        "name": "FlyingDutchy",
+        "rank": 9,
+        "score": 900
+      },
+      {
         "uid": 113690788,
         "name": "Apathy_",
-        "rank": 8,
+        "rank": 10,
         "score": 800
       },
       {
         "uid": 10754439,
         "name": "HakiLuffy",
-        "rank": 9,
+        "rank": 11,
         "score": 700
       },
       {
         "uid": 119191315,
         "name": "Gol.D.蒂咪",
-        "rank": 10,
+        "rank": 12,
         "score": 700
       },
       {
         "uid": 112772047,
         "name": "VictorMolusco",
-        "rank": 11,
-        "score": 600
-      },
-      {
-        "uid": 18115624,
-        "name": "Oopsie-Daisy",
-        "rank": 12,
-        "score": 500
-      },
-      {
-        "uid": 59566866,
-        "name": "FlyingDutchy",
         "rank": 13,
-        "score": 500
+        "score": 600
       },
       {
         "uid": 30658936,
@@ -149,98 +149,98 @@
         "score": 400
       },
       {
+        "uid": 83861839,
+        "name": "groggen",
+        "rank": 24,
+        "score": 400
+      },
+      {
+        "uid": 27113479,
+        "name": "silverxz",
+        "rank": 25,
+        "score": 400
+      },
+      {
         "uid": 71028860,
         "name": "Rzzza",
-        "rank": 24,
+        "rank": 26,
         "score": 0
       },
       {
         "uid": 108860725,
         "name": "RetinaDNA",
-        "rank": 25,
+        "rank": 27,
         "score": 0
       },
       {
         "uid": 41742773,
         "name": "Player§23456",
-        "rank": 26,
+        "rank": 28,
         "score": 0
       },
       {
         "uid": 40001195,
         "name": "Ӂ-ShhImB☆tm☆n",
-        "rank": 27,
+        "rank": 29,
         "score": 0
       },
       {
         "uid": 51071110,
         "name": "samwise08",
-        "rank": 28,
+        "rank": 30,
         "score": 0
       },
       {
         "uid": 61865023,
         "name": "RexPanda",
-        "rank": 29,
+        "rank": 31,
         "score": 0
       },
       {
         "uid": 108546985,
         "name": "pumpenjoe",
-        "rank": 30,
+        "rank": 32,
         "score": 0
       },
       {
         "uid": 115742768,
         "name": "SterbyTools",
-        "rank": 31,
+        "rank": 33,
         "score": 0
       },
       {
         "uid": 35869301,
         "name": "Toddlerr",
-        "rank": 32,
-        "score": 0
-      },
-      {
-        "uid": 27113479,
-        "name": "silverxz",
-        "rank": 33,
+        "rank": 34,
         "score": 0
       },
       {
         "uid": 70603922,
         "name": "BlackFlamE",
-        "rank": 34,
+        "rank": 35,
         "score": 0
       },
       {
         "uid": 75174428,
         "name": "PastalaVista",
-        "rank": 35,
+        "rank": 36,
         "score": 0
       },
       {
         "uid": 72894129,
         "name": "NeonCBV",
-        "rank": 36,
+        "rank": 37,
         "score": 0
       },
       {
         "uid": 106162623,
         "name": "gubrax",
-        "rank": 37,
+        "rank": 38,
         "score": 0
       },
       {
         "uid": 100876140,
         "name": "Scoundrel536",
-        "rank": 38,
-        "score": 0
-      },
-      {
-        "uid": 83861839,
-        "name": "groggen",
         "rank": 39,
         "score": 0
       },
