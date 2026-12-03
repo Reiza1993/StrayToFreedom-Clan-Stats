@@ -7,14 +7,14 @@
   "previousSeasonFinalTotal": 150800,
   "milestoneSnapshot": null,
   "cxRank": {
-    "updatedAt": "2026-12-04T07:59:15.868372+11:00",
-    "total": 35700,
+    "updatedAt": "2026-12-04T08:59:19.900258+11:00",
+    "total": 38400,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 2800
+        "score": 3200
       },
       {
         "uid": 66607264,
@@ -50,61 +50,61 @@
         "uid": 18115624,
         "name": "Oopsie-Daisy",
         "rank": 7,
-        "score": 1600
+        "score": 2000
+      },
+      {
+        "uid": 42702947,
+        "name": null,
+        "rank": 8,
+        "score": 1800
       },
       {
         "uid": 83861839,
         "name": "groggen",
-        "rank": 8,
+        "rank": 9,
         "score": 1600
       },
       {
         "uid": 10754439,
         "name": "HakiLuffy",
-        "rank": 9,
+        "rank": 10,
         "score": 1500
       },
       {
-        "uid": 42702947,
-        "name": null,
-        "rank": 10,
-        "score": 1400
+        "uid": 79510960,
+        "name": "theLP",
+        "rank": 11,
+        "score": 1500
       },
       {
         "uid": 113690788,
         "name": "Apathy_",
-        "rank": 11,
+        "rank": 12,
+        "score": 1400
+      },
+      {
+        "uid": 112772047,
+        "name": "VictorMolusco",
+        "rank": 13,
         "score": 1400
       },
       {
         "uid": 59566866,
         "name": "FlyingDutchy",
-        "rank": 12,
+        "rank": 14,
         "score": 1300
       },
       {
         "uid": 119191315,
         "name": "Gol.D.蒂咪",
-        "rank": 13,
+        "rank": 15,
         "score": 1200
       },
       {
         "uid": 80018314,
         "name": null,
-        "rank": 14,
-        "score": 1200
-      },
-      {
-        "uid": 79510960,
-        "name": "theLP",
-        "rank": 15,
-        "score": 1200
-      },
-      {
-        "uid": 112772047,
-        "name": "VictorMolusco",
         "rank": 16,
-        "score": 1000
+        "score": 1200
       },
       {
         "uid": 87244358,
@@ -155,20 +155,20 @@
         "score": 800
       },
       {
+        "uid": 108860725,
+        "name": "RetinaDNA",
+        "rank": 25,
+        "score": 800
+      },
+      {
         "uid": 11463573,
         "name": "faxnem",
-        "rank": 25,
+        "rank": 26,
         "score": 400
       },
       {
         "uid": 51071110,
         "name": "samwise08",
-        "rank": 26,
-        "score": 400
-      },
-      {
-        "uid": 108860725,
-        "name": "RetinaDNA",
         "rank": 27,
         "score": 400
       },
@@ -185,14 +185,14 @@
         "score": 400
       },
       {
-        "uid": 71028860,
-        "name": "Rzzza",
-        "rank": 30,
-        "score": 0
-      },
-      {
         "uid": 41742773,
         "name": "Player§23456",
+        "rank": 30,
+        "score": 400
+      },
+      {
+        "uid": 71028860,
+        "name": "Rzzza",
         "rank": 31,
         "score": 0
       },
