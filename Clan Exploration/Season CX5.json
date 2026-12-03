@@ -7,8 +7,8 @@
   "previousSeasonFinalTotal": 150800,
   "milestoneSnapshot": null,
   "cxRank": {
-    "updatedAt": "2026-12-04T08:59:19.900258+11:00",
-    "total": 38400,
+    "updatedAt": "2026-12-04T09:59:24.523398+11:00",
+    "total": 40000,
     "members": [
       {
         "uid": 29321884,
@@ -20,25 +20,25 @@
         "uid": 66607264,
         "name": null,
         "rank": 2,
-        "score": 2400
+        "score": 2800
+      },
+      {
+        "uid": 88203044,
+        "name": "p88203044",
+        "rank": 3,
+        "score": 2500
       },
       {
         "uid": 36484758,
         "name": "Belthazar",
-        "rank": 3,
+        "rank": 4,
         "score": 2400
       },
       {
         "uid": 83339881,
         "name": "Fl3xas",
-        "rank": 4,
-        "score": 2200
-      },
-      {
-        "uid": 88203044,
-        "name": "p88203044",
         "rank": 5,
-        "score": 2100
+        "score": 2200
       },
       {
         "uid": 103516442,
@@ -59,28 +59,28 @@
         "score": 1800
       },
       {
+        "uid": 113690788,
+        "name": "Apathy_",
+        "rank": 9,
+        "score": 1800
+      },
+      {
         "uid": 83861839,
         "name": "groggen",
-        "rank": 9,
+        "rank": 10,
         "score": 1600
       },
       {
         "uid": 10754439,
         "name": "HakiLuffy",
-        "rank": 10,
+        "rank": 11,
         "score": 1500
       },
       {
         "uid": 79510960,
         "name": "theLP",
-        "rank": 11,
-        "score": 1500
-      },
-      {
-        "uid": 113690788,
-        "name": "Apathy_",
         "rank": 12,
-        "score": 1400
+        "score": 1500
       },
       {
         "uid": 112772047,
@@ -110,7 +110,7 @@
         "uid": 87244358,
         "name": "神Sterben死",
         "rank": 17,
-        "score": 800
+        "score": 1200
       },
       {
         "uid": 60687252,
