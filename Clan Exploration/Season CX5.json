@@ -254,14 +254,14 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-04T19:00:27.432375+11:00",
-    "total": 53500,
+    "updatedAt": "2026-12-04T20:00:34.505020+11:00",
+    "total": 54600,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 4100
+        "score": 4400
       },
       {
         "uid": 36484758,
@@ -294,34 +294,34 @@
         "score": 2600
       },
       {
+        "uid": 18115624,
+        "name": "Oopsie-Daisy",
+        "rank": 7,
+        "score": 2400
+      },
+      {
         "uid": 10754439,
         "name": "HakiLuffy",
-        "rank": 7,
+        "rank": 8,
         "score": 2300
       },
       {
         "uid": 42702947,
         "name": null,
-        "rank": 8,
+        "rank": 9,
         "score": 2200
       },
       {
         "uid": 113690788,
         "name": "Apathy_",
-        "rank": 9,
+        "rank": 10,
         "score": 2200
       },
       {
         "uid": 112772047,
         "name": "VictorMolusco",
-        "rank": 10,
-        "score": 2200
-      },
-      {
-        "uid": 18115624,
-        "name": "Oopsie-Daisy",
         "rank": 11,
-        "score": 2000
+        "score": 2200
       },
       {
         "uid": 83861839,
@@ -390,14 +390,14 @@
         "score": 1200
       },
       {
-        "uid": 87954282,
-        "name": "SngphO",
-        "rank": 23,
-        "score": 800
-      },
-      {
         "uid": 27113479,
         "name": "silverxz",
+        "rank": 23,
+        "score": 1200
+      },
+      {
+        "uid": 87954282,
+        "name": "SngphO",
         "rank": 24,
         "score": 800
       },
@@ -500,8 +500,8 @@
     ]
   },
   "cxBoss": {
-    "updatedAt": "2026-12-04T19:00:27.432375+11:00",
-    "total": 15286,
+    "updatedAt": "2026-12-04T20:00:34.505020+11:00",
+    "total": 15689,
     "members": [
       {
         "uid": 83339881,
@@ -618,128 +618,128 @@
         "score": 702
       },
       {
+        "uid": 18115624,
+        "name": "Oopsie-Daisy",
+        "rank": 20,
+        "score": 403
+      },
+      {
         "uid": 115742768,
         "name": "SterbyTools",
-        "rank": 20,
+        "rank": 21,
         "score": 183
       },
       {
         "uid": 64676255,
         "name": "盾Heathcliff剣",
-        "rank": 21,
+        "rank": 22,
         "score": 0
       },
       {
         "uid": 71028860,
         "name": "Rzzza",
-        "rank": 22,
+        "rank": 23,
         "score": 0
       },
       {
         "uid": 41742773,
         "name": "Player§23456",
-        "rank": 23,
+        "rank": 24,
         "score": 0
       },
       {
         "uid": 40001195,
         "name": "Ӂ-ShhImB☆tm☆n",
-        "rank": 24,
+        "rank": 25,
         "score": 0
       },
       {
         "uid": 119191315,
         "name": "Gol.D.蒂咪",
-        "rank": 25,
+        "rank": 26,
         "score": 0
       },
       {
         "uid": 51071110,
         "name": "samwise08",
-        "rank": 26,
+        "rank": 27,
         "score": 0
       },
       {
         "uid": 79510960,
         "name": "theLP",
-        "rank": 27,
+        "rank": 28,
         "score": 0
       },
       {
         "uid": 87954282,
         "name": "SngphO",
-        "rank": 28,
+        "rank": 29,
         "score": 0
       },
       {
         "uid": 35869301,
         "name": "Toddlerr",
-        "rank": 29,
+        "rank": 30,
         "score": 0
       },
       {
         "uid": 66607264,
         "name": null,
-        "rank": 30,
+        "rank": 31,
         "score": 0
       },
       {
         "uid": 27113479,
         "name": "silverxz",
-        "rank": 31,
+        "rank": 32,
         "score": 0
       },
       {
         "uid": 59566866,
         "name": "FlyingDutchy",
-        "rank": 32,
+        "rank": 33,
         "score": 0
       },
       {
         "uid": 88203044,
         "name": "p88203044",
-        "rank": 33,
+        "rank": 34,
         "score": 0
       },
       {
         "uid": 70603922,
         "name": "BlackFlamE",
-        "rank": 34,
+        "rank": 35,
         "score": 0
       },
       {
         "uid": 75174428,
         "name": "PastalaVista",
-        "rank": 35,
+        "rank": 36,
         "score": 0
       },
       {
         "uid": 72894129,
         "name": "NeonCBV",
-        "rank": 36,
+        "rank": 37,
         "score": 0
       },
       {
         "uid": 80972473,
         "name": "Cunner88",
-        "rank": 37,
+        "rank": 38,
         "score": 0
       },
       {
         "uid": 29904762,
         "name": "Cheeselife",
-        "rank": 38,
+        "rank": 39,
         "score": 0
       },
       {
         "uid": 87244358,
         "name": "神Sterben死",
-        "rank": 39,
-        "score": 0
-      },
-      {
-        "uid": 18115624,
-        "name": "Oopsie-Daisy",
         "rank": 40,
         "score": 0
       }
