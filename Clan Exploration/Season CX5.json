@@ -254,8 +254,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-04T13:59:51.319661+11:00",
-    "total": 47000,
+    "updatedAt": "2026-12-04T14:59:57.425995+11:00",
+    "total": 48200,
     "members": [
       {
         "uid": 29321884,
@@ -282,16 +282,16 @@
         "score": 2900
       },
       {
-        "uid": 103516442,
-        "name": "DAYO-P",
-        "rank": 5,
-        "score": 2400
-      },
-      {
         "uid": 83339881,
         "name": "Fl3xas",
+        "rank": 5,
+        "score": 2600
+      },
+      {
+        "uid": 103516442,
+        "name": "DAYO-P",
         "rank": 6,
-        "score": 2200
+        "score": 2400
       },
       {
         "uid": 18115624,
@@ -312,40 +312,40 @@
         "score": 1900
       },
       {
+        "uid": 79510960,
+        "name": "theLP",
+        "rank": 10,
+        "score": 1900
+      },
+      {
         "uid": 113690788,
         "name": "Apathy_",
-        "rank": 10,
+        "rank": 11,
         "score": 1800
       },
       {
         "uid": 112772047,
         "name": "VictorMolusco",
-        "rank": 11,
+        "rank": 12,
         "score": 1800
       },
       {
         "uid": 59566866,
         "name": "FlyingDutchy",
-        "rank": 12,
+        "rank": 13,
         "score": 1700
       },
       {
         "uid": 83861839,
         "name": "groggen",
-        "rank": 13,
+        "rank": 14,
         "score": 1600
       },
       {
         "uid": 119191315,
         "name": "Gol.D.蒂咪",
-        "rank": 14,
-        "score": 1600
-      },
-      {
-        "uid": 79510960,
-        "name": "theLP",
         "rank": 15,
-        "score": 1500
+        "score": 1600
       },
       {
         "uid": 80018314,
@@ -414,32 +414,32 @@
         "score": 800
       },
       {
+        "uid": 61865023,
+        "name": "RexPanda",
+        "rank": 27,
+        "score": 800
+      },
+      {
         "uid": 11463573,
         "name": "faxnem",
-        "rank": 27,
+        "rank": 28,
         "score": 400
       },
       {
         "uid": 40001195,
         "name": "Ӂ-ShhImB☆tm☆n",
-        "rank": 28,
+        "rank": 29,
         "score": 400
       },
       {
         "uid": 100876140,
         "name": "Scoundrel536",
-        "rank": 29,
+        "rank": 30,
         "score": 400
       },
       {
         "uid": 41742773,
         "name": "Player§23456",
-        "rank": 30,
-        "score": 400
-      },
-      {
-        "uid": 61865023,
-        "name": "RexPanda",
         "rank": 31,
         "score": 400
       },
