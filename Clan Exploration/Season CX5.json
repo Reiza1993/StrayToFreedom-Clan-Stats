@@ -254,14 +254,14 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-05T04:01:38.540436+11:00",
-    "total": 61500,
+    "updatedAt": "2026-12-05T05:01:47.294813+11:00",
+    "total": 63100,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 4800
+        "score": 4900
       },
       {
         "uid": 36484758,
@@ -282,20 +282,20 @@
         "score": 3200
       },
       {
+        "uid": 18115624,
+        "name": "Oopsie-Daisy",
+        "rank": 5,
+        "score": 3200
+      },
+      {
         "uid": 10754439,
         "name": "HakiLuffy",
-        "rank": 5,
+        "rank": 6,
         "score": 3100
       },
       {
         "uid": 88203044,
         "name": "p88203044",
-        "rank": 6,
-        "score": 2900
-      },
-      {
-        "uid": 18115624,
-        "name": "Oopsie-Daisy",
         "rank": 7,
         "score": 2900
       },
@@ -312,28 +312,28 @@
         "score": 2600
       },
       {
+        "uid": 113690788,
+        "name": "Apathy_",
+        "rank": 10,
+        "score": 2600
+      },
+      {
+        "uid": 42702947,
+        "name": null,
+        "rank": 11,
+        "score": 2600
+      },
+      {
         "uid": 59566866,
         "name": "FlyingDutchy",
-        "rank": 10,
+        "rank": 12,
         "score": 2500
       },
       {
         "uid": 79510960,
         "name": "theLP",
-        "rank": 11,
-        "score": 2300
-      },
-      {
-        "uid": 42702947,
-        "name": null,
-        "rank": 12,
-        "score": 2200
-      },
-      {
-        "uid": 113690788,
-        "name": "Apathy_",
         "rank": 13,
-        "score": 2200
+        "score": 2300
       },
       {
         "uid": 83861839,
@@ -402,14 +402,14 @@
         "score": 1200
       },
       {
-        "uid": 87954282,
-        "name": "SngphO",
-        "rank": 25,
-        "score": 800
-      },
-      {
         "uid": 80972473,
         "name": "Cunner88",
+        "rank": 25,
+        "score": 1200
+      },
+      {
+        "uid": 87954282,
+        "name": "SngphO",
         "rank": 26,
         "score": 800
       },
