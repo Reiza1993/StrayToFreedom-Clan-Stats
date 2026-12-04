@@ -254,8 +254,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-05T08:02:11.470559+11:00",
-    "total": 66000,
+    "updatedAt": "2026-12-05T09:02:19.034932+11:00",
+    "total": 66300,
     "members": [
       {
         "uid": 29321884,
@@ -306,20 +306,20 @@
         "score": 2900
       },
       {
+        "uid": 42702947,
+        "name": null,
+        "rank": 9,
+        "score": 2900
+      },
+      {
         "uid": 83339881,
         "name": "Fl3xas",
-        "rank": 9,
+        "rank": 10,
         "score": 2600
       },
       {
         "uid": 113690788,
         "name": "Apathy_",
-        "rank": 10,
-        "score": 2600
-      },
-      {
-        "uid": 42702947,
-        "name": null,
         "rank": 11,
         "score": 2600
       },
