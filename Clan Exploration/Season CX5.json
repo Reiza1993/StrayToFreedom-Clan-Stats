@@ -254,8 +254,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-05T02:01:25.366340+11:00",
-    "total": 59800,
+    "updatedAt": "2026-12-05T03:01:31.828507+11:00",
+    "total": 60700,
     "members": [
       {
         "uid": 29321884,
@@ -297,7 +297,7 @@
         "uid": 18115624,
         "name": "Oopsie-Daisy",
         "rank": 7,
-        "score": 2800
+        "score": 2900
       },
       {
         "uid": 83339881,
@@ -306,28 +306,28 @@
         "score": 2600
       },
       {
+        "uid": 112772047,
+        "name": "VictorMolusco",
+        "rank": 9,
+        "score": 2600
+      },
+      {
+        "uid": 59566866,
+        "name": "FlyingDutchy",
+        "rank": 10,
+        "score": 2500
+      },
+      {
         "uid": 42702947,
         "name": null,
-        "rank": 9,
+        "rank": 11,
         "score": 2200
       },
       {
         "uid": 113690788,
         "name": "Apathy_",
-        "rank": 10,
-        "score": 2200
-      },
-      {
-        "uid": 112772047,
-        "name": "VictorMolusco",
-        "rank": 11,
-        "score": 2200
-      },
-      {
-        "uid": 59566866,
-        "name": "FlyingDutchy",
         "rank": 12,
-        "score": 2100
+        "score": 2200
       },
       {
         "uid": 83861839,
