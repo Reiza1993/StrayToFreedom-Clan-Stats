@@ -254,14 +254,14 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-06T02:04:25.960072+11:00",
-    "total": 81900,
+    "updatedAt": "2026-12-06T03:04:32.496806+11:00",
+    "total": 83300,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 6900
+        "score": 7100
       },
       {
         "uid": 36484758,
@@ -273,7 +273,7 @@
         "uid": 66607264,
         "name": null,
         "rank": 3,
-        "score": 5200
+        "score": 5600
       },
       {
         "uid": 18115624,
@@ -285,13 +285,13 @@
         "uid": 103516442,
         "name": "DAYO-P",
         "rank": 5,
-        "score": 4500
+        "score": 4800
       },
       {
         "uid": 10754439,
         "name": "HakiLuffy",
         "rank": 6,
-        "score": 4500
+        "score": 4600
       },
       {
         "uid": 112772047,
@@ -372,50 +372,50 @@
         "score": 1600
       },
       {
+        "uid": 51071110,
+        "name": "samwise08",
+        "rank": 20,
+        "score": 1600
+      },
+      {
         "uid": 87244358,
         "name": "神Sterben死",
-        "rank": 20,
+        "rank": 21,
         "score": 1200
       },
       {
         "uid": 60687252,
         "name": "һan",
-        "rank": 21,
+        "rank": 22,
         "score": 1200
       },
       {
         "uid": 108860725,
         "name": "RetinaDNA",
-        "rank": 22,
+        "rank": 23,
         "score": 1200
       },
       {
         "uid": 27113479,
         "name": "silverxz",
-        "rank": 23,
+        "rank": 24,
         "score": 1200
       },
       {
         "uid": 61865023,
         "name": "RexPanda",
-        "rank": 24,
+        "rank": 25,
         "score": 1200
       },
       {
         "uid": 80972473,
         "name": "Cunner88",
-        "rank": 25,
+        "rank": 26,
         "score": 1200
       },
       {
         "uid": 11463573,
         "name": "faxnem",
-        "rank": 26,
-        "score": 1200
-      },
-      {
-        "uid": 51071110,
-        "name": "samwise08",
         "rank": 27,
         "score": 1200
       },
@@ -439,7 +439,7 @@
       },
       {
         "uid": 41742773,
-        "name": "Player§23456",
+        "name": "Ųnwanted",
         "rank": 31,
         "score": 800
       },
@@ -500,7 +500,7 @@
     ]
   },
   "cxBoss": {
-    "updatedAt": "2026-12-06T01:04:17.932595+11:00",
+    "updatedAt": "2026-12-06T03:04:32.496806+11:00",
     "total": 23525,
     "members": [
       {
@@ -697,7 +697,7 @@
       },
       {
         "uid": 41742773,
-        "name": "Player§23456",
+        "name": "Ųnwanted",
         "rank": 33,
         "score": 0
       },
