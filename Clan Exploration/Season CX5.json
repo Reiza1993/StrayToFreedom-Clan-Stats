@@ -254,14 +254,14 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-05T22:03:55.482213+11:00",
-    "total": 79400,
+    "updatedAt": "2026-12-05T23:04:03.101239+11:00",
+    "total": 79900,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 6700
+        "score": 6800
       },
       {
         "uid": 36484758,
@@ -462,26 +462,26 @@
         "score": 400
       },
       {
+        "uid": 35869301,
+        "name": "Toddlerr",
+        "rank": 35,
+        "score": 400
+      },
+      {
         "uid": 71028860,
         "name": "Rzzza",
-        "rank": 35,
+        "rank": 36,
         "score": 0
       },
       {
         "uid": 108546985,
         "name": "pumpenjoe",
-        "rank": 36,
+        "rank": 37,
         "score": 0
       },
       {
         "uid": 115742768,
         "name": "SterbyTools",
-        "rank": 37,
-        "score": 0
-      },
-      {
-        "uid": 35869301,
-        "name": "Toddlerr",
         "rank": 38,
         "score": 0
       },
