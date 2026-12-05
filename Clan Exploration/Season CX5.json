@@ -254,14 +254,14 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-05T18:03:23.307067+11:00",
-    "total": 75500,
+    "updatedAt": "2026-12-05T19:03:31.746510+11:00",
+    "total": 76100,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 6300
+        "score": 6500
       },
       {
         "uid": 36484758,
@@ -288,16 +288,16 @@
         "score": 4000
       },
       {
-        "uid": 112772047,
-        "name": "VictorMolusco",
-        "rank": 6,
-        "score": 3800
-      },
-      {
         "uid": 10754439,
         "name": "HakiLuffy",
+        "rank": 6,
+        "score": 3900
+      },
+      {
+        "uid": 112772047,
+        "name": "VictorMolusco",
         "rank": 7,
-        "score": 3500
+        "score": 3800
       },
       {
         "uid": 42702947,
