@@ -254,14 +254,14 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-05T17:03:16.358382+11:00",
-    "total": 75000,
+    "updatedAt": "2026-12-05T18:03:23.307067+11:00",
+    "total": 75500,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 6200
+        "score": 6300
       },
       {
         "uid": 36484758,
@@ -312,34 +312,34 @@
         "score": 2900
       },
       {
+        "uid": 59566866,
+        "name": "FlyingDutchy",
+        "rank": 10,
+        "score": 2900
+      },
+      {
         "uid": 80018314,
         "name": null,
-        "rank": 10,
+        "rank": 11,
         "score": 2800
       },
       {
         "uid": 79510960,
         "name": "theLP",
-        "rank": 11,
+        "rank": 12,
         "score": 2700
       },
       {
         "uid": 83339881,
         "name": "Fl3xas",
-        "rank": 12,
+        "rank": 13,
         "score": 2600
       },
       {
         "uid": 113690788,
         "name": "Apathy_",
-        "rank": 13,
-        "score": 2600
-      },
-      {
-        "uid": 59566866,
-        "name": "FlyingDutchy",
         "rank": 14,
-        "score": 2500
+        "score": 2600
       },
       {
         "uid": 83861839,
