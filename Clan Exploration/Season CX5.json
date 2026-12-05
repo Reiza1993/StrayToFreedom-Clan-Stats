@@ -254,14 +254,14 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-05T12:02:40.718900+11:00",
-    "total": 70300,
+    "updatedAt": "2026-12-05T13:02:48.487889+11:00",
+    "total": 71600,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 5700
+        "score": 5800
       },
       {
         "uid": 36484758,
@@ -282,22 +282,22 @@
         "score": 4000
       },
       {
+        "uid": 112772047,
+        "name": "VictorMolusco",
+        "rank": 5,
+        "score": 3800
+      },
+      {
         "uid": 103516442,
         "name": "DAYO-P",
-        "rank": 5,
+        "rank": 6,
         "score": 3700
       },
       {
         "uid": 10754439,
         "name": "HakiLuffy",
-        "rank": 6,
-        "score": 3500
-      },
-      {
-        "uid": 112772047,
-        "name": "VictorMolusco",
         "rank": 7,
-        "score": 3400
+        "score": 3500
       },
       {
         "uid": 88203044,
@@ -345,7 +345,7 @@
         "uid": 83861839,
         "name": "groggen",
         "rank": 15,
-        "score": 2000
+        "score": 2400
       },
       {
         "uid": 64676255,
@@ -354,14 +354,14 @@
         "score": 2000
       },
       {
-        "uid": 119191315,
-        "name": "Gol.D.蒂咪",
-        "rank": 17,
-        "score": 1600
-      },
-      {
         "uid": 26277677,
         "name": "BobBobberson",
+        "rank": 17,
+        "score": 2000
+      },
+      {
+        "uid": 119191315,
+        "name": "Gol.D.蒂咪",
         "rank": 18,
         "score": 1600
       },
