@@ -254,14 +254,14 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-05T15:03:02.316103+11:00",
-    "total": 72700,
+    "updatedAt": "2026-12-05T16:03:09.295863+11:00",
+    "total": 73000,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 6000
+        "score": 6100
       },
       {
         "uid": 36484758,
@@ -348,14 +348,14 @@
         "score": 2400
       },
       {
-        "uid": 64676255,
-        "name": "盾Heathcliff剣",
-        "rank": 16,
-        "score": 2000
-      },
-      {
         "uid": 26277677,
         "name": "BobBobberson",
+        "rank": 16,
+        "score": 2200
+      },
+      {
+        "uid": 64676255,
+        "name": "盾Heathcliff剣",
         "rank": 17,
         "score": 2000
       },
