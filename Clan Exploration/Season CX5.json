@@ -254,8 +254,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-05T11:02:33.309143+11:00",
-    "total": 68700,
+    "updatedAt": "2026-12-05T12:02:40.718900+11:00",
+    "total": 70300,
     "members": [
       {
         "uid": 29321884,
@@ -279,25 +279,25 @@
         "uid": 18115624,
         "name": "Oopsie-Daisy",
         "rank": 4,
-        "score": 3600
+        "score": 4000
+      },
+      {
+        "uid": 103516442,
+        "name": "DAYO-P",
+        "rank": 5,
+        "score": 3700
       },
       {
         "uid": 10754439,
         "name": "HakiLuffy",
-        "rank": 5,
+        "rank": 6,
         "score": 3500
       },
       {
         "uid": 112772047,
         "name": "VictorMolusco",
-        "rank": 6,
-        "score": 3400
-      },
-      {
-        "uid": 103516442,
-        "name": "DAYO-P",
         "rank": 7,
-        "score": 3300
+        "score": 3400
       },
       {
         "uid": 88203044,
@@ -336,14 +336,14 @@
         "score": 2500
       },
       {
-        "uid": 83861839,
-        "name": "groggen",
-        "rank": 14,
-        "score": 2000
-      },
-      {
         "uid": 80018314,
         "name": null,
+        "rank": 14,
+        "score": 2400
+      },
+      {
+        "uid": 83861839,
+        "name": "groggen",
         "rank": 15,
         "score": 2000
       },
@@ -450,32 +450,32 @@
         "score": 400
       },
       {
+        "uid": 75174428,
+        "name": "PastalaVista",
+        "rank": 33,
+        "score": 400
+      },
+      {
         "uid": 71028860,
         "name": "Rzzza",
-        "rank": 33,
+        "rank": 34,
         "score": 0
       },
       {
         "uid": 108546985,
         "name": "pumpenjoe",
-        "rank": 34,
+        "rank": 35,
         "score": 0
       },
       {
         "uid": 115742768,
         "name": "SterbyTools",
-        "rank": 35,
+        "rank": 36,
         "score": 0
       },
       {
         "uid": 35869301,
         "name": "Toddlerr",
-        "rank": 36,
-        "score": 0
-      },
-      {
-        "uid": 75174428,
-        "name": "PastalaVista",
         "rank": 37,
         "score": 0
       },
