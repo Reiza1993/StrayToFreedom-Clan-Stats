@@ -254,14 +254,14 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-06T08:05:09.000866+11:00",
-    "total": 87500,
+    "updatedAt": "2026-12-06T09:05:16.370848+11:00",
+    "total": 88100,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 7600
+        "score": 7800
       },
       {
         "uid": 36484758,
@@ -324,26 +324,26 @@
         "score": 3200
       },
       {
+        "uid": 26277677,
+        "name": "BobBobberson",
+        "rank": 12,
+        "score": 3000
+      },
+      {
         "uid": 88203044,
         "name": "p88203044",
-        "rank": 12,
+        "rank": 13,
         "score": 2900
       },
       {
         "uid": 83339881,
         "name": "Fl3xas",
-        "rank": 13,
+        "rank": 14,
         "score": 2600
       },
       {
         "uid": 113690788,
         "name": "Apathy_",
-        "rank": 14,
-        "score": 2600
-      },
-      {
-        "uid": 26277677,
-        "name": "BobBobberson",
         "rank": 15,
         "score": 2600
       },
