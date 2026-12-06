@@ -254,14 +254,14 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-07T03:58:39.168681+11:00",
-    "total": 103400,
+    "updatedAt": "2026-12-07T05:58:51.161617+11:00",
+    "total": 104900,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 9200
+        "score": 9500
       },
       {
         "uid": 36484758,
@@ -309,25 +309,25 @@
         "uid": 59566866,
         "name": "FlyingDutchy",
         "rank": 9,
-        "score": 4100
+        "score": 4500
+      },
+      {
+        "uid": 79510960,
+        "name": "theLP",
+        "rank": 10,
+        "score": 3900
       },
       {
         "uid": 26277677,
         "name": "BobBobberson",
-        "rank": 10,
+        "rank": 11,
         "score": 3800
       },
       {
         "uid": 80018314,
         "name": null,
-        "rank": 11,
-        "score": 3600
-      },
-      {
-        "uid": 79510960,
-        "name": "theLP",
         "rank": 12,
-        "score": 3500
+        "score": 3600
       },
       {
         "uid": 88203044,
@@ -384,50 +384,50 @@
         "score": 1600
       },
       {
+        "uid": 70603922,
+        "name": "BlackFlamE",
+        "rank": 22,
+        "score": 1600
+      },
+      {
         "uid": 60687252,
         "name": "һan",
-        "rank": 22,
+        "rank": 23,
         "score": 1200
       },
       {
         "uid": 108860725,
         "name": "RetinaDNA",
-        "rank": 23,
+        "rank": 24,
         "score": 1200
       },
       {
         "uid": 27113479,
         "name": "silverxz",
-        "rank": 24,
+        "rank": 25,
         "score": 1200
       },
       {
         "uid": 61865023,
         "name": "RexPanda",
-        "rank": 25,
+        "rank": 26,
         "score": 1200
       },
       {
         "uid": 80972473,
         "name": "Cunner88",
-        "rank": 26,
+        "rank": 27,
         "score": 1200
       },
       {
         "uid": 11463573,
         "name": "faxnem",
-        "rank": 27,
+        "rank": 28,
         "score": 1200
       },
       {
         "uid": 87954282,
         "name": "SngphO",
-        "rank": 28,
-        "score": 1200
-      },
-      {
-        "uid": 70603922,
-        "name": "BlackFlamE",
         "rank": 29,
         "score": 1200
       },
