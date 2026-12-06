@@ -254,26 +254,26 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-06T17:06:19.843549+11:00",
-    "total": 94500,
+    "updatedAt": "2026-12-06T18:06:27.816606+11:00",
+    "total": 95600,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 8600
+        "score": 8800
       },
       {
         "uid": 36484758,
         "name": "Belthazar",
         "rank": 2,
-        "score": 7000
+        "score": 7400
       },
       {
         "uid": 66607264,
         "name": null,
         "rank": 3,
-        "score": 6700
+        "score": 6800
       },
       {
         "uid": 103516442,
@@ -282,16 +282,16 @@
         "score": 6000
       },
       {
-        "uid": 18115624,
-        "name": "Oopsie-Daisy",
-        "rank": 5,
-        "score": 5600
-      },
-      {
         "uid": 10754439,
         "name": "HakiLuffy",
+        "rank": 5,
+        "score": 5700
+      },
+      {
+        "uid": 18115624,
+        "name": "Oopsie-Daisy",
         "rank": 6,
-        "score": 5300
+        "score": 5600
       },
       {
         "uid": 112772047,
