@@ -254,14 +254,14 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-06T22:57:54.483258+11:00",
-    "total": 98800,
+    "updatedAt": "2026-12-06T23:58:01.588516+11:00",
+    "total": 100500,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 8800
+        "score": 9200
       },
       {
         "uid": 36484758,
@@ -282,14 +282,14 @@
         "score": 6200
       },
       {
-        "uid": 18115624,
-        "name": "Oopsie-Daisy",
-        "rank": 5,
-        "score": 6000
-      },
-      {
         "uid": 10754439,
         "name": "HakiLuffy",
+        "rank": 5,
+        "score": 6100
+      },
+      {
+        "uid": 18115624,
+        "name": "Oopsie-Daisy",
         "rank": 6,
         "score": 6000
       },
@@ -306,28 +306,28 @@
         "score": 4400
       },
       {
-        "uid": 26277677,
-        "name": "BobBobberson",
-        "rank": 9,
-        "score": 3800
-      },
-      {
         "uid": 59566866,
         "name": "FlyingDutchy",
-        "rank": 10,
-        "score": 3700
+        "rank": 9,
+        "score": 4100
       },
       {
-        "uid": 79510960,
-        "name": "theLP",
-        "rank": 11,
-        "score": 3500
+        "uid": 26277677,
+        "name": "BobBobberson",
+        "rank": 10,
+        "score": 3800
       },
       {
         "uid": 80018314,
         "name": null,
+        "rank": 11,
+        "score": 3600
+      },
+      {
+        "uid": 79510960,
+        "name": "theLP",
         "rank": 12,
-        "score": 3200
+        "score": 3500
       },
       {
         "uid": 88203044,
@@ -450,20 +450,20 @@
         "score": 800
       },
       {
+        "uid": 35869301,
+        "name": "Toddlerr",
+        "rank": 33,
+        "score": 800
+      },
+      {
         "uid": 75174428,
         "name": "PastalaVista",
-        "rank": 33,
+        "rank": 34,
         "score": 400
       },
       {
         "uid": 72894129,
         "name": "NeonCBV",
-        "rank": 34,
-        "score": 400
-      },
-      {
-        "uid": 35869301,
-        "name": "Toddlerr",
         "rank": 35,
         "score": 400
       },
