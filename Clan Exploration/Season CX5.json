@@ -254,14 +254,14 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-07T08:59:14.130529+11:00",
-    "total": 107400,
+    "updatedAt": "2026-12-07T09:59:21.749127+11:00",
+    "total": 108200,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 9600
+        "score": 10000
       },
       {
         "uid": 36484758,
@@ -459,7 +459,7 @@
         "uid": 75174428,
         "name": "PastalaVista",
         "rank": 34,
-        "score": 400
+        "score": 800
       },
       {
         "uid": 72894129,
