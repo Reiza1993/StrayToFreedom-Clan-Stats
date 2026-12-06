@@ -254,8 +254,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-06T20:06:42.442992+11:00",
-    "total": 96800,
+    "updatedAt": "2026-12-06T21:26:08.873894+11:00",
+    "total": 97200,
     "members": [
       {
         "uid": 29321884,
@@ -282,16 +282,16 @@
         "score": 6000
       },
       {
-        "uid": 10754439,
-        "name": "HakiLuffy",
-        "rank": 5,
-        "score": 5700
-      },
-      {
         "uid": 18115624,
         "name": "Oopsie-Daisy",
+        "rank": 5,
+        "score": 6000
+      },
+      {
+        "uid": 10754439,
+        "name": "HakiLuffy",
         "rank": 6,
-        "score": 5600
+        "score": 5700
       },
       {
         "uid": 112772047,
