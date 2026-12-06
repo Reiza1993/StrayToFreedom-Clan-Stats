@@ -22,13 +22,13 @@ const playerStats = {
         "106162623": {
             "atk": 2056047,
             "name": "gubrax",
-            "role": "Glory Member",
+            "role": "Member",
             "roleTier": null
         },
         "10754439": {
             "atk": 2506931,
             "name": "HakiLuffy",
-            "role": "Glory Member",
+            "role": "Member",
             "roleTier": null
         },
         "108546985": {
@@ -52,7 +52,7 @@ const playerStats = {
         "113690788": {
             "atk": 2304829,
             "name": "Apathy_",
-            "role": "Member",
+            "role": "Glory Member",
             "roleTier": null
         },
         "11463573": {
@@ -106,7 +106,7 @@ const playerStats = {
         "30658936": {
             "atk": 2585419,
             "name": "Gritchen",
-            "role": "Glory Member",
+            "role": "Member",
             "roleTier": null
         },
         "35869301": {
@@ -118,13 +118,13 @@ const playerStats = {
         "36484758": {
             "atk": 2266540,
             "name": "Belthazar",
-            "role": "Member",
+            "role": "Glory Member",
             "roleTier": null
         },
         "40001195": {
             "atk": 3851530,
             "name": "Ӂ-ShhImB☆tm☆n",
-            "role": "Member",
+            "role": "Glory Member",
             "roleTier": null
         },
         "41742773": {
@@ -166,7 +166,7 @@ const playerStats = {
         "64676255": {
             "atk": 2646560,
             "name": "盾Heathcliff剣",
-            "role": "Glory Member",
+            "role": "Member",
             "roleTier": null
         },
         "66607264": {
@@ -178,7 +178,7 @@ const playerStats = {
         "70603922": {
             "atk": 2056127,
             "name": "BlackFlamE",
-            "role": "Glory Member",
+            "role": "Member",
             "roleTier": null
         },
         "71028860": {
@@ -202,7 +202,7 @@ const playerStats = {
         "79510960": {
             "atk": 2486301,
             "name": "theLP",
-            "role": "Member",
+            "role": "Glory Member",
             "roleTier": null
         },
         "80018314": {
@@ -220,7 +220,7 @@ const playerStats = {
         "83339881": {
             "atk": 3844766,
             "name": "Fl3xas",
-            "role": "Glory Member",
+            "role": "Member",
             "roleTier": null
         },
         "83861839": {
@@ -238,13 +238,13 @@ const playerStats = {
         "87954282": {
             "atk": 2707565,
             "name": "SngphO",
-            "role": "Member",
+            "role": "Glory Member",
             "roleTier": null
         },
         "88203044": {
             "atk": 2614861,
             "name": "p88203044",
-            "role": "Member",
+            "role": "Glory Member",
             "roleTier": null
         }
     },
