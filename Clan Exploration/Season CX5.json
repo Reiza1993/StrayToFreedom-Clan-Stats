@@ -254,8 +254,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-06T14:05:53.934796+11:00",
-    "total": 92500,
+    "updatedAt": "2026-12-06T15:06:02.576670+11:00",
+    "total": 93300,
     "members": [
       {
         "uid": 29321884,
@@ -282,16 +282,16 @@
         "score": 5600
       },
       {
-        "uid": 10754439,
-        "name": "HakiLuffy",
-        "rank": 5,
-        "score": 5300
-      },
-      {
         "uid": 18115624,
         "name": "Oopsie-Daisy",
+        "rank": 5,
+        "score": 5600
+      },
+      {
+        "uid": 10754439,
+        "name": "HakiLuffy",
         "rank": 6,
-        "score": 5200
+        "score": 5300
       },
       {
         "uid": 112772047,
@@ -342,22 +342,22 @@
         "score": 2800
       },
       {
+        "uid": 64676255,
+        "name": "盾Heathcliff剣",
+        "rank": 15,
+        "score": 2800
+      },
+      {
         "uid": 83339881,
         "name": "Fl3xas",
-        "rank": 15,
+        "rank": 16,
         "score": 2600
       },
       {
         "uid": 113690788,
         "name": "Apathy_",
-        "rank": 16,
-        "score": 2600
-      },
-      {
-        "uid": 64676255,
-        "name": "盾Heathcliff剣",
         "rank": 17,
-        "score": 2400
+        "score": 2600
       },
       {
         "uid": 30658936,
