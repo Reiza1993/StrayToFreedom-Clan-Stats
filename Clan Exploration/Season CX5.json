@@ -254,8 +254,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-07T01:58:17.587213+11:00",
-    "total": 102000,
+    "updatedAt": "2026-12-07T02:58:24.786739+11:00",
+    "total": 102800,
     "members": [
       {
         "uid": 29321884,
@@ -273,7 +273,7 @@
         "uid": 66607264,
         "name": null,
         "rank": 3,
-        "score": 6800
+        "score": 7200
       },
       {
         "uid": 103516442,
@@ -426,14 +426,14 @@
         "score": 1200
       },
       {
-        "uid": 100876140,
-        "name": "Scoundrel536",
-        "rank": 29,
-        "score": 800
-      },
-      {
         "uid": 70603922,
         "name": "BlackFlamE",
+        "rank": 29,
+        "score": 1200
+      },
+      {
+        "uid": 100876140,
+        "name": "Scoundrel536",
         "rank": 30,
         "score": 800
       },
