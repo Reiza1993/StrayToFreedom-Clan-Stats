@@ -2,248 +2,248 @@
   "endDate": "2026-12-16",
   "leaderboard": [
     {
-      "gainVsPreviousSeason": -1.519068814035958e+23,
+      "gainVsPreviousSeason": 1.108237520214159e+24,
       "name": "Fl3xas",
       "rank": 1,
-      "seasonTotal": 2.956764814420395e+24,
+      "seasonTotal": 4.21690921603815e+24,
       "uid": "83339881"
     },
     {
-      "gainVsPreviousSeason": 1.231063837009264e+23,
+      "gainVsPreviousSeason": 5.677212662583865e+23,
       "name": "DAYO-P",
       "rank": 2,
-      "seasonTotal": 8.47369031436913e+23,
+      "seasonTotal": 1.291983913994373e+24,
       "uid": "103516442"
     },
     {
-      "gainVsPreviousSeason": 2.4925971409391038e+23,
+      "gainVsPreviousSeason": 6.05742318484925e+23,
       "name": "Oopsie-Daisy",
       "rank": 3,
-      "seasonTotal": 8.075334336322123e+23,
+      "seasonTotal": 1.164016038023227e+24,
       "uid": "18115624"
     },
     {
-      "gainVsPreviousSeason": -7.947041843809047e+22,
+      "gainVsPreviousSeason": 1.4925288727340344e+23,
       "name": "\u04bban",
       "rank": 4,
-      "seasonTotal": 5.8043066317970844e+23,
+      "seasonTotal": 8.091539688912023e+23,
       "uid": "60687252"
     },
     {
-      "gainVsPreviousSeason": -1.7923355852153488e+23,
+      "gainVsPreviousSeason": -7.044177818304093e+22,
       "name": "RABBIT5",
       "rank": 5,
-      "seasonTotal": 2.689680568961356e+23,
+      "seasonTotal": 3.7775983723462957e+23,
       "uid": "29321884"
     },
     {
-      "gainVsPreviousSeason": -3.6872912607472076e+23,
+      "gainVsPreviousSeason": -2.7754479221024778e+23,
       "name": "\u04c1-ShhImB\u2606tm\u2606n",
       "rank": 6,
-      "seasonTotal": 9.430010235918068e+22,
+      "seasonTotal": 1.8548443622365366e+23,
       "uid": "40001195"
     },
     {
-      "gainVsPreviousSeason": -5.925475815137921e+21,
+      "gainVsPreviousSeason": 1.4839414209826676e+22,
       "name": "\u795eSterben\u6b7b",
       "rank": 7,
-      "seasonTotal": 8.508654333780707e+22,
+      "seasonTotal": 1.0585143336277166e+23,
       "uid": "87244358"
     },
     {
-      "gainVsPreviousSeason": -7.5330479914311225e+22,
+      "gainVsPreviousSeason": -5.697674387250941e+22,
       "name": "SngphO",
       "rank": 8,
-      "seasonTotal": 8.24496895762745e+22,
+      "seasonTotal": 1.0080342561807632e+23,
       "uid": "87954282"
     },
     {
-      "gainVsPreviousSeason": 7.060379391930531e+21,
-      "name": "Player 66607264",
+      "gainVsPreviousSeason": -3.6685290691005436e+22,
+      "name": "Cunner88",
       "rank": 9,
-      "seasonTotal": 2.8446856980704176e+22,
-      "uid": "66607264"
+      "seasonTotal": 4.910729140840026e+22,
+      "uid": "80972473"
     },
     {
-      "gainVsPreviousSeason": -5.831124879774302e+22,
-      "name": "Cunner88",
+      "gainVsPreviousSeason": 2.345288920758092e+22,
+      "name": "Player 66607264",
       "rank": 10,
-      "seasonTotal": 2.7481333301662674e+22,
-      "uid": "80972473"
+      "seasonTotal": 4.4839366796354565e+22,
+      "uid": "66607264"
     },
     {
       "gainVsPreviousSeason": null,
       "name": "Gol.D.\u8482\u54aa",
       "rank": 11,
-      "seasonTotal": 2.7096387196100062e+22,
+      "seasonTotal": 4.354559311753215e+22,
       "uid": "119191315"
+    },
+    {
+      "gainVsPreviousSeason": 7.714313793242837e+21,
+      "name": "p88203044",
+      "rank": 12,
+      "seasonTotal": 3.22677864900989e+22,
+      "uid": "88203044"
     },
     {
       "gainVsPreviousSeason": -1.465432686219555e+22,
       "name": "Scoundrel536",
-      "rank": 12,
+      "rank": 13,
       "seasonTotal": 2.597405010297031e+22,
       "uid": "100876140"
     },
     {
-      "gainVsPreviousSeason": 4.70260829632531e+19,
-      "name": "p88203044",
-      "rank": 13,
-      "seasonTotal": 2.4600498779819315e+22,
-      "uid": "88203044"
-    },
-    {
-      "gainVsPreviousSeason": -5.721278618590016e+21,
+      "gainVsPreviousSeason": -1.463743287476613e+21,
       "name": "\u76feHeathcliff\u5263",
       "rank": 14,
-      "seasonTotal": 1.9058922503284554e+22,
+      "seasonTotal": 2.3316457834397957e+22,
       "uid": "64676255"
     },
     {
-      "gainVsPreviousSeason": -1.261497194750295e+22,
-      "name": "PastalaVista",
-      "rank": 15,
-      "seasonTotal": 1.5943528665887885e+22,
-      "uid": "75174428"
-    },
-    {
-      "gainVsPreviousSeason": -2.177289848353159e+22,
-      "name": "RetinaDNA",
-      "rank": 16,
-      "seasonTotal": 1.4382726304823691e+22,
-      "uid": "108860725"
-    },
-    {
-      "gainVsPreviousSeason": 8.066278482933365e+20,
-      "name": "HakiLuffy",
-      "rank": 17,
-      "seasonTotal": 1.2406996867358216e+22,
-      "uid": "10754439"
-    },
-    {
-      "gainVsPreviousSeason": 4.611709872250909e+20,
-      "name": "BobBobberson",
-      "rank": 18,
-      "seasonTotal": 1.1594986795458563e+22,
-      "uid": "26277677"
-    },
-    {
-      "gainVsPreviousSeason": -8.150789801110414e+21,
-      "name": "RexPanda",
-      "rank": 19,
-      "seasonTotal": 1.1122519897641044e+22,
-      "uid": "61865023"
-    },
-    {
-      "gainVsPreviousSeason": -4.305518195039143e+21,
-      "name": "VictorMolusco",
-      "rank": 20,
-      "seasonTotal": 1.0278382110182478e+22,
-      "uid": "112772047"
-    },
-    {
-      "gainVsPreviousSeason": -6.422311049971508e+21,
+      "gainVsPreviousSeason": 4.783690957976418e+21,
       "name": "pumpenjoe",
-      "rank": 21,
-      "seasonTotal": 9.489115555494065e+21,
+      "rank": 15,
+      "seasonTotal": 2.0695117563441992e+22,
       "uid": "108546985"
     },
     {
-      "gainVsPreviousSeason": -5.801383904132002e+21,
+      "gainVsPreviousSeason": -1.5889560737193042e+22,
+      "name": "RetinaDNA",
+      "rank": 16,
+      "seasonTotal": 2.026606405116224e+22,
+      "uid": "108860725"
+    },
+    {
+      "gainVsPreviousSeason": -1.0441944009700087e+22,
+      "name": "PastalaVista",
+      "rank": 17,
+      "seasonTotal": 1.8116556603690748e+22,
+      "uid": "75174428"
+    },
+    {
+      "gainVsPreviousSeason": -1.4049979976333446e+21,
+      "name": "RexPanda",
+      "rank": 18,
+      "seasonTotal": 1.7868311701118112e+22,
+      "uid": "61865023"
+    },
+    {
+      "gainVsPreviousSeason": 5.857071608914692e+21,
+      "name": "HakiLuffy",
+      "rank": 19,
+      "seasonTotal": 1.7457440627979572e+22,
+      "uid": "10754439"
+    },
+    {
+      "gainVsPreviousSeason": 1.4921771755790926e+19,
+      "name": "VictorMolusco",
+      "rank": 20,
+      "seasonTotal": 1.4598822076977412e+22,
+      "uid": "112772047"
+    },
+    {
+      "gainVsPreviousSeason": 3.4041435392779674e+21,
+      "name": "BobBobberson",
+      "rank": 21,
+      "seasonTotal": 1.453795934751144e+22,
+      "uid": "26277677"
+    },
+    {
+      "gainVsPreviousSeason": -2.059436139014376e+21,
       "name": "Gritchen",
       "rank": 22,
-      "seasonTotal": 9.211686875444752e+21,
+      "seasonTotal": 1.2953634640562378e+22,
       "uid": "30658936"
     },
     {
-      "gainVsPreviousSeason": -5.197538913233519e+21,
-      "name": "Apathy_",
-      "rank": 23,
-      "seasonTotal": 7.021223608240302e+21,
-      "uid": "113690788"
-    },
-    {
-      "gainVsPreviousSeason": 4.544200796869195e+21,
+      "gainVsPreviousSeason": 6.70127605305264e+21,
       "name": "samwise08",
-      "rank": 24,
-      "seasonTotal": 6.93430957243188e+21,
+      "rank": 23,
+      "seasonTotal": 9.091384828615326e+21,
       "uid": "51071110"
     },
     {
-      "gainVsPreviousSeason": -5.002460051560367e+22,
-      "name": "Player\u00a723456",
+      "gainVsPreviousSeason": -1.6635692416572546e+21,
+      "name": "theLP",
+      "rank": 24,
+      "seasonTotal": 9.014299309640774e+21,
+      "uid": "79510960"
+    },
+    {
+      "gainVsPreviousSeason": -3.447630915506681e+21,
+      "name": "Apathy_",
       "rank": 25,
+      "seasonTotal": 8.77113160596714e+21,
+      "uid": "113690788"
+    },
+    {
+      "gainVsPreviousSeason": -5.002460051560367e+22,
+      "name": "\u0172nwanted",
+      "rank": 26,
       "seasonTotal": 5.792559839902565e+21,
       "uid": "41742773"
     },
     {
-      "gainVsPreviousSeason": -5.246175550022631e+21,
-      "name": "theLP",
-      "rank": 26,
-      "seasonTotal": 5.431693001275397e+21,
-      "uid": "79510960"
-    },
-    {
-      "gainVsPreviousSeason": -2.0448641842602904e+21,
+      "gainVsPreviousSeason": -1.483027804253512e+21,
       "name": "silverxz",
       "rank": 27,
-      "seasonTotal": 4.2682049185505644e+21,
+      "seasonTotal": 4.830041298557343e+21,
       "uid": "27113479"
     },
     {
-      "gainVsPreviousSeason": -4.0209625171476847e+21,
-      "name": "groggen",
-      "rank": 28,
-      "seasonTotal": 2.2997204938625316e+21,
-      "uid": "83861839"
-    },
-    {
-      "gainVsPreviousSeason": -2.1879400661579276e+21,
-      "name": "gubrax",
-      "rank": 29,
-      "seasonTotal": 2.1946355664470095e+21,
-      "uid": "106162623"
-    },
-    {
-      "gainVsPreviousSeason": -1.1018405902930881e+22,
+      "gainVsPreviousSeason": -8.664317157833666e+21,
       "name": "Toddlerr",
-      "rank": 30,
-      "seasonTotal": 1.294461488112595e+21,
+      "rank": 28,
+      "seasonTotal": 3.648550233209811e+21,
       "uid": "35869301"
     },
     {
-      "gainVsPreviousSeason": -4.0441458220967747e+21,
+      "gainVsPreviousSeason": -9.919160440977275e+20,
+      "name": "gubrax",
+      "rank": 29,
+      "seasonTotal": 3.3906595885072096e+21,
+      "uid": "106162623"
+    },
+    {
+      "gainVsPreviousSeason": -3.121069339640132e+21,
+      "name": "groggen",
+      "rank": 30,
+      "seasonTotal": 3.1996136713700843e+21,
+      "uid": "83861839"
+    },
+    {
+      "gainVsPreviousSeason": -3.103441517007911e+21,
       "name": "BlackFlamE",
       "rank": 31,
-      "seasonTotal": 1.2502108570697613e+21,
+      "seasonTotal": 2.190915162158625e+21,
       "uid": "70603922"
     },
     {
-      "gainVsPreviousSeason": -6.227244219028671e+20,
+      "gainVsPreviousSeason": -1.7215647907136956e+20,
       "name": "Belthazar",
       "rank": 32,
-      "seasonTotal": 1.0467624137992375e+21,
+      "seasonTotal": 1.497330356630735e+21,
       "uid": "36484758"
+    },
+    {
+      "gainVsPreviousSeason": -4.731021088929571e+20,
+      "name": "Player 80018314",
+      "rank": 33,
+      "seasonTotal": 1.0923115214211424e+21,
+      "uid": "80018314"
     },
     {
       "gainVsPreviousSeason": -5.313673745340352e+21,
       "name": "FlyingDutchy",
-      "rank": 33,
+      "rank": 34,
       "seasonTotal": 9.928495117279628e+20,
       "uid": "59566866"
     },
     {
-      "gainVsPreviousSeason": -7.129184841588047e+20,
-      "name": "Player 80018314",
-      "rank": 34,
-      "seasonTotal": 8.524951461552949e+20,
-      "uid": "80018314"
-    },
-    {
-      "gainVsPreviousSeason": -4.5653894754743883e+21,
+      "gainVsPreviousSeason": -4.0610310121709964e+21,
       "name": "faxnem",
       "rank": 35,
-      "seasonTotal": 4.75924254377346e+20,
+      "seasonTotal": 9.802827176807376e+20,
       "uid": "11463573"
     },
     {
@@ -264,7 +264,7 @@
       "gainVsPreviousSeason": null,
       "name": "Player 42702947",
       "rank": 38,
-      "seasonTotal": 2.8033520186474643e+19,
+      "seasonTotal": 1.0928140408354595e+20,
       "uid": "42702947"
     }
   ],
@@ -468,7 +468,7 @@
                 1.342021616994429e+21,
                 1.5542583029568535e+21
               ],
-              "name": "Player\u00a723456",
+              "name": "\u0172nwanted",
               "top2Sum": 2.8962799199512827e+21,
               "uid": "41742773"
             },
@@ -1010,7 +1010,7 @@
                 1.342021616994429e+21,
                 1.5542583029568535e+21
               ],
-              "name": "Player\u00a723456",
+              "name": "\u0172nwanted",
               "top2Sum": 2.8962799199512827e+21,
               "uid": "41742773"
             }
@@ -3087,6 +3087,603 @@
         }
       ],
       "miniSeasonNumber": 5
+    },
+    {
+      "days": [
+        {
+          "date": "2026-12-04",
+          "day": 16,
+          "players": [
+            {
+              "attempts": [
+                1.2254454911903403e+21,
+                8.170234222440713e+20
+              ],
+              "name": "Gritchen",
+              "top2Sum": 2.0424689134344114e+21,
+              "uid": "30658936"
+            },
+            {
+              "attempts": [
+                5.88333774633855e+21
+              ],
+              "name": "RetinaDNA",
+              "top2Sum": 5.88333774633855e+21,
+              "uid": "108860725"
+            },
+            {
+              "attempts": [
+                3.512787443749301e+19,
+                8.387227162311783e+19
+              ],
+              "name": "Belthazar",
+              "top2Sum": 1.1900014606061085e+20,
+              "uid": "36484758"
+            },
+            {
+              "attempts": [
+                8.063608142920338e+22,
+                3.936383494660769e+22,
+                6.0486622427445495e+22,
+                5.80847290571969e+22,
+                6.5462796355399865e+22,
+                2.204268095170909e+22
+              ],
+              "name": "DAYO-P",
+              "top2Sum": 1.4609887778460324e+23,
+              "uid": "103516442"
+            },
+            {
+              "attempts": [
+                4.7549129124949115e+19,
+                3.369875477212218e+19
+              ],
+              "name": "Player 42702947",
+              "top2Sum": 8.12478838970713e+19,
+              "uid": "42702947"
+            },
+            {
+              "attempts": [
+                1.8578131554324044e+21,
+                1.8326788210646773e+21,
+                2.0429802472476933e+21,
+                2.558655251147152e+21,
+                3.973927340684237e+20,
+                2.6294654272097013e+21
+              ],
+              "name": "Gol.D.\u8482\u54aa",
+              "top2Sum": 5.188120678356853e+21,
+              "uid": "119191315"
+            },
+            {
+              "attempts": [
+                8.272179188340945e+20,
+                8.904502009804731e+20
+              ],
+              "name": "theLP",
+              "top2Sum": 1.7176681198145676e+21,
+              "uid": "79510960"
+            },
+            {
+              "attempts": [
+                5.5813895961058194e+20,
+                8.487240094631593e+20
+              ],
+              "name": "VictorMolusco",
+              "top2Sum": 1.4068629690737413e+21,
+              "uid": "112772047"
+            },
+            {
+              "attempts": [
+                9.127091070531765e+22
+              ],
+              "name": "\u04bban",
+              "top2Sum": 9.127091070531765e+22,
+              "uid": "60687252"
+            },
+            {
+              "attempts": [
+                1.8889896765570608e+21
+              ],
+              "name": "p88203044",
+              "top2Sum": 1.8889896765570608e+21,
+              "uid": "88203044"
+            },
+            {
+              "attempts": [
+                1.7976862457981677e+21
+              ],
+              "name": "\u76feHeathcliff\u5263",
+              "top2Sum": 1.7976862457981677e+21,
+              "uid": "64676255"
+            },
+            {
+              "attempts": [
+                2.173027937802862e+21
+              ],
+              "name": "PastalaVista",
+              "top2Sum": 2.173027937802862e+21,
+              "uid": "75174428"
+            },
+            {
+              "attempts": [
+                8.256675531275504e+20,
+                9.39149506090988e+19
+              ],
+              "name": "samwise08",
+              "top2Sum": 9.195825037366492e+20,
+              "uid": "51071110"
+            },
+            {
+              "attempts": [
+                2.921466392136795e+21,
+                2.2648422468811974e+21
+              ],
+              "name": "Player 66607264",
+              "top2Sum": 5.186308639017993e+21,
+              "uid": "66607264"
+            },
+            {
+              "attempts": [
+                9.118433386447298e+22
+              ],
+              "name": "\u04c1-ShhImB\u2606tm\u2606n",
+              "top2Sum": 9.118433386447298e+22,
+              "uid": "40001195"
+            },
+            {
+              "attempts": [
+                1.0524669833808896e+22,
+                6.644661244166486e+21,
+                7.829066207992924e+21
+              ],
+              "name": "SngphO",
+              "top2Sum": 1.835373604180182e+22,
+              "uid": "87954282"
+            },
+            {
+              "attempts": [
+                1.5862790209475568e+21,
+                1.3566935311053208e+21
+              ],
+              "name": "BobBobberson",
+              "top2Sum": 2.9429725520528776e+21,
+              "uid": "26277677"
+            },
+            {
+              "attempts": [
+                1.1206002007947927e+22
+              ],
+              "name": "pumpenjoe",
+              "top2Sum": 1.1206002007947927e+22,
+              "uid": "108546985"
+            },
+            {
+              "attempts": [
+                7.64474156508851e+20,
+                7.864326745987997e+20
+              ],
+              "name": "HakiLuffy",
+              "top2Sum": 1.5509068311076505e+21,
+              "uid": "10754439"
+            },
+            {
+              "attempts": [
+                2.555761186110533e+20
+              ],
+              "name": "BlackFlamE",
+              "top2Sum": 2.555761186110533e+20,
+              "uid": "70603922"
+            },
+            {
+              "attempts": [
+                3.257287648728891e+21,
+                6.4598022533078546e+22,
+                5.314191764867108e+22
+              ],
+              "name": "Oopsie-Daisy",
+              "top2Sum": 1.1773994018174963e+23,
+              "uid": "18115624"
+            },
+            {
+              "attempts": [
+                2.3600390840911054e+23,
+                1.8530147276634088e+23
+              ],
+              "name": "Fl3xas",
+              "top2Sum": 4.2130538117545145e+23,
+              "uid": "83339881"
+            },
+            {
+              "attempts": [
+                5.6183638000677886e+20
+              ],
+              "name": "silverxz",
+              "top2Sum": 5.6183638000677886e+20,
+              "uid": "27113479"
+            },
+            {
+              "attempts": [
+                2.1147789537613416e+22,
+                2.246137978586558e+22
+              ],
+              "name": "RABBIT5",
+              "top2Sum": 4.3609169323479e+22,
+              "uid": "29321884"
+            },
+            {
+              "attempts": [
+                1.8188015159976971e+21,
+                2.2498814696264785e+21
+              ],
+              "name": "RexPanda",
+              "top2Sum": 4.0686829856241756e+21,
+              "uid": "61865023"
+            },
+            {
+              "attempts": [
+                7.764321187886669e+21,
+                1.3861636918850915e+22
+              ],
+              "name": "Cunner88",
+              "top2Sum": 2.1625958106737586e+22,
+              "uid": "80972473"
+            },
+            {
+              "attempts": [
+                1.1344539538941814e+20,
+                1.2637097987642943e+20
+              ],
+              "name": "Player 80018314",
+              "top2Sum": 2.3981637526584757e+20,
+              "uid": "80018314"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-05",
+          "day": 17,
+          "players": [
+            {
+              "attempts": [
+                1.6994788516832147e+21
+              ],
+              "name": "Gritchen",
+              "top2Sum": 1.6994788516832147e+21,
+              "uid": "30658936"
+            },
+            {
+              "attempts": [
+                7.831951389076546e+19,
+                8.926946220069377e+19
+              ],
+              "name": "Belthazar",
+              "top2Sum": 1.6758897609145922e+20,
+              "uid": "36484758"
+            },
+            {
+              "attempts": [
+                3.363204646632747e+20,
+                2.8132761040477828e+20
+              ],
+              "name": "gubrax",
+              "top2Sum": 6.17648075068053e+20,
+              "uid": "106162623"
+            },
+            {
+              "attempts": [
+                7.080388243776039e+22,
+                4.549529841301855e+22,
+                6.434487127062782e+22,
+                7.328874946892031e+22,
+                8.035114572962405e+22,
+                4.332947225948129e+22
+              ],
+              "name": "DAYO-P",
+              "top2Sum": 1.5363989519854436e+23,
+              "uid": "103516442"
+            },
+            {
+              "attempts": [
+                3.033032274314696e+21,
+                2.601829480290535e+21,
+                2.42099106061224e+21,
+                2.5674740006144484e+21,
+                2.81904108272585e+21,
+                2.599670525257783e+21
+              ],
+              "name": "Gol.D.\u8482\u54aa",
+              "top2Sum": 5.852073357040547e+21,
+              "uid": "119191315"
+            },
+            {
+              "attempts": [
+                1.1179807696601949e+21,
+                7.46957418890613e+20
+              ],
+              "name": "theLP",
+              "top2Sum": 1.864938188550808e+21,
+              "uid": "79510960"
+            },
+            {
+              "attempts": [
+                7.049000488012414e+20,
+                6.245551153797059e+20
+              ],
+              "name": "VictorMolusco",
+              "top2Sum": 1.3294551641809473e+21,
+              "uid": "112772047"
+            },
+            {
+              "attempts": [
+                2.0764890024964593e+22
+              ],
+              "name": "\u795eSterben\u6b7b",
+              "top2Sum": 2.0764890024964593e+22,
+              "uid": "87244358"
+            },
+            {
+              "attempts": [
+                1.3745239500617632e+23
+              ],
+              "name": "\u04bban",
+              "top2Sum": 1.3745239500617632e+23,
+              "uid": "60687252"
+            },
+            {
+              "attempts": [
+                2.2679718315937038e+21,
+                1.3623168294101312e+21
+              ],
+              "name": "p88203044",
+              "top2Sum": 3.630288661003835e+21,
+              "uid": "88203044"
+            },
+            {
+              "attempts": [
+                1.5854802865194583e+21,
+                8.74368798795778e+20
+              ],
+              "name": "\u76feHeathcliff\u5263",
+              "top2Sum": 2.459849085315236e+21,
+              "uid": "64676255"
+            },
+            {
+              "attempts": [
+                3.190971199817306e+19
+              ],
+              "name": "samwise08",
+              "top2Sum": 3.190971199817306e+19,
+              "uid": "51071110"
+            },
+            {
+              "attempts": [
+                3.185155691219795e+21,
+                2.7341422253551014e+21
+              ],
+              "name": "Player 66607264",
+              "top2Sum": 5.919297916574896e+21,
+              "uid": "66607264"
+            },
+            {
+              "attempts": [
+                5.043584633033916e+20
+              ],
+              "name": "faxnem",
+              "top2Sum": 5.043584633033916e+20,
+              "uid": "11463573"
+            },
+            {
+              "attempts": [
+                8.766380174563368e+20,
+                9.259227125972287e+20
+              ],
+              "name": "HakiLuffy",
+              "top2Sum": 1.8025607300535655e+21,
+              "uid": "10754439"
+            },
+            {
+              "attempts": [
+                2.2880721806685087e+20
+              ],
+              "name": "BlackFlamE",
+              "top2Sum": 2.2880721806685087e+20,
+              "uid": "70603922"
+            },
+            {
+              "attempts": [
+                5.551864701917167e+22,
+                5.939478592846414e+22
+              ],
+              "name": "Oopsie-Daisy",
+              "top2Sum": 1.1491343294763582e+23,
+              "uid": "18115624"
+            },
+            {
+              "attempts": [
+                2.0404677765589432e+23,
+                1.9158287191554828e+23
+              ],
+              "name": "Fl3xas",
+              "top2Sum": 3.9562964957144263e+23,
+              "uid": "83339881"
+            },
+            {
+              "attempts": [
+                1.2842774161057548e+22,
+                1.7637679469469534e+22
+              ],
+              "name": "RABBIT5",
+              "top2Sum": 3.048045363052708e+22,
+              "uid": "29321884"
+            },
+            {
+              "attempts": [
+                2.677108817852893e+21
+              ],
+              "name": "RexPanda",
+              "top2Sum": 2.677108817852893e+21,
+              "uid": "61865023"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-06",
+          "day": 18,
+          "players": [
+            {
+              "attempts": [
+                7.436920963481431e+19,
+                8.960961104461305e+19
+              ],
+              "name": "Belthazar",
+              "top2Sum": 1.6397882067942736e+20,
+              "uid": "36484758"
+            },
+            {
+              "attempts": [
+                8.889592413008405e+20,
+                8.60948756425998e+20
+              ],
+              "name": "Apathy_",
+              "top2Sum": 1.7499079977268386e+21,
+              "uid": "113690788"
+            },
+            {
+              "attempts": [
+                2.5899843088360158e+20,
+                3.193775161085458e+20
+              ],
+              "name": "gubrax",
+              "top2Sum": 5.7837594699214737e+20,
+              "uid": "106162623"
+            },
+            {
+              "attempts": [
+                5.981222558022339e+22,
+                7.624116175317886e+22,
+                6.34337167301602e+22,
+                6.444755954049235e+22,
+                6.863494782113367e+22,
+                5.953160125386634e+22
+              ],
+              "name": "DAYO-P",
+              "top2Sum": 1.4487610957431253e+23,
+              "uid": "103516442"
+            },
+            {
+              "attempts": [
+                2.570168566402102e+21,
+                2.824763540364162e+21,
+                2.450447399960584e+21,
+                2.0078749237671163e+21,
+                2.440206870497031e+21,
+                2.584248345670521e+21
+              ],
+              "name": "Gol.D.\u8482\u54aa",
+              "top2Sum": 5.409011886034684e+21,
+              "uid": "119191315"
+            },
+            {
+              "attempts": [
+                7.531537264686085e+20,
+                8.30968107071635e+20
+              ],
+              "name": "VictorMolusco",
+              "top2Sum": 1.5841218335402434e+21,
+              "uid": "112772047"
+            },
+            {
+              "attempts": [
+                2.1480093727186873e+21
+              ],
+              "name": "p88203044",
+              "top2Sum": 2.1480093727186873e+21,
+              "uid": "88203044"
+            },
+            {
+              "attempts": [
+                2.3540887450972159e+21
+              ],
+              "name": "Toddlerr",
+              "top2Sum": 2.3540887450972159e+21,
+              "uid": "35869301"
+            },
+            {
+              "attempts": [
+                1.205583040448623e+21
+              ],
+              "name": "samwise08",
+              "top2Sum": 1.205583040448623e+21,
+              "uid": "51071110"
+            },
+            {
+              "attempts": [
+                2.487326799749634e+21,
+                2.514931917516412e+21,
+                2.77197134254109e+21
+              ],
+              "name": "Player 66607264",
+              "top2Sum": 5.286903260057501e+21,
+              "uid": "66607264"
+            },
+            {
+              "attempts": [
+                8.99893177507553e+20
+              ],
+              "name": "groggen",
+              "top2Sum": 8.99893177507553e+20,
+              "uid": "83861839"
+            },
+            {
+              "attempts": [
+                8.818814244406842e+20,
+                8.150947750194566e+20
+              ],
+              "name": "HakiLuffy",
+              "top2Sum": 1.696976199460141e+21,
+              "uid": "10754439"
+            },
+            {
+              "attempts": [
+                1.9965450263210453e+20,
+                2.5666646577885492e+20
+              ],
+              "name": "BlackFlamE",
+              "top2Sum": 4.5632096841095945e+20,
+              "uid": "70603922"
+            },
+            {
+              "attempts": [
+                5.770691254187637e+22,
+                6.612231871975287e+22
+              ],
+              "name": "Oopsie-Daisy",
+              "top2Sum": 1.2382923126162923e+23,
+              "uid": "18115624"
+            },
+            {
+              "attempts": [
+                2.3520991438990136e+23,
+                2.079994564809595e+23
+              ],
+              "name": "Fl3xas",
+              "top2Sum": 4.432093708708609e+23,
+              "uid": "83339881"
+            },
+            {
+              "attempts": [
+                1.6571768960594626e+22,
+                1.8130388423893297e+22
+              ],
+              "name": "RABBIT5",
+              "top2Sum": 3.4702157384487923e+22,
+              "uid": "29321884"
+            }
+          ]
+        }
+      ],
+      "miniSeasonNumber": 6
     }
   ],
   "seasonNumber": 3,
