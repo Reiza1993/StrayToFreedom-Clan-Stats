@@ -254,8 +254,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-07T09:59:21.749127+11:00",
-    "total": 108200,
+    "updatedAt": "2026-12-07T10:59:29.773553+11:00",
+    "total": 109800,
     "members": [
       {
         "uid": 29321884,
@@ -267,7 +267,7 @@
         "uid": 36484758,
         "name": "Belthazar",
         "rank": 2,
-        "score": 8600
+        "score": 9000
       },
       {
         "uid": 66607264,
@@ -276,28 +276,28 @@
         "score": 7600
       },
       {
+        "uid": 103516442,
+        "name": "DAYO-P",
+        "rank": 4,
+        "score": 6900
+      },
+      {
         "uid": 18115624,
         "name": "Oopsie-Daisy",
-        "rank": 4,
+        "rank": 5,
         "score": 6800
       },
       {
         "uid": 10754439,
         "name": "HakiLuffy",
-        "rank": 5,
-        "score": 6700
-      },
-      {
-        "uid": 103516442,
-        "name": "DAYO-P",
         "rank": 6,
-        "score": 6500
+        "score": 6700
       },
       {
         "uid": 112772047,
         "name": "VictorMolusco",
         "rank": 7,
-        "score": 5400
+        "score": 5800
       },
       {
         "uid": 42702947,
@@ -360,14 +360,14 @@
         "score": 2600
       },
       {
-        "uid": 30658936,
-        "name": "Gritchen",
-        "rank": 18,
-        "score": 2000
-      },
-      {
         "uid": 51071110,
         "name": "samwise08",
+        "rank": 18,
+        "score": 2400
+      },
+      {
+        "uid": 30658936,
+        "name": "Gritchen",
         "rank": 19,
         "score": 2000
       },
