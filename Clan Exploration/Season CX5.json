@@ -254,14 +254,14 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-08T09:02:11.930514+11:00",
-    "total": 125400,
+    "updatedAt": "2026-12-08T10:02:19.343371+11:00",
+    "total": 127300,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 11800
+        "score": 12100
       },
       {
         "uid": 36484758,
@@ -273,25 +273,25 @@
         "uid": 66607264,
         "name": null,
         "rank": 3,
-        "score": 8800
-      },
-      {
-        "uid": 103516442,
-        "name": "DAYO-P",
-        "rank": 4,
-        "score": 8400
+        "score": 9200
       },
       {
         "uid": 18115624,
         "name": "Oopsie-Daisy",
+        "rank": 4,
+        "score": 8600
+      },
+      {
+        "uid": 103516442,
+        "name": "DAYO-P",
         "rank": 5,
-        "score": 8200
+        "score": 8400
       },
       {
         "uid": 10754439,
         "name": "HakiLuffy",
         "rank": 6,
-        "score": 7900
+        "score": 8300
       },
       {
         "uid": 112772047,
@@ -438,14 +438,14 @@
         "score": 1200
       },
       {
-        "uid": 100876140,
-        "name": "Scoundrel536",
-        "rank": 31,
-        "score": 800
-      },
-      {
         "uid": 41742773,
         "name": "Ųnwanted",
+        "rank": 31,
+        "score": 1200
+      },
+      {
+        "uid": 100876140,
+        "name": "Scoundrel536",
         "rank": 32,
         "score": 800
       },
