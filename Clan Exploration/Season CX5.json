@@ -254,14 +254,14 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-08T06:01:49.930490+11:00",
-    "total": 122600,
+    "updatedAt": "2026-12-08T07:01:57.514006+11:00",
+    "total": 123400,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 11600
+        "score": 11800
       },
       {
         "uid": 36484758,
@@ -273,7 +273,7 @@
         "uid": 66607264,
         "name": null,
         "rank": 3,
-        "score": 8400
+        "score": 8800
       },
       {
         "uid": 18115624,
@@ -378,26 +378,26 @@
         "score": 2000
       },
       {
+        "uid": 11463573,
+        "name": "faxnem",
+        "rank": 21,
+        "score": 1800
+      },
+      {
         "uid": 119191315,
         "name": "Gol.D.蒂咪",
-        "rank": 21,
+        "rank": 22,
         "score": 1600
       },
       {
         "uid": 87244358,
         "name": "神Sterben死",
-        "rank": 22,
+        "rank": 23,
         "score": 1600
       },
       {
         "uid": 61865023,
         "name": "RexPanda",
-        "rank": 23,
-        "score": 1600
-      },
-      {
-        "uid": 11463573,
-        "name": "faxnem",
         "rank": 24,
         "score": 1600
       },
