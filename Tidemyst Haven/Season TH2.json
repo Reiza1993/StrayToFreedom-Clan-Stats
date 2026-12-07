@@ -3,10 +3,10 @@
   "startAt": "2026-12-08T03:00:00+11:00",
   "endAt": "2026-12-22T02:59:59+11:00",
   "max": 1200,
-  "total": 277,
+  "total": 282,
   "nodesDone": 9,
   "nodes": 40,
-  "updatedAt": "2026-12-08T05:10:03.047833+11:00",
+  "updatedAt": "2026-12-08T07:10:05.062060+11:00",
   "members": [
     {
       "uid": 103516442,
@@ -67,6 +67,12 @@
       "name": "faxnem",
       "points": 7,
       "rank": 11
+    },
+    {
+      "uid": 30658936,
+      "name": "Gritchen",
+      "points": 5,
+      "rank": 12
     }
   ],
   "notPlayed": [
@@ -97,10 +103,6 @@
     {
       "uid": "119191315",
       "name": "Gol.D.蒂咪"
-    },
-    {
-      "uid": "30658936",
-      "name": "Gritchen"
     },
     {
       "uid": "83861839",
@@ -191,8 +193,8 @@
       "name": "神Sterben死"
     }
   ],
-  "rankingBehind": 31,
-  "leftPoints": 0,
+  "rankingBehind": 0,
+  "leftPoints": 31,
   "gapSince": "2026-12-08T05:10:03.047833+11:00",
   "gapValue": 31,
   "history": [
@@ -203,6 +205,10 @@
     {
       "at": "2026-12-08T05:10:03.047833+11:00",
       "total": 277
+    },
+    {
+      "at": "2026-12-08T07:10:05.062060+11:00",
+      "total": 282
     }
   ]
 }
