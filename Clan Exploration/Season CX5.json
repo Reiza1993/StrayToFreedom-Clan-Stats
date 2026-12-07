@@ -254,14 +254,14 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-08T01:01:12.820302+11:00",
-    "total": 119000,
+    "updatedAt": "2026-12-08T03:01:26.340308+11:00",
+    "total": 120000,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 11200
+        "score": 11400
       },
       {
         "uid": 36484758,
@@ -276,22 +276,22 @@
         "score": 8000
       },
       {
+        "uid": 18115624,
+        "name": "Oopsie-Daisy",
+        "rank": 4,
+        "score": 8000
+      },
+      {
         "uid": 10754439,
         "name": "HakiLuffy",
-        "rank": 4,
+        "rank": 5,
         "score": 7900
       },
       {
         "uid": 103516442,
         "name": "DAYO-P",
-        "rank": 5,
-        "score": 7800
-      },
-      {
-        "uid": 18115624,
-        "name": "Oopsie-Daisy",
         "rank": 6,
-        "score": 7600
+        "score": 7800
       },
       {
         "uid": 112772047,
@@ -372,20 +372,20 @@
         "score": 2000
       },
       {
+        "uid": 70603922,
+        "name": "BlackFlamE",
+        "rank": 20,
+        "score": 2000
+      },
+      {
         "uid": 119191315,
         "name": "Gol.D.蒂咪",
-        "rank": 20,
+        "rank": 21,
         "score": 1600
       },
       {
         "uid": 87244358,
         "name": "神Sterben死",
-        "rank": 21,
-        "score": 1600
-      },
-      {
-        "uid": 70603922,
-        "name": "BlackFlamE",
         "rank": 22,
         "score": 1600
       },
