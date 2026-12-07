@@ -254,8 +254,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-07T10:59:29.773553+11:00",
-    "total": 109800,
+    "updatedAt": "2026-12-07T11:59:37.541042+11:00",
+    "total": 110600,
     "members": [
       {
         "uid": 29321884,
@@ -330,20 +330,20 @@
         "score": 3600
       },
       {
+        "uid": 64676255,
+        "name": "盾Heathcliff剣",
+        "rank": 13,
+        "score": 3200
+      },
+      {
         "uid": 88203044,
         "name": "p88203044",
-        "rank": 13,
+        "rank": 14,
         "score": 2900
       },
       {
         "uid": 83861839,
         "name": "groggen",
-        "rank": 14,
-        "score": 2800
-      },
-      {
-        "uid": 64676255,
-        "name": "盾Heathcliff剣",
         "rank": 15,
         "score": 2800
       },
@@ -390,26 +390,26 @@
         "score": 1600
       },
       {
+        "uid": 61865023,
+        "name": "RexPanda",
+        "rank": 23,
+        "score": 1600
+      },
+      {
         "uid": 60687252,
         "name": "һan",
-        "rank": 23,
+        "rank": 24,
         "score": 1200
       },
       {
         "uid": 108860725,
         "name": "RetinaDNA",
-        "rank": 24,
+        "rank": 25,
         "score": 1200
       },
       {
         "uid": 27113479,
         "name": "silverxz",
-        "rank": 25,
-        "score": 1200
-      },
-      {
-        "uid": 61865023,
-        "name": "RexPanda",
         "rank": 26,
         "score": 1200
       },
