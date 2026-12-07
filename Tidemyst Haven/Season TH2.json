@@ -3,29 +3,73 @@
   "startAt": "2026-12-08T03:00:00+11:00",
   "endAt": "2026-12-22T02:59:59+11:00",
   "max": 1200,
-  "total": 46,
-  "nodesDone": 1,
+  "total": 277,
+  "nodesDone": 9,
   "nodes": 40,
-  "updatedAt": "2026-12-08T03:10:01.023857+11:00",
+  "updatedAt": "2026-12-08T05:10:03.047833+11:00",
   "members": [
+    {
+      "uid": 103516442,
+      "name": "DAYO-P",
+      "points": 36,
+      "rank": 1
+    },
+    {
+      "uid": 66607264,
+      "name": "Player 66607264",
+      "points": 32,
+      "rank": 2
+    },
+    {
+      "uid": 113690788,
+      "name": "Apathy_",
+      "points": 30,
+      "rank": 7
+    },
+    {
+      "uid": 83339881,
+      "name": "Fl3xas",
+      "points": 30,
+      "rank": 5
+    },
     {
       "uid": 100876140,
       "name": "Scoundrel536",
-      "points": 28,
-      "rank": 1
+      "points": 30,
+      "rank": 4
+    },
+    {
+      "uid": 64676255,
+      "name": "盾Heathcliff剣",
+      "points": 30,
+      "rank": 6
     },
     {
       "uid": 10754439,
       "name": "HakiLuffy",
-      "points": 18,
-      "rank": 2
+      "points": 20,
+      "rank": 8
+    },
+    {
+      "uid": 29321884,
+      "name": "RABBIT5",
+      "points": 16,
+      "rank": 9
+    },
+    {
+      "uid": 80018314,
+      "name": "Player 80018314",
+      "points": 15,
+      "rank": 10
+    },
+    {
+      "uid": 11463573,
+      "name": "faxnem",
+      "points": 7,
+      "rank": 11
     }
   ],
   "notPlayed": [
-    {
-      "uid": "113690788",
-      "name": "Apathy_"
-    },
     {
       "uid": "36484758",
       "name": "Belthazar"
@@ -45,18 +89,6 @@
     {
       "uid": "80972473",
       "name": "Cunner88"
-    },
-    {
-      "uid": "103516442",
-      "name": "DAYO-P"
-    },
-    {
-      "uid": "11463573",
-      "name": "faxnem"
-    },
-    {
-      "uid": "83339881",
-      "name": "Fl3xas"
     },
     {
       "uid": "59566866",
@@ -99,20 +131,8 @@
       "name": "Player 42702947"
     },
     {
-      "uid": "66607264",
-      "name": "Player 66607264"
-    },
-    {
-      "uid": "80018314",
-      "name": "Player 80018314"
-    },
-    {
       "uid": "108546985",
       "name": "pumpenjoe"
-    },
-    {
-      "uid": "29321884",
-      "name": "RABBIT5"
     },
     {
       "uid": "108860725",
@@ -167,22 +187,22 @@
       "name": "Ӂ-ShhImB☆tm☆n"
     },
     {
-      "uid": "64676255",
-      "name": "盾Heathcliff剣"
-    },
-    {
       "uid": "87244358",
       "name": "神Sterben死"
     }
   ],
-  "rankingBehind": 0,
+  "rankingBehind": 31,
   "leftPoints": 0,
-  "gapSince": null,
-  "gapValue": 0,
+  "gapSince": "2026-12-08T05:10:03.047833+11:00",
+  "gapValue": 31,
   "history": [
     {
       "at": "2026-12-08T03:10:01.023857+11:00",
       "total": 46
+    },
+    {
+      "at": "2026-12-08T05:10:03.047833+11:00",
+      "total": 277
     }
   ]
 }
