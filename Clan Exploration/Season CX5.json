@@ -254,8 +254,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-08T07:01:57.514006+11:00",
-    "total": 123400,
+    "updatedAt": "2026-12-08T08:02:04.807765+11:00",
+    "total": 125000,
     "members": [
       {
         "uid": 29321884,
@@ -267,7 +267,7 @@
         "uid": 36484758,
         "name": "Belthazar",
         "rank": 2,
-        "score": 10200
+        "score": 10600
       },
       {
         "uid": 66607264,
@@ -297,7 +297,7 @@
         "uid": 112772047,
         "name": "VictorMolusco",
         "rank": 7,
-        "score": 6500
+        "score": 6900
       },
       {
         "uid": 42702947,
@@ -321,7 +321,7 @@
         "uid": 59566866,
         "name": "FlyingDutchy",
         "rank": 11,
-        "score": 4500
+        "score": 4900
       },
       {
         "uid": 64676255,
@@ -432,26 +432,26 @@
         "score": 1200
       },
       {
+        "uid": 35869301,
+        "name": "Toddlerr",
+        "rank": 30,
+        "score": 1200
+      },
+      {
         "uid": 100876140,
         "name": "Scoundrel536",
-        "rank": 30,
+        "rank": 31,
         "score": 800
       },
       {
         "uid": 41742773,
         "name": "Ųnwanted",
-        "rank": 31,
+        "rank": 32,
         "score": 800
       },
       {
         "uid": 40001195,
         "name": "Ӂ-ShhImB☆tm☆n",
-        "rank": 32,
-        "score": 800
-      },
-      {
-        "uid": 35869301,
-        "name": "Toddlerr",
         "rank": 33,
         "score": 800
       },
