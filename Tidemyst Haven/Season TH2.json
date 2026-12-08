@@ -3,192 +3,196 @@
   "startAt": "2026-12-08T03:00:00+11:00",
   "endAt": "2026-12-22T02:59:59+11:00",
   "max": 1200,
-  "total": 738,
-  "nodesDone": 23,
+  "total": 783,
+  "nodesDone": 24,
   "nodes": 40,
-  "updatedAt": "2026-12-09T03:10:25.310169+11:00",
+  "updatedAt": "2026-12-09T05:10:27.332247+11:00",
   "members": [
+    {
+      "uid": 80972473,
+      "name": "Cunner88",
+      "points": 45,
+      "rank": 1
+    },
     {
       "uid": 103516442,
       "name": "DAYO-P",
       "points": 36,
-      "rank": 1
+      "rank": 2
+    },
+    {
+      "uid": 70603922,
+      "name": "BlackFlamE",
+      "points": 35,
+      "rank": 3
     },
     {
       "uid": 88203044,
       "name": "p88203044",
       "points": 32,
-      "rank": 4
+      "rank": 5
     },
     {
       "uid": 66607264,
       "name": "Player 66607264",
       "points": 32,
-      "rank": 3
+      "rank": 4
     },
     {
       "uid": 115742768,
       "name": "SterbyTools",
       "points": 32,
-      "rank": 5
+      "rank": 6
     },
     {
       "uid": 18115624,
       "name": "Oopsie-Daisy",
       "points": 31,
-      "rank": 6
+      "rank": 7
     },
     {
       "uid": 113690788,
       "name": "Apathy_",
       "points": 30,
-      "rank": 10
+      "rank": 11
     },
     {
       "uid": 36484758,
       "name": "Belthazar",
       "points": 30,
-      "rank": 13
+      "rank": 14
     },
     {
       "uid": 26277677,
       "name": "BobBobberson",
       "points": 30,
-      "rank": 19
+      "rank": 20
     },
     {
       "uid": 83339881,
       "name": "Fl3xas",
       "points": 30,
-      "rank": 8
+      "rank": 9
     },
     {
       "uid": 59566866,
       "name": "FlyingDutchy",
       "points": 30,
-      "rank": 11
+      "rank": 12
     },
     {
       "uid": 75174428,
       "name": "PastalaVista",
       "points": 30,
-      "rank": 18
+      "rank": 19
     },
     {
       "uid": 108860725,
       "name": "RetinaDNA",
       "points": 30,
-      "rank": 15
+      "rank": 16
     },
     {
       "uid": 51071110,
       "name": "samwise08",
       "points": 30,
-      "rank": 14
+      "rank": 15
     },
     {
       "uid": 100876140,
       "name": "Scoundrel536",
       "points": 30,
-      "rank": 7
+      "rank": 8
     },
     {
       "uid": 112772047,
       "name": "VictorMolusco",
       "points": 30,
-      "rank": 12
+      "rank": 13
     },
     {
       "uid": 60687252,
       "name": "һan",
       "points": 30,
-      "rank": 17
+      "rank": 18
     },
     {
       "uid": 64676255,
       "name": "盾Heathcliff剣",
       "points": 30,
-      "rank": 9
+      "rank": 10
     },
     {
       "uid": 87244358,
       "name": "神Sterben死",
       "points": 30,
-      "rank": 16
+      "rank": 17
     },
     {
       "uid": 80018314,
       "name": "Player 80018314",
       "points": 24,
-      "rank": 20
+      "rank": 21
     },
     {
       "uid": 40001195,
       "name": "Ӂ-ShhImB☆tm☆n",
       "points": 22,
-      "rank": 21
+      "rank": 22
     },
     {
       "uid": 106162623,
       "name": "gubrax",
       "points": 20,
-      "rank": 23
+      "rank": 24
     },
     {
       "uid": 10754439,
       "name": "HakiLuffy",
       "points": 20,
-      "rank": 22
+      "rank": 23
     },
     {
       "uid": 29321884,
       "name": "RABBIT5",
       "points": 16,
-      "rank": 24
+      "rank": 25
     },
     {
       "uid": 119191315,
       "name": "Gol.D.蒂咪",
       "points": 13,
-      "rank": 26
+      "rank": 27
     },
     {
       "uid": 35869301,
       "name": "Toddlerr",
       "points": 13,
-      "rank": 25
+      "rank": 26
     },
     {
       "uid": 83861839,
       "name": "groggen",
       "points": 8,
-      "rank": 27
+      "rank": 28
     },
     {
       "uid": 11463573,
       "name": "faxnem",
       "points": 7,
-      "rank": 28
+      "rank": 29
     },
     {
       "uid": 30658936,
       "name": "Gritchen",
       "points": 5,
-      "rank": 29
+      "rank": 30
     }
   ],
   "notPlayed": [
     {
-      "uid": "70603922",
-      "name": "BlackFlamE"
-    },
-    {
       "uid": "29904762",
       "name": "Cheeselife"
-    },
-    {
-      "uid": "80972473",
-      "name": "Cunner88"
     },
     {
       "uid": "72894129",
@@ -228,9 +232,9 @@
     }
   ],
   "rankingBehind": 0,
-  "leftPoints": 37,
-  "gapSince": "2026-12-09T01:10:23.285311+11:00",
-  "gapValue": 37,
+  "leftPoints": 0,
+  "gapSince": null,
+  "gapValue": 2,
   "history": [
     {
       "at": "2026-12-08T03:10:01.023857+11:00",
@@ -283,6 +287,10 @@
     {
       "at": "2026-12-09T03:10:25.310169+11:00",
       "total": 738
+    },
+    {
+      "at": "2026-12-09T05:10:27.332247+11:00",
+      "total": 783
     }
   ]
 }
