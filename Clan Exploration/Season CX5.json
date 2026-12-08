@@ -254,8 +254,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-09T01:04:24.958819+11:00",
-    "total": 137300,
+    "updatedAt": "2026-12-09T02:04:32.118284+11:00",
+    "total": 137700,
     "members": [
       {
         "uid": 29321884,
@@ -366,14 +366,14 @@
         "score": 2600
       },
       {
-        "uid": 30658936,
-        "name": "Gritchen",
-        "rank": 19,
-        "score": 2000
-      },
-      {
         "uid": 70603922,
         "name": "BlackFlamE",
+        "rank": 19,
+        "score": 2400
+      },
+      {
+        "uid": 30658936,
+        "name": "Gritchen",
         "rank": 20,
         "score": 2000
       },
