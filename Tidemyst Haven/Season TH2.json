@@ -3,10 +3,10 @@
   "startAt": "2026-12-08T03:00:00+11:00",
   "endAt": "2026-12-22T02:59:59+11:00",
   "max": 1200,
-  "total": 709,
-  "nodesDone": 21,
+  "total": 738,
+  "nodesDone": 23,
   "nodes": 40,
-  "updatedAt": "2026-12-09T01:10:23.285311+11:00",
+  "updatedAt": "2026-12-09T03:10:25.310169+11:00",
   "members": [
     {
       "uid": 103516442,
@@ -117,58 +117,64 @@
       "rank": 16
     },
     {
+      "uid": 80018314,
+      "name": "Player 80018314",
+      "points": 24,
+      "rank": 20
+    },
+    {
       "uid": 40001195,
       "name": "Ӂ-ShhImB☆tm☆n",
       "points": 22,
-      "rank": 20
+      "rank": 21
+    },
+    {
+      "uid": 106162623,
+      "name": "gubrax",
+      "points": 20,
+      "rank": 23
     },
     {
       "uid": 10754439,
       "name": "HakiLuffy",
       "points": 20,
-      "rank": 21
+      "rank": 22
     },
     {
       "uid": 29321884,
       "name": "RABBIT5",
       "points": 16,
-      "rank": 22
-    },
-    {
-      "uid": 80018314,
-      "name": "Player 80018314",
-      "points": 15,
-      "rank": 23
+      "rank": 24
     },
     {
       "uid": 119191315,
       "name": "Gol.D.蒂咪",
       "points": 13,
-      "rank": 25
+      "rank": 26
     },
     {
       "uid": 35869301,
       "name": "Toddlerr",
       "points": 13,
-      "rank": 24
+      "rank": 25
     },
     {
       "uid": 83861839,
       "name": "groggen",
       "points": 8,
-      "rank": 26
+      "rank": 27
     },
     {
       "uid": 11463573,
       "name": "faxnem",
       "points": 7,
-      "rank": 27
+      "rank": 28
     },
     {
       "uid": 30658936,
       "name": "Gritchen",
       "points": 5,
-      "rank": 28
+      "rank": 29
     }
   ],
   "notPlayed": [
@@ -183,10 +189,6 @@
     {
       "uid": "80972473",
       "name": "Cunner88"
-    },
-    {
-      "uid": "106162623",
-      "name": "gubrax"
     },
     {
       "uid": "72894129",
@@ -225,8 +227,8 @@
       "name": "Ųnwanted"
     }
   ],
-  "rankingBehind": 37,
-  "leftPoints": 0,
+  "rankingBehind": 0,
+  "leftPoints": 37,
   "gapSince": "2026-12-09T01:10:23.285311+11:00",
   "gapValue": 37,
   "history": [
@@ -277,6 +279,10 @@
     {
       "at": "2026-12-09T01:10:23.285311+11:00",
       "total": 709
+    },
+    {
+      "at": "2026-12-09T03:10:25.310169+11:00",
+      "total": 738
     }
   ]
 }
