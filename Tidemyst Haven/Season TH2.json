@@ -3,10 +3,10 @@
   "startAt": "2026-12-08T03:00:00+11:00",
   "endAt": "2026-12-22T02:59:59+11:00",
   "max": 1200,
-  "total": 620,
+  "total": 637,
   "nodesDone": 20,
   "nodes": 40,
-  "updatedAt": "2026-12-08T17:10:15.184976+11:00",
+  "updatedAt": "2026-12-08T19:10:17.210657+11:00",
   "members": [
     {
       "uid": 103516442,
@@ -117,6 +117,12 @@
       "rank": 19
     },
     {
+      "uid": 26277677,
+      "name": "BobBobberson",
+      "points": 15,
+      "rank": 21
+    },
+    {
       "uid": 80018314,
       "name": "Player 80018314",
       "points": 15,
@@ -126,41 +132,37 @@
       "uid": 119191315,
       "name": "Gol.D.蒂咪",
       "points": 13,
-      "rank": 22
+      "rank": 23
     },
     {
       "uid": 35869301,
       "name": "Toddlerr",
       "points": 13,
-      "rank": 21
+      "rank": 22
     },
     {
       "uid": 83861839,
       "name": "groggen",
       "points": 8,
-      "rank": 23
+      "rank": 24
     },
     {
       "uid": 11463573,
       "name": "faxnem",
       "points": 7,
-      "rank": 24
+      "rank": 25
     },
     {
       "uid": 30658936,
       "name": "Gritchen",
       "points": 5,
-      "rank": 25
+      "rank": 26
     }
   ],
   "notPlayed": [
     {
       "uid": "70603922",
       "name": "BlackFlamE"
-    },
-    {
-      "uid": "26277677",
-      "name": "BobBobberson"
     },
     {
       "uid": "29904762",
@@ -219,10 +221,10 @@
       "name": "Ӂ-ShhImB☆tm☆n"
     }
   ],
-  "rankingBehind": 0,
-  "leftPoints": 32,
-  "gapSince": "2026-12-08T13:10:11.125110+11:00",
-  "gapValue": 32,
+  "rankingBehind": 34,
+  "leftPoints": 0,
+  "gapSince": "2026-12-08T19:10:17.210657+11:00",
+  "gapValue": 34,
   "history": [
     {
       "at": "2026-12-08T03:10:01.023857+11:00",
@@ -255,6 +257,10 @@
     {
       "at": "2026-12-08T17:10:15.184976+11:00",
       "total": 620
+    },
+    {
+      "at": "2026-12-08T19:10:17.210657+11:00",
+      "total": 637
     }
   ]
 }
