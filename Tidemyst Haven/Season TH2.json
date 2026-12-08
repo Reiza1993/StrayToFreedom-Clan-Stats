@@ -3,10 +3,10 @@
   "startAt": "2026-12-08T03:00:00+11:00",
   "endAt": "2026-12-22T02:59:59+11:00",
   "max": 1200,
-  "total": 637,
-  "nodesDone": 20,
+  "total": 652,
+  "nodesDone": 21,
   "nodes": 40,
-  "updatedAt": "2026-12-08T19:10:17.210657+11:00",
+  "updatedAt": "2026-12-08T21:10:19.238503+11:00",
   "members": [
     {
       "uid": 103516442,
@@ -43,6 +43,12 @@
       "name": "Belthazar",
       "points": 30,
       "rank": 12
+    },
+    {
+      "uid": 26277677,
+      "name": "BobBobberson",
+      "points": 30,
+      "rank": 18
     },
     {
       "uid": 83339881,
@@ -108,25 +114,19 @@
       "uid": 10754439,
       "name": "HakiLuffy",
       "points": 20,
-      "rank": 18
+      "rank": 19
     },
     {
       "uid": 29321884,
       "name": "RABBIT5",
       "points": 16,
-      "rank": 19
-    },
-    {
-      "uid": 26277677,
-      "name": "BobBobberson",
-      "points": 15,
-      "rank": 21
+      "rank": 20
     },
     {
       "uid": 80018314,
       "name": "Player 80018314",
       "points": 15,
-      "rank": 20
+      "rank": 21
     },
     {
       "uid": 119191315,
@@ -221,8 +221,8 @@
       "name": "Ӂ-ShhImB☆tm☆n"
     }
   ],
-  "rankingBehind": 34,
-  "leftPoints": 0,
+  "rankingBehind": 0,
+  "leftPoints": 34,
   "gapSince": "2026-12-08T19:10:17.210657+11:00",
   "gapValue": 34,
   "history": [
@@ -261,6 +261,10 @@
     {
       "at": "2026-12-08T19:10:17.210657+11:00",
       "total": 637
+    },
+    {
+      "at": "2026-12-08T21:10:19.238503+11:00",
+      "total": 652
     }
   ]
 }
