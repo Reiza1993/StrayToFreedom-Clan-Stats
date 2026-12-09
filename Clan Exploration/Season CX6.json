@@ -7,24 +7,24 @@
   "previousSeasonFinalTotal": 156700,
   "milestoneSnapshot": null,
   "cxRank": {
-    "updatedAt": "2026-12-10T06:57:29.192076+11:00",
-    "total": 3900,
+    "updatedAt": "2026-12-10T07:57:34.306839+11:00",
+    "total": 4400,
     "members": [
       {
         "uid": 66607264,
         "name": null,
         "rank": 1,
-        "score": 400
-      },
-      {
-        "uid": 29321884,
-        "name": "RABBIT5",
-        "rank": 2,
-        "score": 400
+        "score": 800
       },
       {
         "uid": 103516442,
         "name": "DAYO-P",
+        "rank": 2,
+        "score": 500
+      },
+      {
+        "uid": 29321884,
+        "name": "RABBIT5",
         "rank": 3,
         "score": 400
       },
