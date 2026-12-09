@@ -6,7 +6,7 @@
   "total": 801,
   "nodesDone": 26,
   "nodes": 40,
-  "updatedAt": "2026-12-10T07:10:53.739498+11:00",
+  "updatedAt": "2026-12-10T09:10:55.770682+11:00",
   "members": [
     {
       "uid": 80972473,
@@ -227,8 +227,8 @@
       "name": "Ųnwanted"
     }
   ],
-  "rankingBehind": 6,
-  "leftPoints": 0,
+  "rankingBehind": 0,
+  "leftPoints": 6,
   "gapSince": "2026-12-10T07:10:53.739498+11:00",
   "gapValue": 6,
   "history": [
