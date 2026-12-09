@@ -254,14 +254,14 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-09T14:06:01.759796+11:00",
-    "total": 147700,
+    "updatedAt": "2026-12-09T15:06:16.517726+11:00",
+    "total": 148800,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 14100
+        "score": 14400
       },
       {
         "uid": 36484758,
@@ -276,16 +276,16 @@
         "score": 11100
       },
       {
-        "uid": 18115624,
-        "name": "Oopsie-Daisy",
-        "rank": 4,
-        "score": 10400
-      },
-      {
         "uid": 103516442,
         "name": "DAYO-P",
+        "rank": 4,
+        "score": 10500
+      },
+      {
+        "uid": 18115624,
+        "name": "Oopsie-Daisy",
         "rank": 5,
-        "score": 10100
+        "score": 10400
       },
       {
         "uid": 10754439,
@@ -327,7 +327,7 @@
         "uid": 64676255,
         "name": "盾Heathcliff剣",
         "rank": 12,
-        "score": 4800
+        "score": 5200
       },
       {
         "uid": 80018314,
