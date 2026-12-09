@@ -254,14 +254,14 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-10T01:07:32.385560+11:00",
-    "total": 154400,
+    "updatedAt": "2026-12-10T02:07:40.454392+11:00",
+    "total": 155900,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 14900
+        "score": 15300
       },
       {
         "uid": 36484758,
@@ -276,28 +276,28 @@
         "score": 11200
       },
       {
-        "uid": 66607264,
-        "name": null,
+        "uid": 103516442,
+        "name": "DAYO-P",
         "rank": 4,
-        "score": 11100
+        "score": 11200
       },
       {
         "uid": 18115624,
         "name": "Oopsie-Daisy",
         "rank": 5,
-        "score": 11100
+        "score": 11200
       },
       {
-        "uid": 103516442,
-        "name": "DAYO-P",
+        "uid": 66607264,
+        "name": null,
         "rank": 6,
-        "score": 11000
+        "score": 11100
       },
       {
         "uid": 112772047,
         "name": "VictorMolusco",
         "rank": 7,
-        "score": 9300
+        "score": 9700
       },
       {
         "uid": 42702947,
@@ -402,50 +402,50 @@
         "score": 1600
       },
       {
+        "uid": 75174428,
+        "name": "PastalaVista",
+        "rank": 25,
+        "score": 1600
+      },
+      {
         "uid": 60687252,
         "name": "һan",
-        "rank": 25,
+        "rank": 26,
         "score": 1200
       },
       {
         "uid": 108860725,
         "name": "RetinaDNA",
-        "rank": 26,
+        "rank": 27,
         "score": 1200
       },
       {
         "uid": 27113479,
         "name": "silverxz",
-        "rank": 27,
+        "rank": 28,
         "score": 1200
       },
       {
         "uid": 80972473,
         "name": "Cunner88",
-        "rank": 28,
+        "rank": 29,
         "score": 1200
       },
       {
         "uid": 87954282,
         "name": "SngphO",
-        "rank": 29,
+        "rank": 30,
         "score": 1200
       },
       {
         "uid": 35869301,
         "name": "Toddlerr",
-        "rank": 30,
+        "rank": 31,
         "score": 1200
       },
       {
         "uid": 41742773,
         "name": "Ųnwanted",
-        "rank": 31,
-        "score": 1200
-      },
-      {
-        "uid": 75174428,
-        "name": "PastalaVista",
         "rank": 32,
         "score": 1200
       },
