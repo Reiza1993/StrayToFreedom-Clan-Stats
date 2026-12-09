@@ -254,8 +254,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-09T23:07:18.617775+11:00",
-    "total": 153900,
+    "updatedAt": "2026-12-10T01:07:32.385560+11:00",
+    "total": 154400,
     "members": [
       {
         "uid": 29321884,
@@ -291,7 +291,7 @@
         "uid": 103516442,
         "name": "DAYO-P",
         "rank": 6,
-        "score": 10900
+        "score": 11000
       },
       {
         "uid": 112772047,
@@ -354,22 +354,22 @@
         "score": 2800
       },
       {
+        "uid": 70603922,
+        "name": "BlackFlamE",
+        "rank": 17,
+        "score": 2800
+      },
+      {
         "uid": 83339881,
         "name": "Fl3xas",
-        "rank": 17,
+        "rank": 18,
         "score": 2600
       },
       {
         "uid": 113690788,
         "name": "Apathy_",
-        "rank": 18,
-        "score": 2600
-      },
-      {
-        "uid": 70603922,
-        "name": "BlackFlamE",
         "rank": 19,
-        "score": 2400
+        "score": 2600
       },
       {
         "uid": 30658936,
