@@ -254,8 +254,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-09T22:07:09.359529+11:00",
-    "total": 153300,
+    "updatedAt": "2026-12-09T23:07:18.617775+11:00",
+    "total": 153900,
     "members": [
       {
         "uid": 29321884,
@@ -270,28 +270,28 @@
         "score": 14200
       },
       {
-        "uid": 66607264,
-        "name": null,
-        "rank": 3,
-        "score": 11100
-      },
-      {
         "uid": 10754439,
         "name": "HakiLuffy",
-        "rank": 4,
-        "score": 10900
+        "rank": 3,
+        "score": 11200
       },
       {
-        "uid": 103516442,
-        "name": "DAYO-P",
-        "rank": 5,
-        "score": 10900
+        "uid": 66607264,
+        "name": null,
+        "rank": 4,
+        "score": 11100
       },
       {
         "uid": 18115624,
         "name": "Oopsie-Daisy",
+        "rank": 5,
+        "score": 11100
+      },
+      {
+        "uid": 103516442,
+        "name": "DAYO-P",
         "rank": 6,
-        "score": 10800
+        "score": 10900
       },
       {
         "uid": 112772047,
@@ -468,39 +468,33 @@
         "score": 400
       },
       {
-        "uid": 71028860,
-        "name": "Rzzza",
-        "rank": 36,
-        "score": 0
-      },
-      {
         "uid": 108546985,
         "name": "pumpenjoe",
-        "rank": 37,
+        "rank": 36,
         "score": 0
       },
       {
         "uid": 115742768,
         "name": "SterbyTools",
-        "rank": 38,
+        "rank": 37,
         "score": 0
       },
       {
         "uid": 106162623,
         "name": "gubrax",
-        "rank": 39,
+        "rank": 38,
         "score": 0
       },
       {
         "uid": 29904762,
         "name": "Cheeselife",
-        "rank": 40,
+        "rank": 39,
         "score": 0
       }
     ]
   },
   "cxBoss": {
-    "updatedAt": "2026-12-08T16:03:05.764146+11:00",
+    "updatedAt": "2026-12-09T23:07:18.617775+11:00",
     "total": 27557,
     "members": [
       {
@@ -720,27 +714,21 @@
         "score": 183
       },
       {
-        "uid": 71028860,
-        "name": "Rzzza",
-        "rank": 37,
-        "score": 0
-      },
-      {
         "uid": 41742773,
         "name": "Ųnwanted",
-        "rank": 38,
+        "rank": 37,
         "score": 0
       },
       {
         "uid": 27113479,
         "name": "silverxz",
-        "rank": 39,
+        "rank": 38,
         "score": 0
       },
       {
         "uid": 29904762,
         "name": "Cheeselife",
-        "rank": 40,
+        "rank": 39,
         "score": 0
       }
     ]
