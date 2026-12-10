@@ -7,8 +7,8 @@
   "previousSeasonFinalTotal": 156700,
   "milestoneSnapshot": null,
   "cxRank": {
-    "updatedAt": "2026-12-11T03:59:02.616264+11:00",
-    "total": 29200,
+    "updatedAt": "2026-12-11T04:59:07.556429+11:00",
+    "total": 29500,
     "members": [
       {
         "uid": 29321884,
@@ -20,7 +20,7 @@
         "uid": 66607264,
         "name": null,
         "rank": 2,
-        "score": 2000
+        "score": 2100
       },
       {
         "uid": 36484758,
@@ -89,14 +89,14 @@
         "score": 1200
       },
       {
-        "uid": 80972473,
-        "name": "Cunner88",
-        "rank": 14,
-        "score": 800
-      },
-      {
         "uid": 42702947,
         "name": null,
+        "rank": 14,
+        "score": 1000
+      },
+      {
+        "uid": 80972473,
+        "name": "Cunner88",
         "rank": 15,
         "score": 800
       },
