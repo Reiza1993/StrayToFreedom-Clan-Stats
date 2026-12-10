@@ -3,10 +3,10 @@
   "startAt": "2026-12-08T03:00:00+11:00",
   "endAt": "2026-12-22T02:59:59+11:00",
   "max": 1200,
-  "total": 843,
+  "total": 849,
   "nodesDone": 28,
   "nodes": 40,
-  "updatedAt": "2026-12-11T07:11:19.372483+11:00",
+  "updatedAt": "2026-12-11T09:11:21.401526+11:00",
   "members": [
     {
       "uid": 80972473,
@@ -21,34 +21,40 @@
       "rank": 2
     },
     {
+      "uid": 83339881,
+      "name": "Fl3xas",
+      "points": 36,
+      "rank": 3
+    },
+    {
       "uid": 70603922,
       "name": "BlackFlamE",
       "points": 35,
-      "rank": 3
+      "rank": 4
     },
     {
       "uid": 88203044,
       "name": "p88203044",
       "points": 32,
-      "rank": 5
+      "rank": 6
     },
     {
       "uid": 66607264,
       "name": "Player 66607264",
       "points": 32,
-      "rank": 4
+      "rank": 5
     },
     {
       "uid": 115742768,
       "name": "SterbyTools",
       "points": 32,
-      "rank": 6
+      "rank": 7
     },
     {
       "uid": 18115624,
       "name": "Oopsie-Daisy",
       "points": 31,
-      "rank": 7
+      "rank": 8
     },
     {
       "uid": 113690788,
@@ -67,12 +73,6 @@
       "name": "BobBobberson",
       "points": 30,
       "rank": 20
-    },
-    {
-      "uid": 83339881,
-      "name": "Fl3xas",
-      "points": 30,
-      "rank": 9
     },
     {
       "uid": 59566866,
@@ -108,7 +108,7 @@
       "uid": 100876140,
       "name": "Scoundrel536",
       "points": 30,
-      "rank": 8
+      "rank": 9
     },
     {
       "uid": 79510960,
@@ -313,6 +313,10 @@
     {
       "at": "2026-12-11T07:11:19.372483+11:00",
       "total": 843
+    },
+    {
+      "at": "2026-12-11T09:11:21.401526+11:00",
+      "total": 849
     }
   ]
 }
