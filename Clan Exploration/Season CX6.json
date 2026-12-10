@@ -7,60 +7,60 @@
   "previousSeasonFinalTotal": 156700,
   "milestoneSnapshot": null,
   "cxRank": {
-    "updatedAt": "2026-12-10T14:58:06.998197+11:00",
-    "total": 12200,
+    "updatedAt": "2026-12-10T15:58:11.152032+11:00",
+    "total": 13900,
     "members": [
+      {
+        "uid": 29321884,
+        "name": "RABBIT5",
+        "rank": 1,
+        "score": 1300
+      },
       {
         "uid": 66607264,
         "name": null,
-        "rank": 1,
+        "rank": 2,
         "score": 1200
       },
       {
         "uid": 112772047,
         "name": "VictorMolusco",
-        "rank": 2,
+        "rank": 3,
         "score": 1200
       },
       {
         "uid": 88203044,
         "name": "p88203044",
-        "rank": 3,
+        "rank": 4,
         "score": 1200
       },
       {
         "uid": 100876140,
         "name": "Scoundrel536",
-        "rank": 4,
-        "score": 1200
-      },
-      {
-        "uid": 29321884,
-        "name": "RABBIT5",
         "rank": 5,
         "score": 1200
       },
       {
-        "uid": 103516442,
-        "name": "DAYO-P",
+        "uid": 36484758,
+        "name": "Belthazar",
         "rank": 6,
-        "score": 900
+        "score": 1200
       },
       {
         "uid": 83339881,
         "name": "Fl3xas",
         "rank": 7,
-        "score": 800
+        "score": 1200
+      },
+      {
+        "uid": 103516442,
+        "name": "DAYO-P",
+        "rank": 8,
+        "score": 900
       },
       {
         "uid": 18115624,
         "name": "Oopsie-Daisy",
-        "rank": 8,
-        "score": 800
-      },
-      {
-        "uid": 36484758,
-        "name": "Belthazar",
         "rank": 9,
         "score": 800
       },
@@ -101,98 +101,98 @@
         "score": 400
       },
       {
+        "uid": 27113479,
+        "name": "silverxz",
+        "rank": 16,
+        "score": 400
+      },
+      {
+        "uid": 42702947,
+        "name": null,
+        "rank": 17,
+        "score": 400
+      },
+      {
         "uid": 119191315,
         "name": "Gol.D.蒂咪",
-        "rank": 16,
+        "rank": 18,
         "score": 300
       },
       {
         "uid": 41742773,
         "name": "Ųnwanted",
-        "rank": 17,
+        "rank": 19,
         "score": 0
       },
       {
         "uid": 40001195,
         "name": "Ӂ-ShhImB☆tm☆n",
-        "rank": 18,
+        "rank": 20,
         "score": 0
       },
       {
         "uid": 60687252,
         "name": "һan",
-        "rank": 19,
+        "rank": 21,
         "score": 0
       },
       {
         "uid": 80018314,
         "name": null,
-        "rank": 20,
+        "rank": 22,
         "score": 0
       },
       {
         "uid": 61865023,
         "name": "RexPanda",
-        "rank": 21,
+        "rank": 23,
         "score": 0
       },
       {
         "uid": 108546985,
         "name": "pumpenjoe",
-        "rank": 22,
+        "rank": 24,
         "score": 0
       },
       {
         "uid": 87954282,
         "name": "SngphO",
-        "rank": 23,
+        "rank": 25,
         "score": 0
       },
       {
         "uid": 115742768,
         "name": "SterbyTools",
-        "rank": 24,
+        "rank": 26,
         "score": 0
       },
       {
         "uid": 35869301,
         "name": "Toddlerr",
-        "rank": 25,
-        "score": 0
-      },
-      {
-        "uid": 27113479,
-        "name": "silverxz",
-        "rank": 26,
+        "rank": 27,
         "score": 0
       },
       {
         "uid": 59566866,
         "name": "FlyingDutchy",
-        "rank": 27,
+        "rank": 28,
         "score": 0
       },
       {
         "uid": 10754439,
         "name": "HakiLuffy",
-        "rank": 28,
+        "rank": 29,
         "score": 0
       },
       {
         "uid": 70603922,
         "name": "BlackFlamE",
-        "rank": 29,
+        "rank": 30,
         "score": 0
       },
       {
         "uid": 75174428,
         "name": "PastalaVista",
-        "rank": 30,
-        "score": 0
-      },
-      {
-        "uid": 42702947,
-        "name": null,
         "rank": 31,
         "score": 0
       },
