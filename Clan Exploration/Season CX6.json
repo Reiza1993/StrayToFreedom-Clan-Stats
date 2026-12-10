@@ -7,8 +7,8 @@
   "previousSeasonFinalTotal": 156700,
   "milestoneSnapshot": null,
   "cxRank": {
-    "updatedAt": "2026-12-10T21:58:36.939735+11:00",
-    "total": 20800,
+    "updatedAt": "2026-12-10T22:58:41.559998+11:00",
+    "total": 22200,
     "members": [
       {
         "uid": 29321884,
@@ -17,16 +17,16 @@
         "score": 2000
       },
       {
-        "uid": 36484758,
-        "name": "Belthazar",
-        "rank": 2,
-        "score": 1700
-      },
-      {
         "uid": 66607264,
         "name": null,
+        "rank": 2,
+        "score": 2000
+      },
+      {
+        "uid": 36484758,
+        "name": "Belthazar",
         "rank": 3,
-        "score": 1600
+        "score": 1700
       },
       {
         "uid": 88203044,
@@ -68,71 +68,71 @@
         "uid": 108860725,
         "name": "RetinaDNA",
         "rank": 10,
-        "score": 800
+        "score": 1200
+      },
+      {
+        "uid": 119191315,
+        "name": "Gol.D.蒂咪",
+        "rank": 11,
+        "score": 900
       },
       {
         "uid": 79510960,
         "name": "theLP",
-        "rank": 11,
+        "rank": 12,
         "score": 800
       },
       {
         "uid": 10754439,
         "name": "HakiLuffy",
-        "rank": 12,
+        "rank": 13,
         "score": 800
       },
       {
-        "uid": 119191315,
-        "name": "Gol.D.蒂咪",
-        "rank": 13,
-        "score": 700
+        "uid": 80972473,
+        "name": "Cunner88",
+        "rank": 14,
+        "score": 800
       },
       {
         "uid": 30658936,
         "name": "Gritchen",
-        "rank": 14,
+        "rank": 15,
         "score": 600
       },
       {
         "uid": 113690788,
         "name": "Apathy_",
-        "rank": 15,
+        "rank": 16,
         "score": 400
       },
       {
         "uid": 64676255,
         "name": "盾Heathcliff剣",
-        "rank": 16,
+        "rank": 17,
         "score": 400
       },
       {
         "uid": 51071110,
         "name": "samwise08",
-        "rank": 17,
+        "rank": 18,
         "score": 400
       },
       {
         "uid": 27113479,
         "name": "silverxz",
-        "rank": 18,
+        "rank": 19,
         "score": 400
       },
       {
         "uid": 42702947,
         "name": null,
-        "rank": 19,
+        "rank": 20,
         "score": 400
       },
       {
         "uid": 108546985,
         "name": "pumpenjoe",
-        "rank": 20,
-        "score": 400
-      },
-      {
-        "uid": 80972473,
-        "name": "Cunner88",
         "rank": 21,
         "score": 400
       },
