@@ -7,8 +7,8 @@
   "previousSeasonFinalTotal": 156700,
   "milestoneSnapshot": null,
   "cxRank": {
-    "updatedAt": "2026-12-10T10:57:50.660644+11:00",
-    "total": 7400,
+    "updatedAt": "2026-12-10T11:57:54.178104+11:00",
+    "total": 7800,
     "members": [
       {
         "uid": 66607264,
@@ -77,14 +77,14 @@
         "score": 400
       },
       {
-        "uid": 64676255,
-        "name": "盾Heathcliff剣",
-        "rank": 12,
-        "score": 0
-      },
-      {
         "uid": 108860725,
         "name": "RetinaDNA",
+        "rank": 12,
+        "score": 400
+      },
+      {
+        "uid": 64676255,
+        "name": "盾Heathcliff剣",
         "rank": 13,
         "score": 0
       },
