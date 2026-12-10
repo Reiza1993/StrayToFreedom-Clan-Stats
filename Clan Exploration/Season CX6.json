@@ -7,8 +7,8 @@
   "previousSeasonFinalTotal": 156700,
   "milestoneSnapshot": null,
   "cxRank": {
-    "updatedAt": "2026-12-10T13:58:03.005053+11:00",
-    "total": 11000,
+    "updatedAt": "2026-12-10T14:58:06.998197+11:00",
+    "total": 12200,
     "members": [
       {
         "uid": 66607264,
@@ -38,7 +38,7 @@
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 5,
-        "score": 1100
+        "score": 1200
       },
       {
         "uid": 103516442,
@@ -92,35 +92,35 @@
         "uid": 64676255,
         "name": "盾Heathcliff剣",
         "rank": 14,
-        "score": 0
+        "score": 400
+      },
+      {
+        "uid": 51071110,
+        "name": "samwise08",
+        "rank": 15,
+        "score": 400
+      },
+      {
+        "uid": 119191315,
+        "name": "Gol.D.蒂咪",
+        "rank": 16,
+        "score": 300
       },
       {
         "uid": 41742773,
         "name": "Ųnwanted",
-        "rank": 15,
+        "rank": 17,
         "score": 0
       },
       {
         "uid": 40001195,
         "name": "Ӂ-ShhImB☆tm☆n",
-        "rank": 16,
-        "score": 0
-      },
-      {
-        "uid": 119191315,
-        "name": "Gol.D.蒂咪",
-        "rank": 17,
+        "rank": 18,
         "score": 0
       },
       {
         "uid": 60687252,
         "name": "һan",
-        "rank": 18,
-        "score": 0
-      },
-      {
-        "uid": 51071110,
-        "name": "samwise08",
         "rank": 19,
         "score": 0
       },
