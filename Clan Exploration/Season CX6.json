@@ -7,18 +7,18 @@
   "previousSeasonFinalTotal": 156700,
   "milestoneSnapshot": null,
   "cxRank": {
-    "updatedAt": "2026-12-10T19:58:28.315854+11:00",
-    "total": 18900,
+    "updatedAt": "2026-12-10T20:58:32.661786+11:00",
+    "total": 20100,
     "members": [
-      {
-        "uid": 66607264,
-        "name": null,
-        "rank": 1,
-        "score": 1600
-      },
       {
         "uid": 29321884,
         "name": "RABBIT5",
+        "rank": 1,
+        "score": 1700
+      },
+      {
+        "uid": 66607264,
+        "name": null,
         "rank": 2,
         "score": 1600
       },
@@ -32,31 +32,31 @@
         "uid": 83339881,
         "name": "Fl3xas",
         "rank": 4,
-        "score": 1500
+        "score": 1600
       },
       {
         "uid": 36484758,
         "name": "Belthazar",
         "rank": 5,
-        "score": 1400
+        "score": 1600
       },
       {
-        "uid": 103516442,
-        "name": "DAYO-P",
+        "uid": 100876140,
+        "name": "Scoundrel536",
         "rank": 6,
-        "score": 1300
+        "score": 1600
       },
       {
         "uid": 112772047,
         "name": "VictorMolusco",
         "rank": 7,
-        "score": 1200
+        "score": 1600
       },
       {
-        "uid": 100876140,
-        "name": "Scoundrel536",
+        "uid": 103516442,
+        "name": "DAYO-P",
         "rank": 8,
-        "score": 1200
+        "score": 1300
       },
       {
         "uid": 18115624,
