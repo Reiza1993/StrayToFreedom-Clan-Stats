@@ -7,8 +7,8 @@
   "previousSeasonFinalTotal": 156700,
   "milestoneSnapshot": null,
   "cxRank": {
-    "updatedAt": "2026-12-11T09:59:26.462240+11:00",
-    "total": 37900,
+    "updatedAt": "2026-12-11T10:59:30.955237+11:00",
+    "total": 39900,
     "members": [
       {
         "uid": 29321884,
@@ -17,32 +17,32 @@
         "score": 3200
       },
       {
-        "uid": 66607264,
-        "name": null,
-        "rank": 2,
-        "score": 2500
-      },
-      {
         "uid": 36484758,
         "name": "Belthazar",
+        "rank": 2,
+        "score": 2800
+      },
+      {
+        "uid": 112772047,
+        "name": "VictorMolusco",
         "rank": 3,
-        "score": 2400
+        "score": 2600
+      },
+      {
+        "uid": 66607264,
+        "name": null,
+        "rank": 4,
+        "score": 2500
       },
       {
         "uid": 103516442,
         "name": "DAYO-P",
-        "rank": 4,
+        "rank": 5,
         "score": 2300
       },
       {
         "uid": 83339881,
         "name": "Fl3xas",
-        "rank": 5,
-        "score": 2200
-      },
-      {
-        "uid": 112772047,
-        "name": "VictorMolusco",
         "rank": 6,
         "score": 2200
       },
@@ -59,34 +59,34 @@
         "score": 2000
       },
       {
-        "uid": 88203044,
-        "name": "p88203044",
-        "rank": 9,
-        "score": 1600
-      },
-      {
         "uid": 108860725,
         "name": "RetinaDNA",
+        "rank": 9,
+        "score": 2000
+      },
+      {
+        "uid": 10754439,
+        "name": "HakiLuffy",
         "rank": 10,
+        "score": 1800
+      },
+      {
+        "uid": 88203044,
+        "name": "p88203044",
+        "rank": 11,
         "score": 1600
       },
       {
         "uid": 79510960,
         "name": "theLP",
-        "rank": 11,
+        "rank": 12,
         "score": 1600
       },
       {
         "uid": 119191315,
         "name": "Gol.D.蒂咪",
-        "rank": 12,
-        "score": 1600
-      },
-      {
-        "uid": 10754439,
-        "name": "HakiLuffy",
         "rank": 13,
-        "score": 1400
+        "score": 1600
       },
       {
         "uid": 42702947,
@@ -173,80 +173,80 @@
         "score": 400
       },
       {
+        "uid": 26277677,
+        "name": "BobBobberson",
+        "rank": 28,
+        "score": 400
+      },
+      {
         "uid": 41742773,
         "name": "Ųnwanted",
-        "rank": 28,
+        "rank": 29,
         "score": 0
       },
       {
         "uid": 40001195,
         "name": "Ӂ-ShhImB☆tm☆n",
-        "rank": 29,
+        "rank": 30,
         "score": 0
       },
       {
         "uid": 60687252,
         "name": "һan",
-        "rank": 30,
+        "rank": 31,
         "score": 0
       },
       {
         "uid": 80018314,
         "name": null,
-        "rank": 31,
+        "rank": 32,
         "score": 0
       },
       {
         "uid": 61865023,
         "name": "RexPanda",
-        "rank": 32,
+        "rank": 33,
         "score": 0
       },
       {
         "uid": 115742768,
         "name": "SterbyTools",
-        "rank": 33,
+        "rank": 34,
         "score": 0
       },
       {
         "uid": 35869301,
         "name": "Toddlerr",
-        "rank": 34,
+        "rank": 35,
         "score": 0
       },
       {
         "uid": 72894129,
         "name": "NeonCBV",
-        "rank": 35,
+        "rank": 36,
         "score": 0
       },
       {
         "uid": 83861839,
         "name": "groggen",
-        "rank": 36,
+        "rank": 37,
         "score": 0
       },
       {
         "uid": 29904762,
         "name": "Cheeselife",
-        "rank": 37,
+        "rank": 38,
         "score": 0
       },
       {
         "uid": 64159848,
         "name": "forestclan",
-        "rank": 38,
+        "rank": 39,
         "score": 0
       },
       {
         "uid": 11463573,
         "name": "faxnem",
-        "rank": 39,
-        "score": 0
-      },
-      {
-        "uid": 26277677,
-        "name": "BobBobberson",
         "rank": 40,
         "score": 0
       }
