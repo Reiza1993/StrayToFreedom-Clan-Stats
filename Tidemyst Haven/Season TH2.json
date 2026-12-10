@@ -3,10 +3,10 @@
   "startAt": "2026-12-08T03:00:00+11:00",
   "endAt": "2026-12-22T02:59:59+11:00",
   "max": 1200,
-  "total": 813,
-  "nodesDone": 26,
+  "total": 843,
+  "nodesDone": 28,
   "nodes": 40,
-  "updatedAt": "2026-12-11T05:11:17.344815+11:00",
+  "updatedAt": "2026-12-11T07:11:19.372483+11:00",
   "members": [
     {
       "uid": 80972473,
@@ -111,6 +111,12 @@
       "rank": 8
     },
     {
+      "uid": 79510960,
+      "name": "theLP",
+      "points": 30,
+      "rank": 22
+    },
+    {
       "uid": 112772047,
       "name": "VictorMolusco",
       "points": 30,
@@ -138,61 +144,65 @@
       "uid": 80018314,
       "name": "Player 80018314",
       "points": 24,
-      "rank": 22
+      "rank": 23
     },
     {
       "uid": 40001195,
       "name": "Ӂ-ShhImB☆tm☆n",
       "points": 22,
-      "rank": 23
+      "rank": 24
     },
     {
       "uid": 106162623,
       "name": "gubrax",
       "points": 20,
-      "rank": 25
+      "rank": 26
     },
     {
       "uid": 10754439,
       "name": "HakiLuffy",
       "points": 20,
-      "rank": 24
+      "rank": 25
     },
     {
       "uid": 30658936,
       "name": "Gritchen",
       "points": 17,
-      "rank": 26
+      "rank": 27
     },
     {
       "uid": 119191315,
       "name": "Gol.D.蒂咪",
       "points": 13,
-      "rank": 28
+      "rank": 29
     },
     {
       "uid": 35869301,
       "name": "Toddlerr",
       "points": 13,
-      "rank": 27
+      "rank": 28
     },
     {
       "uid": 83861839,
       "name": "groggen",
       "points": 8,
-      "rank": 29
+      "rank": 30
     },
     {
       "uid": 11463573,
       "name": "faxnem",
       "points": 7,
-      "rank": 30
+      "rank": 31
     }
   ],
   "notPlayed": [
     {
       "uid": "29904762",
       "name": "Cheeselife"
+    },
+    {
+      "uid": "64159848",
+      "name": "forestclan"
     },
     {
       "uid": "72894129",
@@ -217,10 +227,6 @@
     {
       "uid": "87954282",
       "name": "SngphO"
-    },
-    {
-      "uid": "79510960",
-      "name": "theLP"
     },
     {
       "uid": "41742773",
@@ -303,6 +309,10 @@
     {
       "at": "2026-12-10T11:10:57.784449+11:00",
       "total": 813
+    },
+    {
+      "at": "2026-12-11T07:11:19.372483+11:00",
+      "total": 843
     }
   ]
 }
