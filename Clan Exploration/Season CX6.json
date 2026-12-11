@@ -7,8 +7,8 @@
   "previousSeasonFinalTotal": 156700,
   "milestoneSnapshot": null,
   "cxRank": {
-    "updatedAt": "2026-12-11T10:59:30.955237+11:00",
-    "total": 39900,
+    "updatedAt": "2026-12-11T11:59:35.556477+11:00",
+    "total": 41900,
     "members": [
       {
         "uid": 29321884,
@@ -17,46 +17,46 @@
         "score": 3200
       },
       {
+        "uid": 66607264,
+        "name": null,
+        "rank": 2,
+        "score": 2900
+      },
+      {
         "uid": 36484758,
         "name": "Belthazar",
-        "rank": 2,
+        "rank": 3,
         "score": 2800
       },
       {
         "uid": 112772047,
         "name": "VictorMolusco",
-        "rank": 3,
+        "rank": 4,
         "score": 2600
       },
       {
-        "uid": 66607264,
-        "name": null,
-        "rank": 4,
-        "score": 2500
+        "uid": 100876140,
+        "name": "Scoundrel536",
+        "rank": 5,
+        "score": 2400
       },
       {
         "uid": 103516442,
         "name": "DAYO-P",
-        "rank": 5,
+        "rank": 6,
         "score": 2300
       },
       {
         "uid": 83339881,
         "name": "Fl3xas",
-        "rank": 6,
+        "rank": 7,
         "score": 2200
       },
       {
         "uid": 18115624,
         "name": "Oopsie-Daisy",
-        "rank": 7,
-        "score": 2100
-      },
-      {
-        "uid": 100876140,
-        "name": "Scoundrel536",
         "rank": 8,
-        "score": 2000
+        "score": 2100
       },
       {
         "uid": 108860725,
@@ -65,22 +65,22 @@
         "score": 2000
       },
       {
-        "uid": 10754439,
-        "name": "HakiLuffy",
+        "uid": 79510960,
+        "name": "theLP",
         "rank": 10,
-        "score": 1800
+        "score": 2000
       },
       {
         "uid": 88203044,
         "name": "p88203044",
         "rank": 11,
-        "score": 1600
+        "score": 2000
       },
       {
-        "uid": 79510960,
-        "name": "theLP",
+        "uid": 10754439,
+        "name": "HakiLuffy",
         "rank": 12,
-        "score": 1600
+        "score": 1800
       },
       {
         "uid": 119191315,
@@ -89,20 +89,20 @@
         "score": 1600
       },
       {
+        "uid": 59566866,
+        "name": "FlyingDutchy",
+        "rank": 14,
+        "score": 1600
+      },
+      {
         "uid": 42702947,
         "name": null,
-        "rank": 14,
+        "rank": 15,
         "score": 1400
       },
       {
         "uid": 80972473,
         "name": "Cunner88",
-        "rank": 15,
-        "score": 1200
-      },
-      {
-        "uid": 59566866,
-        "name": "FlyingDutchy",
         "rank": 16,
         "score": 1200
       },
