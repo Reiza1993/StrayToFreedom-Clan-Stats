@@ -254,14 +254,14 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-12T03:01:26.091174+11:00",
-    "total": 62000,
+    "updatedAt": "2026-12-12T04:01:32.809789+11:00",
+    "total": 63000,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 4400
+        "score": 4700
       },
       {
         "uid": 36484758,
@@ -285,7 +285,7 @@
         "uid": 103516442,
         "name": "DAYO-P",
         "rank": 5,
-        "score": 3100
+        "score": 3200
       },
       {
         "uid": 18115624,
@@ -327,7 +327,7 @@
         "uid": 42702947,
         "name": null,
         "rank": 12,
-        "score": 2100
+        "score": 2500
       },
       {
         "uid": 108860725,
@@ -378,14 +378,14 @@
         "score": 1600
       },
       {
-        "uid": 27113479,
-        "name": "silverxz",
-        "rank": 21,
-        "score": 1200
-      },
-      {
         "uid": 51071110,
         "name": "samwise08",
+        "rank": 21,
+        "score": 1400
+      },
+      {
+        "uid": 27113479,
+        "name": "silverxz",
         "rank": 22,
         "score": 1200
       },
@@ -500,8 +500,8 @@
     ]
   },
   "cxBoss": {
-    "updatedAt": "2026-12-12T03:01:26.091174+11:00",
-    "total": 15382,
+    "updatedAt": "2026-12-12T04:01:32.809789+11:00",
+    "total": 16996,
     "members": [
       {
         "uid": 103516442,
@@ -558,128 +558,128 @@
         "score": 809
       },
       {
+        "uid": 29321884,
+        "name": "RABBIT5",
+        "rank": 10,
+        "score": 808
+      },
+      {
+        "uid": 64676255,
+        "name": "盾Heathcliff剣",
+        "rank": 11,
+        "score": 806
+      },
+      {
         "uid": 51071110,
         "name": "samwise08",
-        "rank": 10,
+        "rank": 12,
         "score": 797
       },
       {
         "uid": 113690788,
         "name": "Apathy_",
-        "rank": 11,
+        "rank": 13,
         "score": 795
       },
       {
         "uid": 61865023,
         "name": "RexPanda",
-        "rank": 12,
+        "rank": 14,
         "score": 791
       },
       {
         "uid": 10754439,
         "name": "HakiLuffy",
-        "rank": 13,
+        "rank": 15,
         "score": 784
       },
       {
         "uid": 112772047,
         "name": "VictorMolusco",
-        "rank": 14,
+        "rank": 16,
         "score": 781
       },
       {
         "uid": 119191315,
         "name": "Gol.D.蒂咪",
-        "rank": 15,
+        "rank": 17,
         "score": 774
       },
       {
         "uid": 11463573,
         "name": "faxnem",
-        "rank": 16,
+        "rank": 18,
         "score": 770
       },
       {
         "uid": 80018314,
         "name": null,
-        "rank": 17,
+        "rank": 19,
         "score": 767
       },
       {
         "uid": 42702947,
         "name": null,
-        "rank": 18,
+        "rank": 20,
         "score": 727
       },
       {
         "uid": 36484758,
         "name": "Belthazar",
-        "rank": 19,
+        "rank": 21,
         "score": 710
       },
       {
         "uid": 115742768,
         "name": "SterbyTools",
-        "rank": 20,
+        "rank": 22,
         "score": 180
-      },
-      {
-        "uid": 64676255,
-        "name": "盾Heathcliff剣",
-        "rank": 21,
-        "score": 0
       },
       {
         "uid": 108860725,
         "name": "RetinaDNA",
-        "rank": 22,
+        "rank": 23,
         "score": 0
       },
       {
         "uid": 41742773,
         "name": "Ųnwanted",
-        "rank": 23,
+        "rank": 24,
         "score": 0
       },
       {
         "uid": 60687252,
         "name": "һan",
-        "rank": 24,
+        "rank": 25,
         "score": 0
       },
       {
         "uid": 79510960,
         "name": "theLP",
-        "rank": 25,
+        "rank": 26,
         "score": 0
       },
       {
         "uid": 108546985,
         "name": "pumpenjoe",
-        "rank": 26,
+        "rank": 27,
         "score": 0
       },
       {
         "uid": 87954282,
         "name": "SngphO",
-        "rank": 27,
+        "rank": 28,
         "score": 0
       },
       {
         "uid": 66607264,
         "name": null,
-        "rank": 28,
+        "rank": 29,
         "score": 0
       },
       {
         "uid": 27113479,
         "name": "silverxz",
-        "rank": 29,
-        "score": 0
-      },
-      {
-        "uid": 29321884,
-        "name": "RABBIT5",
         "rank": 30,
         "score": 0
       },
