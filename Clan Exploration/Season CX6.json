@@ -254,8 +254,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-11T18:00:16.900620+11:00",
-    "total": 49500,
+    "updatedAt": "2026-12-11T19:00:25.111425+11:00",
+    "total": 51300,
     "members": [
       {
         "uid": 29321884,
@@ -273,47 +273,47 @@
         "uid": 66607264,
         "name": null,
         "rank": 3,
-        "score": 3200
+        "score": 3600
+      },
+      {
+        "uid": 10754439,
+        "name": "HakiLuffy",
+        "rank": 4,
+        "score": 2800
+      },
+      {
+        "uid": 88203044,
+        "name": "p88203044",
+        "rank": 5,
+        "score": 2800
       },
       {
         "uid": 103516442,
         "name": "DAYO-P",
-        "rank": 4,
-        "score": 2700
-      },
-      {
-        "uid": 112772047,
-        "name": "VictorMolusco",
-        "rank": 5,
-        "score": 2600
-      },
-      {
-        "uid": 83339881,
-        "name": "Fl3xas",
         "rank": 6,
-        "score": 2600
+        "score": 2700
       },
       {
         "uid": 18115624,
         "name": "Oopsie-Daisy",
         "rank": 7,
-        "score": 2500
+        "score": 2700
+      },
+      {
+        "uid": 112772047,
+        "name": "VictorMolusco",
+        "rank": 8,
+        "score": 2600
+      },
+      {
+        "uid": 83339881,
+        "name": "Fl3xas",
+        "rank": 9,
+        "score": 2600
       },
       {
         "uid": 100876140,
         "name": "Scoundrel536",
-        "rank": 8,
-        "score": 2400
-      },
-      {
-        "uid": 88203044,
-        "name": "p88203044",
-        "rank": 9,
-        "score": 2400
-      },
-      {
-        "uid": 10754439,
-        "name": "HakiLuffy",
         "rank": 10,
         "score": 2400
       },
@@ -324,22 +324,22 @@
         "score": 2400
       },
       {
+        "uid": 42702947,
+        "name": null,
+        "rank": 12,
+        "score": 2100
+      },
+      {
         "uid": 108860725,
         "name": "RetinaDNA",
-        "rank": 12,
+        "rank": 13,
         "score": 2000
       },
       {
         "uid": 119191315,
         "name": "Gol.D.蒂咪",
-        "rank": 13,
-        "score": 2000
-      },
-      {
-        "uid": 42702947,
-        "name": null,
         "rank": 14,
-        "score": 1700
+        "score": 2000
       },
       {
         "uid": 59566866,
@@ -500,8 +500,8 @@
     ]
   },
   "cxBoss": {
-    "updatedAt": "2026-12-11T17:00:11.345586+11:00",
-    "total": 4693,
+    "updatedAt": "2026-12-11T19:00:25.111425+11:00",
+    "total": 5465,
     "members": [
       {
         "uid": 83339881,
@@ -528,44 +528,44 @@
         "score": 791
       },
       {
+        "uid": 119191315,
+        "name": "Gol.D.蒂咪",
+        "rank": 5,
+        "score": 772
+      },
+      {
         "uid": 42702947,
         "name": null,
-        "rank": 5,
+        "rank": 6,
         "score": 727
       },
       {
         "uid": 36484758,
         "name": "Belthazar",
-        "rank": 6,
+        "rank": 7,
         "score": 710
       },
       {
         "uid": 64676255,
         "name": "盾Heathcliff剣",
-        "rank": 7,
+        "rank": 8,
         "score": 0
       },
       {
         "uid": 108860725,
         "name": "RetinaDNA",
-        "rank": 8,
+        "rank": 9,
         "score": 0
       },
       {
         "uid": 41742773,
         "name": "Ųnwanted",
-        "rank": 9,
+        "rank": 10,
         "score": 0
       },
       {
         "uid": 40001195,
         "name": "Ӂ-ShhImB☆tm☆n",
-        "rank": 10,
-        "score": 0
-      },
-      {
-        "uid": 119191315,
-        "name": "Gol.D.蒂咪",
         "rank": 11,
         "score": 0
       },
