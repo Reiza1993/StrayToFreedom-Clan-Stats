@@ -3,10 +3,10 @@
   "startAt": "2026-12-08T03:00:00+11:00",
   "endAt": "2026-12-22T02:59:59+11:00",
   "max": 1200,
-  "total": 902,
+  "total": 913,
   "nodesDone": 30,
   "nodes": 40,
-  "updatedAt": "2026-12-12T01:11:37.590013+11:00",
+  "updatedAt": "2026-12-12T03:11:39.606643+11:00",
   "members": [
     {
       "uid": 80972473,
@@ -39,130 +39,130 @@
       "rank": 5
     },
     {
+      "uid": 30658936,
+      "name": "Gritchen",
+      "points": 33,
+      "rank": 6
+    },
+    {
       "uid": 88203044,
       "name": "p88203044",
       "points": 32,
-      "rank": 7
+      "rank": 8
     },
     {
       "uid": 66607264,
       "name": "Player 66607264",
       "points": 32,
-      "rank": 6
+      "rank": 7
     },
     {
       "uid": 115742768,
       "name": "SterbyTools",
       "points": 32,
-      "rank": 8
+      "rank": 9
+    },
+    {
+      "uid": 64676255,
+      "name": "盾Heathcliff剣",
+      "points": 32,
+      "rank": 10
     },
     {
       "uid": 18115624,
       "name": "Oopsie-Daisy",
       "points": 31,
-      "rank": 9
+      "rank": 11
     },
     {
       "uid": 113690788,
       "name": "Apathy_",
       "points": 30,
-      "rank": 12
+      "rank": 13
     },
     {
       "uid": 36484758,
       "name": "Belthazar",
       "points": 30,
-      "rank": 15
+      "rank": 16
     },
     {
       "uid": 26277677,
       "name": "BobBobberson",
       "points": 30,
-      "rank": 21
+      "rank": 22
     },
     {
       "uid": 59566866,
       "name": "FlyingDutchy",
       "points": 30,
-      "rank": 13
+      "rank": 14
     },
     {
       "uid": 83861839,
       "name": "groggen",
       "points": 30,
-      "rank": 24
+      "rank": 25
     },
     {
       "uid": 75174428,
       "name": "PastalaVista",
       "points": 30,
-      "rank": 20
+      "rank": 21
     },
     {
       "uid": 29321884,
       "name": "RABBIT5",
       "points": 30,
-      "rank": 22
+      "rank": 23
     },
     {
       "uid": 108860725,
       "name": "RetinaDNA",
       "points": 30,
-      "rank": 17
+      "rank": 18
     },
     {
       "uid": 51071110,
       "name": "samwise08",
       "points": 30,
-      "rank": 16
+      "rank": 17
     },
     {
       "uid": 100876140,
       "name": "Scoundrel536",
       "points": 30,
-      "rank": 10
+      "rank": 12
     },
     {
       "uid": 79510960,
       "name": "theLP",
       "points": 30,
-      "rank": 23
+      "rank": 24
     },
     {
       "uid": 112772047,
       "name": "VictorMolusco",
       "points": 30,
-      "rank": 14
+      "rank": 15
     },
     {
       "uid": 60687252,
       "name": "һan",
       "points": 30,
-      "rank": 19
-    },
-    {
-      "uid": 64676255,
-      "name": "盾Heathcliff剣",
-      "points": 30,
-      "rank": 11
+      "rank": 20
     },
     {
       "uid": 87244358,
       "name": "神Sterben死",
       "points": 30,
-      "rank": 18
-    },
-    {
-      "uid": 30658936,
-      "name": "Gritchen",
-      "points": 24,
-      "rank": 26
+      "rank": 19
     },
     {
       "uid": 80018314,
       "name": "Player 80018314",
       "points": 24,
-      "rank": 25
+      "rank": 26
     },
     {
       "uid": 40001195,
@@ -335,6 +335,10 @@
     {
       "at": "2026-12-12T01:11:37.590013+11:00",
       "total": 902
+    },
+    {
+      "at": "2026-12-12T03:11:39.606643+11:00",
+      "total": 913
     }
   ]
 }
