@@ -254,8 +254,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-11T22:00:47.585877+11:00",
-    "total": 54300,
+    "updatedAt": "2026-12-11T23:00:55.147328+11:00",
+    "total": 55300,
     "members": [
       {
         "uid": 29321884,
@@ -267,7 +267,7 @@
         "uid": 36484758,
         "name": "Belthazar",
         "rank": 2,
-        "score": 3800
+        "score": 4000
       },
       {
         "uid": 66607264,
@@ -276,26 +276,26 @@
         "score": 3600
       },
       {
+        "uid": 103516442,
+        "name": "DAYO-P",
+        "rank": 4,
+        "score": 3100
+      },
+      {
         "uid": 10754439,
         "name": "HakiLuffy",
-        "rank": 4,
-        "score": 2800
+        "rank": 5,
+        "score": 2900
       },
       {
         "uid": 88203044,
         "name": "p88203044",
-        "rank": 5,
+        "rank": 6,
         "score": 2800
       },
       {
         "uid": 100876140,
         "name": "Scoundrel536",
-        "rank": 6,
-        "score": 2800
-      },
-      {
-        "uid": 103516442,
-        "name": "DAYO-P",
         "rank": 7,
         "score": 2800
       },
@@ -354,20 +354,20 @@
         "score": 1600
       },
       {
+        "uid": 64676255,
+        "name": "盾Heathcliff剣",
+        "rank": 17,
+        "score": 1600
+      },
+      {
         "uid": 30658936,
         "name": "Gritchen",
-        "rank": 17,
+        "rank": 18,
         "score": 1400
       },
       {
         "uid": 80972473,
         "name": "Cunner88",
-        "rank": 18,
-        "score": 1200
-      },
-      {
-        "uid": 64676255,
-        "name": "盾Heathcliff剣",
         "rank": 19,
         "score": 1200
       },
