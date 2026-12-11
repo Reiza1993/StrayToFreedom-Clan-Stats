@@ -254,8 +254,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-12T04:01:32.809789+11:00",
-    "total": 63000,
+    "updatedAt": "2026-12-12T05:01:40.240488+11:00",
+    "total": 63400,
     "members": [
       {
         "uid": 29321884,
@@ -330,20 +330,20 @@
         "score": 2500
       },
       {
+        "uid": 59566866,
+        "name": "FlyingDutchy",
+        "rank": 13,
+        "score": 2400
+      },
+      {
         "uid": 108860725,
         "name": "RetinaDNA",
-        "rank": 13,
+        "rank": 14,
         "score": 2000
       },
       {
         "uid": 119191315,
         "name": "Gol.D.蒂咪",
-        "rank": 14,
-        "score": 2000
-      },
-      {
-        "uid": 59566866,
-        "name": "FlyingDutchy",
         "rank": 15,
         "score": 2000
       },
