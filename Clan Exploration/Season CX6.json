@@ -254,26 +254,26 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-13T06:04:53.902321+11:00",
-    "total": 85700,
+    "updatedAt": "2026-12-13T07:05:02.262276+11:00",
+    "total": 87300,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 6800
-      },
-      {
-        "uid": 36484758,
-        "name": "Belthazar",
-        "rank": 2,
-        "score": 6200
+        "score": 7200
       },
       {
         "uid": 66607264,
         "name": null,
+        "rank": 2,
+        "score": 6300
+      },
+      {
+        "uid": 36484758,
+        "name": "Belthazar",
         "rank": 3,
-        "score": 5900
+        "score": 6200
       },
       {
         "uid": 103516442,
@@ -282,16 +282,16 @@
         "score": 5200
       },
       {
-        "uid": 10754439,
-        "name": "HakiLuffy",
-        "rank": 5,
-        "score": 5000
-      },
-      {
         "uid": 18115624,
         "name": "Oopsie-Daisy",
+        "rank": 5,
+        "score": 5200
+      },
+      {
+        "uid": 10754439,
+        "name": "HakiLuffy",
         "rank": 6,
-        "score": 4800
+        "score": 5000
       },
       {
         "uid": 112772047,
@@ -396,26 +396,26 @@
         "score": 1200
       },
       {
+        "uid": 70603922,
+        "name": "BlackFlamE",
+        "rank": 24,
+        "score": 1200
+      },
+      {
         "uid": 83861839,
         "name": "groggen",
-        "rank": 24,
+        "rank": 25,
         "score": 1100
       },
       {
         "uid": 106162623,
         "name": "gubrax",
-        "rank": 25,
+        "rank": 26,
         "score": 800
       },
       {
         "uid": 87244358,
         "name": "神Sterben死",
-        "rank": 26,
-        "score": 800
-      },
-      {
-        "uid": 70603922,
-        "name": "BlackFlamE",
         "rank": 27,
         "score": 800
       },
