@@ -254,8 +254,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-12T17:03:09.216826+11:00",
-    "total": 75400,
+    "updatedAt": "2026-12-12T18:03:17.717480+11:00",
+    "total": 76200,
     "members": [
       {
         "uid": 29321884,
@@ -288,16 +288,16 @@
         "score": 4000
       },
       {
-        "uid": 112772047,
-        "name": "VictorMolusco",
-        "rank": 6,
-        "score": 3800
-      },
-      {
         "uid": 18115624,
         "name": "Oopsie-Daisy",
+        "rank": 6,
+        "score": 4000
+      },
+      {
+        "uid": 112772047,
+        "name": "VictorMolusco",
         "rank": 7,
-        "score": 3600
+        "score": 3800
       },
       {
         "uid": 79510960,
@@ -354,26 +354,26 @@
         "score": 2400
       },
       {
+        "uid": 51071110,
+        "name": "samwise08",
+        "rank": 17,
+        "score": 2200
+      },
+      {
         "uid": 119191315,
         "name": "Gol.D.蒂咪",
-        "rank": 17,
+        "rank": 18,
         "score": 2000
       },
       {
         "uid": 113690788,
         "name": "Apathy_",
-        "rank": 18,
+        "rank": 19,
         "score": 2000
       },
       {
         "uid": 30658936,
         "name": "Gritchen",
-        "rank": 19,
-        "score": 1800
-      },
-      {
-        "uid": 51071110,
-        "name": "samwise08",
         "rank": 20,
         "score": 1800
       },
