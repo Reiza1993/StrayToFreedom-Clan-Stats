@@ -254,8 +254,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-13T08:05:09.707072+11:00",
-    "total": 87900,
+    "updatedAt": "2026-12-13T09:05:16.110312+11:00",
+    "total": 88700,
     "members": [
       {
         "uid": 29321884,
@@ -309,7 +309,7 @@
         "uid": 64676255,
         "name": "盾Heathcliff剣",
         "rank": 9,
-        "score": 3600
+        "score": 4000
       },
       {
         "uid": 108860725,
@@ -456,44 +456,44 @@
         "score": 400
       },
       {
+        "uid": 11463573,
+        "name": "faxnem",
+        "rank": 34,
+        "score": 400
+      },
+      {
         "uid": 41742773,
         "name": "Ųnwanted",
-        "rank": 34,
+        "rank": 35,
         "score": 0
       },
       {
         "uid": 60687252,
         "name": "һan",
-        "rank": 35,
+        "rank": 36,
         "score": 0
       },
       {
         "uid": 115742768,
         "name": "SterbyTools",
-        "rank": 36,
+        "rank": 37,
         "score": 0
       },
       {
         "uid": 72894129,
         "name": "NeonCBV",
-        "rank": 37,
+        "rank": 38,
         "score": 0
       },
       {
         "uid": 29904762,
         "name": "Cheeselife",
-        "rank": 38,
+        "rank": 39,
         "score": 0
       },
       {
         "uid": 64159848,
         "name": "forestclan",
-        "rank": 39,
-        "score": 0
-      },
-      {
-        "uid": 11463573,
-        "name": "faxnem",
         "rank": 40,
         "score": 0
       }
