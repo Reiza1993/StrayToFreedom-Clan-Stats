@@ -254,8 +254,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-13T03:04:26.246414+11:00",
-    "total": 83500,
+    "updatedAt": "2026-12-13T04:04:38.367420+11:00",
+    "total": 84300,
     "members": [
       {
         "uid": 29321884,
@@ -309,29 +309,29 @@
         "uid": 64676255,
         "name": "盾Heathcliff剣",
         "rank": 9,
+        "score": 3600
+      },
+      {
+        "uid": 108860725,
+        "name": "RetinaDNA",
+        "rank": 10,
         "score": 3200
       },
       {
         "uid": 83339881,
         "name": "Fl3xas",
-        "rank": 10,
+        "rank": 11,
         "score": 3000
       },
       {
         "uid": 88203044,
         "name": "p88203044",
-        "rank": 11,
+        "rank": 12,
         "score": 2800
       },
       {
         "uid": 100876140,
         "name": "Scoundrel536",
-        "rank": 12,
-        "score": 2800
-      },
-      {
-        "uid": 108860725,
-        "name": "RetinaDNA",
         "rank": 13,
         "score": 2800
       },
