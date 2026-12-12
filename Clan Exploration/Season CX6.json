@@ -254,8 +254,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-12T15:02:53.855371+11:00",
-    "total": 73100,
+    "updatedAt": "2026-12-12T16:03:01.322421+11:00",
+    "total": 73900,
     "members": [
       {
         "uid": 29321884,
@@ -420,20 +420,20 @@
         "score": 800
       },
       {
-        "uid": 87954282,
-        "name": "SngphO",
-        "rank": 28,
-        "score": 400
-      },
-      {
         "uid": 75174428,
         "name": "PastalaVista",
-        "rank": 29,
-        "score": 400
+        "rank": 28,
+        "score": 800
       },
       {
         "uid": 61865023,
         "name": "RexPanda",
+        "rank": 29,
+        "score": 800
+      },
+      {
+        "uid": 87954282,
+        "name": "SngphO",
         "rank": 30,
         "score": 400
       },
