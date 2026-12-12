@@ -254,8 +254,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-12T14:02:45.939143+11:00",
-    "total": 72300,
+    "updatedAt": "2026-12-12T15:02:53.855371+11:00",
+    "total": 73100,
     "members": [
       {
         "uid": 29321884,
@@ -279,7 +279,7 @@
         "uid": 103516442,
         "name": "DAYO-P",
         "rank": 4,
-        "score": 4000
+        "score": 4400
       },
       {
         "uid": 112772047,
@@ -348,20 +348,20 @@
         "score": 2400
       },
       {
+        "uid": 26277677,
+        "name": "BobBobberson",
+        "rank": 16,
+        "score": 2400
+      },
+      {
         "uid": 119191315,
         "name": "Gol.D.蒂咪",
-        "rank": 16,
+        "rank": 17,
         "score": 2000
       },
       {
         "uid": 113690788,
         "name": "Apathy_",
-        "rank": 17,
-        "score": 2000
-      },
-      {
-        "uid": 26277677,
-        "name": "BobBobberson",
         "rank": 18,
         "score": 2000
       },
