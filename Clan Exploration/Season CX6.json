@@ -254,20 +254,20 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-12T11:02:24.925853+11:00",
-    "total": 70000,
+    "updatedAt": "2026-12-12T13:02:38.085046+11:00",
+    "total": 71400,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 5500
+        "score": 5800
       },
       {
         "uid": 66607264,
         "name": null,
         "rank": 2,
-        "score": 4800
+        "score": 5100
       },
       {
         "uid": 36484758,
@@ -288,16 +288,16 @@
         "score": 3800
       },
       {
-        "uid": 18115624,
-        "name": "Oopsie-Daisy",
-        "rank": 6,
-        "score": 3600
-      },
-      {
         "uid": 10754439,
         "name": "HakiLuffy",
+        "rank": 6,
+        "score": 3700
+      },
+      {
+        "uid": 18115624,
+        "name": "Oopsie-Daisy",
         "rank": 7,
-        "score": 3300
+        "score": 3600
       },
       {
         "uid": 79510960,
@@ -324,20 +324,20 @@
         "score": 2800
       },
       {
+        "uid": 64676255,
+        "name": "盾Heathcliff剣",
+        "rank": 12,
+        "score": 2800
+      },
+      {
         "uid": 42702947,
         "name": null,
-        "rank": 12,
+        "rank": 13,
         "score": 2500
       },
       {
         "uid": 59566866,
         "name": "FlyingDutchy",
-        "rank": 13,
-        "score": 2400
-      },
-      {
-        "uid": 64676255,
-        "name": "盾Heathcliff剣",
         "rank": 14,
         "score": 2400
       },
