@@ -254,8 +254,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-14T02:07:21.971935+11:00",
-    "total": 100000,
+    "updatedAt": "2026-12-14T03:07:28.718936+11:00",
+    "total": 100800,
     "members": [
       {
         "uid": 29321884,
@@ -282,16 +282,16 @@
         "score": 6400
       },
       {
-        "uid": 18115624,
-        "name": "Oopsie-Daisy",
-        "rank": 5,
-        "score": 6000
-      },
-      {
         "uid": 10754439,
         "name": "HakiLuffy",
+        "rank": 5,
+        "score": 6200
+      },
+      {
+        "uid": 18115624,
+        "name": "Oopsie-Daisy",
         "rank": 6,
-        "score": 5800
+        "score": 6000
       },
       {
         "uid": 112772047,
@@ -384,20 +384,20 @@
         "score": 1600
       },
       {
+        "uid": 70603922,
+        "name": "BlackFlamE",
+        "rank": 22,
+        "score": 1600
+      },
+      {
         "uid": 27113479,
         "name": "silverxz",
-        "rank": 22,
+        "rank": 23,
         "score": 1200
       },
       {
         "uid": 108546985,
         "name": "pumpenjoe",
-        "rank": 23,
-        "score": 1200
-      },
-      {
-        "uid": 70603922,
-        "name": "BlackFlamE",
         "rank": 24,
         "score": 1200
       },
@@ -500,8 +500,8 @@
     ]
   },
   "cxBoss": {
-    "updatedAt": "2026-12-14T00:07:06.530598+11:00",
-    "total": 24734,
+    "updatedAt": "2026-12-14T03:07:28.718936+11:00",
+    "total": 25488,
     "members": [
       {
         "uid": 103516442,
@@ -672,44 +672,44 @@
         "score": 759
       },
       {
+        "uid": 70603922,
+        "name": "BlackFlamE",
+        "rank": 29,
+        "score": 754
+      },
+      {
         "uid": 42702947,
         "name": null,
-        "rank": 29,
+        "rank": 30,
         "score": 727
       },
       {
         "uid": 36484758,
         "name": "Belthazar",
-        "rank": 30,
+        "rank": 31,
         "score": 710
       },
       {
         "uid": 18115624,
         "name": "Oopsie-Daisy",
-        "rank": 31,
+        "rank": 32,
         "score": 501
       },
       {
         "uid": 115742768,
         "name": "SterbyTools",
-        "rank": 32,
+        "rank": 33,
         "score": 180
       },
       {
         "uid": 41742773,
         "name": "Ųnwanted",
-        "rank": 33,
+        "rank": 34,
         "score": 0
       },
       {
         "uid": 27113479,
         "name": "silverxz",
-        "rank": 34,
-        "score": 0
-      },
-      {
-        "uid": 70603922,
-        "name": "BlackFlamE",
         "rank": 35,
         "score": 0
       },
