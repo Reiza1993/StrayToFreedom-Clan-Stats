@@ -254,26 +254,26 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-14T09:08:22.289409+11:00",
-    "total": 105100,
+    "updatedAt": "2026-12-14T10:08:29.913316+11:00",
+    "total": 107500,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 9300
-      },
-      {
-        "uid": 66607264,
-        "name": null,
-        "rank": 2,
-        "score": 8300
+        "score": 9700
       },
       {
         "uid": 36484758,
         "name": "Belthazar",
+        "rank": 2,
+        "score": 8600
+      },
+      {
+        "uid": 66607264,
+        "name": null,
         "rank": 3,
-        "score": 8200
+        "score": 8300
       },
       {
         "uid": 103516442,
@@ -282,28 +282,28 @@
         "score": 6800
       },
       {
-        "uid": 112772047,
-        "name": "VictorMolusco",
-        "rank": 5,
-        "score": 6600
-      },
-      {
         "uid": 18115624,
         "name": "Oopsie-Daisy",
+        "rank": 5,
+        "score": 6800
+      },
+      {
+        "uid": 112772047,
+        "name": "VictorMolusco",
         "rank": 6,
-        "score": 6400
+        "score": 6600
       },
       {
         "uid": 10754439,
         "name": "HakiLuffy",
         "rank": 7,
-        "score": 6200
+        "score": 6600
       },
       {
         "uid": 64676255,
         "name": "盾Heathcliff剣",
         "rank": 8,
-        "score": 4400
+        "score": 4800
       },
       {
         "uid": 79510960,
@@ -318,14 +318,14 @@
         "score": 4000
       },
       {
-        "uid": 59566866,
-        "name": "FlyingDutchy",
-        "rank": 11,
-        "score": 3600
-      },
-      {
         "uid": 26277677,
         "name": "BobBobberson",
+        "rank": 11,
+        "score": 4000
+      },
+      {
+        "uid": 59566866,
+        "name": "FlyingDutchy",
         "rank": 12,
         "score": 3600
       },
