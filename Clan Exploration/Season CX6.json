@@ -254,8 +254,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-13T22:06:54.085416+11:00",
-    "total": 96800,
+    "updatedAt": "2026-12-13T23:07:01.970766+11:00",
+    "total": 97600,
     "members": [
       {
         "uid": 29321884,
@@ -273,7 +273,7 @@
         "uid": 66607264,
         "name": null,
         "rank": 3,
-        "score": 7100
+        "score": 7500
       },
       {
         "uid": 103516442,
@@ -336,28 +336,28 @@
         "score": 3000
       },
       {
+        "uid": 51071110,
+        "name": "samwise08",
+        "rank": 14,
+        "score": 3000
+      },
+      {
         "uid": 42702947,
         "name": null,
-        "rank": 14,
+        "rank": 15,
         "score": 2900
       },
       {
         "uid": 88203044,
         "name": "p88203044",
-        "rank": 15,
+        "rank": 16,
         "score": 2800
       },
       {
         "uid": 100876140,
         "name": "Scoundrel536",
-        "rank": 16,
-        "score": 2800
-      },
-      {
-        "uid": 51071110,
-        "name": "samwise08",
         "rank": 17,
-        "score": 2600
+        "score": 2800
       },
       {
         "uid": 119191315,
