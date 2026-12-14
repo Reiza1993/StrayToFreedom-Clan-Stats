@@ -3,10 +3,10 @@
   "startAt": "2026-12-08T03:00:00+11:00",
   "endAt": "2026-12-22T02:59:59+11:00",
   "max": 1200,
-  "total": 1046,
-  "nodesDone": 35,
+  "total": 1053,
+  "nodesDone": 36,
   "nodes": 40,
-  "updatedAt": "2026-12-14T14:42:09.275524+11:00",
+  "updatedAt": "2026-12-14T16:42:11.316498+11:00",
   "members": [
     {
       "uid": 80972473,
@@ -51,14 +51,14 @@
       "rank": 7
     },
     {
-      "uid": 30658936,
-      "name": "Gritchen",
-      "points": 33,
+      "uid": 29321884,
+      "name": "RABBIT5",
+      "points": 34,
       "rank": 8
     },
     {
-      "uid": 29321884,
-      "name": "RABBIT5",
+      "uid": 30658936,
+      "name": "Gritchen",
       "points": 33,
       "rank": 9
     },
@@ -183,28 +183,28 @@
       "rank": 24
     },
     {
+      "uid": 42702947,
+      "name": "Player 42702947",
+      "points": 26,
+      "rank": 30
+    },
+    {
       "uid": 40001195,
       "name": "Ӂ-ShhImB☆tm☆n",
       "points": 22,
-      "rank": 30
+      "rank": 31
     },
     {
       "uid": 106162623,
       "name": "gubrax",
       "points": 20,
-      "rank": 32
+      "rank": 33
     },
     {
       "uid": 10754439,
       "name": "HakiLuffy",
       "points": 20,
-      "rank": 31
-    },
-    {
-      "uid": 42702947,
-      "name": "Player 42702947",
-      "points": 20,
-      "rank": 33
+      "rank": 32
     },
     {
       "uid": 35869301,
@@ -373,6 +373,10 @@
     {
       "at": "2026-12-13T19:30:04.045913+11:00",
       "total": 1046
+    },
+    {
+      "at": "2026-12-14T16:42:11.316498+11:00",
+      "total": 1053
     }
   ]
 }
