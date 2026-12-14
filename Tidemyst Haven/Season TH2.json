@@ -3,94 +3,94 @@
   "startAt": "2026-12-08T03:00:00+11:00",
   "endAt": "2026-12-22T02:59:59+11:00",
   "max": 1200,
-  "total": 1063,
-  "nodesDone": 36,
+  "total": 1200,
+  "nodesDone": 40,
   "nodes": 40,
-  "updatedAt": "2026-12-15T08:42:27.622476+11:00",
+  "updatedAt": "2026-12-15T10:42:29.648570+11:00",
   "members": [
+    {
+      "uid": 115742768,
+      "name": "SterbyTools",
+      "points": 169,
+      "rank": 1
+    },
     {
       "uid": 80972473,
       "name": "Cunner88",
       "points": 45,
-      "rank": 1
+      "rank": 2
     },
     {
       "uid": 119191315,
       "name": "Gol.D.蒂咪",
       "points": 43,
-      "rank": 2
+      "rank": 3
     },
     {
       "uid": 59566866,
       "name": "FlyingDutchy",
       "points": 37,
-      "rank": 3
+      "rank": 4
     },
     {
       "uid": 103516442,
       "name": "DAYO-P",
       "points": 36,
-      "rank": 4
+      "rank": 5
     },
     {
       "uid": 83339881,
       "name": "Fl3xas",
       "points": 36,
-      "rank": 5
+      "rank": 6
     },
     {
       "uid": 70603922,
       "name": "BlackFlamE",
       "points": 35,
-      "rank": 6
+      "rank": 7
     },
     {
       "uid": 61865023,
       "name": "RexPanda",
       "points": 35,
-      "rank": 7
+      "rank": 8
     },
     {
       "uid": 80018314,
       "name": "Player 80018314",
       "points": 34,
-      "rank": 8
+      "rank": 9
     },
     {
       "uid": 29321884,
       "name": "RABBIT5",
       "points": 34,
-      "rank": 9
+      "rank": 10
     },
     {
       "uid": 30658936,
       "name": "Gritchen",
       "points": 33,
-      "rank": 10
+      "rank": 11
     },
     {
       "uid": 88203044,
       "name": "p88203044",
       "points": 32,
-      "rank": 12
+      "rank": 13
     },
     {
       "uid": 66607264,
       "name": "Player 66607264",
       "points": 32,
-      "rank": 11
+      "rank": 12
     },
     {
       "uid": 87954282,
       "name": "SngphO",
       "points": 32,
       "rank": 15
-    },
-    {
-      "uid": 115742768,
-      "name": "SterbyTools",
-      "points": 32,
-      "rank": 13
     },
     {
       "uid": 64676255,
@@ -381,6 +381,10 @@
     {
       "at": "2026-12-14T20:42:15.373178+11:00",
       "total": 1063
+    },
+    {
+      "at": "2026-12-15T10:42:29.648570+11:00",
+      "total": 1200
     }
   ]
 }
