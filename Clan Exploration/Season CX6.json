@@ -254,8 +254,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-15T00:42:26.578349+11:00",
-    "total": 118300,
+    "updatedAt": "2026-12-15T01:42:38.775215+11:00",
+    "total": 119000,
     "members": [
       {
         "uid": 29321884,
@@ -267,7 +267,7 @@
         "uid": 36484758,
         "name": "Belthazar",
         "rank": 2,
-        "score": 9800
+        "score": 9900
       },
       {
         "uid": 66607264,
@@ -276,28 +276,28 @@
         "score": 9100
       },
       {
-        "uid": 112772047,
-        "name": "VictorMolusco",
-        "rank": 4,
-        "score": 7800
-      },
-      {
         "uid": 103516442,
         "name": "DAYO-P",
-        "rank": 5,
-        "score": 7600
+        "rank": 4,
+        "score": 7900
       },
       {
-        "uid": 18115624,
-        "name": "Oopsie-Daisy",
-        "rank": 6,
-        "score": 7600
+        "uid": 112772047,
+        "name": "VictorMolusco",
+        "rank": 5,
+        "score": 7800
       },
       {
         "uid": 10754439,
         "name": "HakiLuffy",
+        "rank": 6,
+        "score": 7800
+      },
+      {
+        "uid": 18115624,
+        "name": "Oopsie-Daisy",
         "rank": 7,
-        "score": 7600
+        "score": 7700
       },
       {
         "uid": 64676255,
@@ -500,8 +500,8 @@
     ]
   },
   "cxBoss": {
-    "updatedAt": "2026-12-14T03:07:28.718936+11:00",
-    "total": 25488,
+    "updatedAt": "2026-12-15T01:42:38.775215+11:00",
+    "total": 25489,
     "members": [
       {
         "uid": 103516442,
@@ -651,7 +651,7 @@
         "uid": 119191315,
         "name": "Gol.D.蒂咪",
         "rank": 25,
-        "score": 776
+        "score": 777
       },
       {
         "uid": 11463573,
