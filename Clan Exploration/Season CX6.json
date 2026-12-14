@@ -254,8 +254,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-14T22:42:12.810212+11:00",
-    "total": 117000,
+    "updatedAt": "2026-12-14T23:42:20.136740+11:00",
+    "total": 117700,
     "members": [
       {
         "uid": 29321884,
@@ -276,28 +276,28 @@
         "score": 9100
       },
       {
+        "uid": 112772047,
+        "name": "VictorMolusco",
+        "rank": 4,
+        "score": 7800
+      },
+      {
         "uid": 103516442,
         "name": "DAYO-P",
-        "rank": 4,
+        "rank": 5,
         "score": 7600
       },
       {
         "uid": 18115624,
         "name": "Oopsie-Daisy",
-        "rank": 5,
-        "score": 7600
-      },
-      {
-        "uid": 112772047,
-        "name": "VictorMolusco",
         "rank": 6,
-        "score": 7400
+        "score": 7600
       },
       {
         "uid": 10754439,
         "name": "HakiLuffy",
         "rank": 7,
-        "score": 7400
+        "score": 7600
       },
       {
         "uid": 64676255,
@@ -306,14 +306,14 @@
         "score": 5200
       },
       {
-        "uid": 79510960,
-        "name": "theLP",
-        "rank": 9,
-        "score": 4800
-      },
-      {
         "uid": 26277677,
         "name": "BobBobberson",
+        "rank": 9,
+        "score": 4900
+      },
+      {
+        "uid": 79510960,
+        "name": "theLP",
         "rank": 10,
         "score": 4800
       },
