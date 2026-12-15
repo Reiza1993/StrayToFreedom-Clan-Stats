@@ -254,14 +254,14 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-15T15:44:20.518577+11:00",
-    "total": 128500,
+    "updatedAt": "2026-12-15T16:44:30.266276+11:00",
+    "total": 129100,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 12400
+        "score": 12600
       },
       {
         "uid": 36484758,
@@ -279,7 +279,7 @@
         "uid": 103516442,
         "name": "DAYO-P",
         "rank": 4,
-        "score": 8600
+        "score": 9000
       },
       {
         "uid": 10754439,
@@ -500,8 +500,8 @@
     ]
   },
   "cxBoss": {
-    "updatedAt": "2026-12-15T01:42:38.775215+11:00",
-    "total": 25489,
+    "updatedAt": "2026-12-15T16:44:30.266276+11:00",
+    "total": 26319,
     "members": [
       {
         "uid": 103516442,
@@ -540,194 +540,194 @@
         "score": 831
       },
       {
+        "uid": 80972473,
+        "name": "Cunner88",
+        "rank": 7,
+        "score": 830
+      },
+      {
         "uid": 100876140,
         "name": "Scoundrel536",
-        "rank": 7,
+        "rank": 8,
         "score": 829
       },
       {
         "uid": 35869301,
         "name": "Toddlerr",
-        "rank": 8,
+        "rank": 9,
         "score": 829
       },
       {
         "uid": 66607264,
         "name": null,
-        "rank": 9,
+        "rank": 10,
         "score": 825
       },
       {
         "uid": 83861839,
         "name": "groggen",
-        "rank": 10,
+        "rank": 11,
         "score": 815
       },
       {
         "uid": 88203044,
         "name": "p88203044",
-        "rank": 11,
+        "rank": 12,
         "score": 810
       },
       {
         "uid": 30658936,
         "name": "Gritchen",
-        "rank": 12,
+        "rank": 13,
         "score": 809
       },
       {
         "uid": 29321884,
         "name": "RABBIT5",
-        "rank": 13,
+        "rank": 14,
         "score": 808
       },
       {
         "uid": 64676255,
         "name": "盾Heathcliff剣",
-        "rank": 14,
+        "rank": 15,
         "score": 806
       },
       {
         "uid": 108860725,
         "name": "RetinaDNA",
-        "rank": 15,
+        "rank": 16,
         "score": 805
       },
       {
         "uid": 51071110,
         "name": "samwise08",
-        "rank": 16,
+        "rank": 17,
         "score": 797
       },
       {
         "uid": 113690788,
         "name": "Apathy_",
-        "rank": 17,
+        "rank": 18,
         "score": 795
       },
       {
         "uid": 87244358,
         "name": "神Sterben死",
-        "rank": 18,
+        "rank": 19,
         "score": 794
       },
       {
         "uid": 60687252,
         "name": "һan",
-        "rank": 19,
+        "rank": 20,
         "score": 793
       },
       {
         "uid": 61865023,
         "name": "RexPanda",
-        "rank": 20,
+        "rank": 21,
         "score": 791
       },
       {
         "uid": 10754439,
         "name": "HakiLuffy",
-        "rank": 21,
+        "rank": 22,
         "score": 784
       },
       {
         "uid": 112772047,
         "name": "VictorMolusco",
-        "rank": 22,
+        "rank": 23,
         "score": 781
       },
       {
         "uid": 79510960,
         "name": "theLP",
-        "rank": 23,
+        "rank": 24,
         "score": 781
       },
       {
         "uid": 26277677,
         "name": "BobBobberson",
-        "rank": 24,
+        "rank": 25,
         "score": 778
       },
       {
         "uid": 119191315,
         "name": "Gol.D.蒂咪",
-        "rank": 25,
+        "rank": 26,
         "score": 777
       },
       {
         "uid": 11463573,
         "name": "faxnem",
-        "rank": 26,
+        "rank": 27,
         "score": 770
       },
       {
         "uid": 80018314,
         "name": null,
-        "rank": 27,
+        "rank": 28,
         "score": 767
       },
       {
         "uid": 106162623,
         "name": "gubrax",
-        "rank": 28,
+        "rank": 29,
         "score": 759
       },
       {
         "uid": 70603922,
         "name": "BlackFlamE",
-        "rank": 29,
+        "rank": 30,
         "score": 754
       },
       {
         "uid": 42702947,
         "name": null,
-        "rank": 30,
+        "rank": 31,
         "score": 727
       },
       {
         "uid": 36484758,
         "name": "Belthazar",
-        "rank": 31,
+        "rank": 32,
         "score": 710
       },
       {
         "uid": 18115624,
         "name": "Oopsie-Daisy",
-        "rank": 32,
+        "rank": 33,
         "score": 501
       },
       {
         "uid": 115742768,
         "name": "SterbyTools",
-        "rank": 33,
+        "rank": 34,
         "score": 180
       },
       {
         "uid": 41742773,
         "name": "Ųnwanted",
-        "rank": 34,
+        "rank": 35,
         "score": 0
       },
       {
         "uid": 27113479,
         "name": "silverxz",
-        "rank": 35,
+        "rank": 36,
         "score": 0
       },
       {
         "uid": 75174428,
         "name": "PastalaVista",
-        "rank": 36,
+        "rank": 37,
         "score": 0
       },
       {
         "uid": 72894129,
         "name": "NeonCBV",
-        "rank": 37,
-        "score": 0
-      },
-      {
-        "uid": 80972473,
-        "name": "Cunner88",
         "rank": 38,
         "score": 0
       },
