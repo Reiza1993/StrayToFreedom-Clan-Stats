@@ -254,20 +254,20 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-16T09:33:22.804082+11:00",
-    "total": 140700,
+    "updatedAt": "2026-12-16T11:33:37.559851+11:00",
+    "total": 141600,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 14000
+        "score": 14100
       },
       {
         "uid": 36484758,
         "name": "Belthazar",
         "rank": 2,
-        "score": 12200
+        "score": 12600
       },
       {
         "uid": 66607264,
@@ -279,7 +279,7 @@
         "uid": 103516442,
         "name": "DAYO-P",
         "rank": 4,
-        "score": 10000
+        "score": 10400
       },
       {
         "uid": 112772047,
