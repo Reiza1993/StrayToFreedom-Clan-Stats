@@ -254,8 +254,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-16T16:34:14.150384+11:00",
-    "total": 145800,
+    "updatedAt": "2026-12-16T17:34:21.160667+11:00",
+    "total": 146600,
     "members": [
       {
         "uid": 29321884,
@@ -297,13 +297,13 @@
         "uid": 18115624,
         "name": "Oopsie-Daisy",
         "rank": 7,
-        "score": 9400
+        "score": 9800
       },
       {
         "uid": 79510960,
         "name": "theLP",
         "rank": 8,
-        "score": 6700
+        "score": 7100
       },
       {
         "uid": 64676255,
@@ -462,45 +462,39 @@
         "score": 400
       },
       {
-        "uid": 41742773,
-        "name": "Ųnwanted",
-        "rank": 35,
-        "score": 0
-      },
-      {
         "uid": 60687252,
         "name": "һan",
-        "rank": 36,
+        "rank": 35,
         "score": 0
       },
       {
         "uid": 115742768,
         "name": "SterbyTools",
-        "rank": 37,
+        "rank": 36,
         "score": 0
       },
       {
         "uid": 72894129,
         "name": "NeonCBV",
-        "rank": 38,
+        "rank": 37,
         "score": 0
       },
       {
         "uid": 29904762,
         "name": "Cheeselife",
-        "rank": 39,
+        "rank": 38,
         "score": 0
       },
       {
         "uid": 64159848,
         "name": "forestclan",
-        "rank": 40,
+        "rank": 39,
         "score": 0
       }
     ]
   },
   "cxBoss": {
-    "updatedAt": "2026-12-16T04:32:48.788304+11:00",
+    "updatedAt": "2026-12-16T17:34:21.160667+11:00",
     "total": 27860,
     "members": [
       {
@@ -720,27 +714,21 @@
         "score": 180
       },
       {
-        "uid": 41742773,
-        "name": "Ųnwanted",
-        "rank": 37,
-        "score": 0
-      },
-      {
         "uid": 72894129,
         "name": "NeonCBV",
-        "rank": 38,
+        "rank": 37,
         "score": 0
       },
       {
         "uid": 29904762,
         "name": "Cheeselife",
-        "rank": 39,
+        "rank": 38,
         "score": 0
       },
       {
         "uid": 64159848,
         "name": "forestclan",
-        "rank": 40,
+        "rank": 39,
         "score": 0
       }
     ]
