@@ -7,20 +7,20 @@
   "previousSeasonFinalTotal": 154000,
   "milestoneSnapshot": null,
   "cxRank": {
-    "updatedAt": "2026-12-17T07:57:26.575617+11:00",
-    "total": 3600,
+    "updatedAt": "2026-12-17T08:57:30.424432+11:00",
+    "total": 4400,
     "members": [
       {
         "uid": 66607264,
         "name": null,
         "rank": 1,
-        "score": 400
+        "score": 800
       },
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 2,
-        "score": 400
+        "score": 800
       },
       {
         "uid": 18115624,
