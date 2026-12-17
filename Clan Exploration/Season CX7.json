@@ -7,8 +7,8 @@
   "previousSeasonFinalTotal": 154000,
   "milestoneSnapshot": null,
   "cxRank": {
-    "updatedAt": "2026-12-17T12:57:47.928660+11:00",
-    "total": 8200,
+    "updatedAt": "2026-12-17T13:57:52.500778+11:00",
+    "total": 9800,
     "members": [
       {
         "uid": 29321884,
@@ -17,62 +17,62 @@
         "score": 1200
       },
       {
+        "uid": 88203044,
+        "name": "p88203044",
+        "rank": 2,
+        "score": 1200
+      },
+      {
         "uid": 66607264,
         "name": null,
-        "rank": 2,
+        "rank": 3,
         "score": 1100
       },
       {
         "uid": 83339881,
         "name": "Fl3xas",
-        "rank": 3,
+        "rank": 4,
         "score": 800
       },
       {
-        "uid": 88203044,
-        "name": "p88203044",
-        "rank": 4,
+        "uid": 36484758,
+        "name": "Belthazar",
+        "rank": 5,
         "score": 800
       },
       {
         "uid": 103516442,
         "name": "DAYO-P",
-        "rank": 5,
+        "rank": 6,
         "score": 700
       },
       {
         "uid": 18115624,
         "name": "Oopsie-Daisy",
-        "rank": 6,
+        "rank": 7,
         "score": 400
       },
       {
         "uid": 113690788,
         "name": "Apathy_",
-        "rank": 7,
+        "rank": 8,
         "score": 400
       },
       {
         "uid": 83861839,
         "name": "groggen",
-        "rank": 8,
+        "rank": 9,
         "score": 400
       },
       {
         "uid": 64159848,
         "name": "forestclan",
-        "rank": 9,
+        "rank": 10,
         "score": 400
       },
       {
         "uid": 108860725,
         "name": "RetinaDNA",
-        "rank": 10,
-        "score": 400
-      },
-      {
-        "uid": 36484758,
-        "name": "Belthazar",
         "rank": 11,
         "score": 400
       },
@@ -95,26 +95,26 @@
         "score": 400
       },
       {
+        "uid": 119191315,
+        "name": "Gol.D.蒂咪",
+        "rank": 15,
+        "score": 400
+      },
+      {
+        "uid": 60687252,
+        "name": "һan",
+        "rank": 16,
+        "score": 400
+      },
+      {
         "uid": 64676255,
         "name": "盾Heathcliff剣",
-        "rank": 15,
+        "rank": 17,
         "score": 0
       },
       {
         "uid": 40001195,
         "name": "Ӂ-ShhImB☆tm☆n",
-        "rank": 16,
-        "score": 0
-      },
-      {
-        "uid": 119191315,
-        "name": "Gol.D.蒂咪",
-        "rank": 17,
-        "score": 0
-      },
-      {
-        "uid": 60687252,
-        "name": "һan",
         "rank": 18,
         "score": 0
       },
