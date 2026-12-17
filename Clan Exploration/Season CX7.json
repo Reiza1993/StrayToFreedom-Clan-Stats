@@ -7,8 +7,8 @@
   "previousSeasonFinalTotal": 154000,
   "milestoneSnapshot": null,
   "cxRank": {
-    "updatedAt": "2026-12-17T13:57:52.500778+11:00",
-    "total": 9800,
+    "updatedAt": "2026-12-17T14:57:56.377252+11:00",
+    "total": 12000,
     "members": [
       {
         "uid": 29321884,
@@ -32,7 +32,7 @@
         "uid": 83339881,
         "name": "Fl3xas",
         "rank": 4,
-        "score": 800
+        "score": 1100
       },
       {
         "uid": 36484758,
@@ -41,44 +41,44 @@
         "score": 800
       },
       {
-        "uid": 103516442,
-        "name": "DAYO-P",
-        "rank": 6,
-        "score": 700
-      },
-      {
         "uid": 18115624,
         "name": "Oopsie-Daisy",
+        "rank": 6,
+        "score": 800
+      },
+      {
+        "uid": 112772047,
+        "name": "VictorMolusco",
         "rank": 7,
-        "score": 400
+        "score": 800
+      },
+      {
+        "uid": 103516442,
+        "name": "DAYO-P",
+        "rank": 8,
+        "score": 700
       },
       {
         "uid": 113690788,
         "name": "Apathy_",
-        "rank": 8,
+        "rank": 9,
         "score": 400
       },
       {
         "uid": 83861839,
         "name": "groggen",
-        "rank": 9,
+        "rank": 10,
         "score": 400
       },
       {
         "uid": 64159848,
         "name": "forestclan",
-        "rank": 10,
+        "rank": 11,
         "score": 400
       },
       {
         "uid": 108860725,
         "name": "RetinaDNA",
-        "rank": 11,
-        "score": 400
-      },
-      {
-        "uid": 112772047,
-        "name": "VictorMolusco",
         "rank": 12,
         "score": 400
       },
@@ -107,86 +107,86 @@
         "score": 400
       },
       {
-        "uid": 64676255,
-        "name": "盾Heathcliff剣",
+        "uid": 75174428,
+        "name": "PastalaVista",
         "rank": 17,
-        "score": 0
+        "score": 400
       },
       {
-        "uid": 40001195,
-        "name": "Ӂ-ShhImB☆tm☆n",
+        "uid": 80018314,
+        "name": null,
         "rank": 18,
-        "score": 0
+        "score": 400
       },
       {
         "uid": 79510960,
         "name": "theLP",
         "rank": 19,
+        "score": 300
+      },
+      {
+        "uid": 64676255,
+        "name": "盾Heathcliff剣",
+        "rank": 20,
         "score": 0
       },
       {
-        "uid": 80018314,
-        "name": null,
-        "rank": 20,
+        "uid": 40001195,
+        "name": "Ӂ-ShhImB☆tm☆n",
+        "rank": 21,
         "score": 0
       },
       {
         "uid": 61865023,
         "name": "RexPanda",
-        "rank": 21,
+        "rank": 22,
         "score": 0
       },
       {
         "uid": 108546985,
         "name": "pumpenjoe",
-        "rank": 22,
+        "rank": 23,
         "score": 0
       },
       {
         "uid": 87954282,
         "name": "SngphO",
-        "rank": 23,
+        "rank": 24,
         "score": 0
       },
       {
         "uid": 115742768,
         "name": "SterbyTools",
-        "rank": 24,
+        "rank": 25,
         "score": 0
       },
       {
         "uid": 35869301,
         "name": "Toddlerr",
-        "rank": 25,
+        "rank": 26,
         "score": 0
       },
       {
         "uid": 27113479,
         "name": "silverxz",
-        "rank": 26,
+        "rank": 27,
         "score": 0
       },
       {
         "uid": 59566866,
         "name": "FlyingDutchy",
-        "rank": 27,
+        "rank": 28,
         "score": 0
       },
       {
         "uid": 10754439,
         "name": "HakiLuffy",
-        "rank": 28,
+        "rank": 29,
         "score": 0
       },
       {
         "uid": 70603922,
         "name": "BlackFlamE",
-        "rank": 29,
-        "score": 0
-      },
-      {
-        "uid": 75174428,
-        "name": "PastalaVista",
         "rank": 30,
         "score": 0
       },
