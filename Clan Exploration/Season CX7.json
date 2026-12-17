@@ -7,24 +7,24 @@
   "previousSeasonFinalTotal": 154000,
   "milestoneSnapshot": null,
   "cxRank": {
-    "updatedAt": "2026-12-18T05:51:25.993832+11:00",
-    "total": 32100,
+    "updatedAt": "2026-12-18T06:51:30.320921+11:00",
+    "total": 33700,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 2300
-      },
-      {
-        "uid": 83339881,
-        "name": "Fl3xas",
-        "rank": 2,
-        "score": 2100
+        "score": 2700
       },
       {
         "uid": 66607264,
         "name": null,
+        "rank": 2,
+        "score": 2500
+      },
+      {
+        "uid": 83339881,
+        "name": "Fl3xas",
         "rank": 3,
         "score": 2100
       },
@@ -41,14 +41,14 @@
         "score": 2000
       },
       {
-        "uid": 103516442,
-        "name": "DAYO-P",
-        "rank": 6,
-        "score": 1600
-      },
-      {
         "uid": 112772047,
         "name": "VictorMolusco",
+        "rank": 6,
+        "score": 2000
+      },
+      {
+        "uid": 103516442,
+        "name": "DAYO-P",
         "rank": 7,
         "score": 1600
       },
@@ -167,50 +167,50 @@
         "score": 400
       },
       {
+        "uid": 27113479,
+        "name": "silverxz",
+        "rank": 27,
+        "score": 400
+      },
+      {
         "uid": 64676255,
         "name": "盾Heathcliff剣",
-        "rank": 27,
+        "rank": 28,
         "score": 0
       },
       {
         "uid": 40001195,
         "name": "Ӂ-ShhImB☆tm☆n",
-        "rank": 28,
+        "rank": 29,
         "score": 0
       },
       {
         "uid": 61865023,
         "name": "RexPanda",
-        "rank": 29,
+        "rank": 30,
         "score": 0
       },
       {
         "uid": 108546985,
         "name": "pumpenjoe",
-        "rank": 30,
+        "rank": 31,
         "score": 0
       },
       {
         "uid": 87954282,
         "name": "SngphO",
-        "rank": 31,
+        "rank": 32,
         "score": 0
       },
       {
         "uid": 115742768,
         "name": "SterbyTools",
-        "rank": 32,
+        "rank": 33,
         "score": 0
       },
       {
         "uid": 35869301,
         "name": "Toddlerr",
-        "rank": 33,
-        "score": 0
-      },
-      {
-        "uid": 27113479,
-        "name": "silverxz",
         "rank": 34,
         "score": 0
       },
