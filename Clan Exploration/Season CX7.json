@@ -7,8 +7,8 @@
   "previousSeasonFinalTotal": 154000,
   "milestoneSnapshot": null,
   "cxRank": {
-    "updatedAt": "2026-12-18T00:58:39.992696+11:00",
-    "total": 24700,
+    "updatedAt": "2026-12-18T01:33:15.400943+11:00",
+    "total": 24900,
     "members": [
       {
         "uid": 83339881,
@@ -47,32 +47,32 @@
         "score": 1400
       },
       {
+        "uid": 119191315,
+        "name": "Gol.D.蒂咪",
+        "rank": 7,
+        "score": 1300
+      },
+      {
+        "uid": 64159848,
+        "name": "forestclan",
+        "rank": 8,
+        "score": 1300
+      },
+      {
         "uid": 18115624,
         "name": "Oopsie-Daisy",
-        "rank": 7,
+        "rank": 9,
         "score": 1200
       },
       {
         "uid": 113690788,
         "name": "Apathy_",
-        "rank": 8,
+        "rank": 10,
         "score": 1200
       },
       {
         "uid": 83861839,
         "name": "groggen",
-        "rank": 9,
-        "score": 1200
-      },
-      {
-        "uid": 119191315,
-        "name": "Gol.D.蒂咪",
-        "rank": 10,
-        "score": 1200
-      },
-      {
-        "uid": 64159848,
-        "name": "forestclan",
         "rank": 11,
         "score": 1200
       },
