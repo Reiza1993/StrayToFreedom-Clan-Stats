@@ -7,8 +7,8 @@
   "previousSeasonFinalTotal": 154000,
   "milestoneSnapshot": null,
   "cxRank": {
-    "updatedAt": "2026-12-18T09:51:43.811117+11:00",
-    "total": 38900,
+    "updatedAt": "2026-12-18T10:51:48.321608+11:00",
+    "total": 41200,
     "members": [
       {
         "uid": 29321884,
@@ -23,22 +23,22 @@
         "score": 2900
       },
       {
-        "uid": 83339881,
-        "name": "Fl3xas",
-        "rank": 3,
-        "score": 2500
-      },
-      {
         "uid": 88203044,
         "name": "p88203044",
-        "rank": 4,
-        "score": 2400
+        "rank": 3,
+        "score": 2800
       },
       {
         "uid": 36484758,
         "name": "Belthazar",
+        "rank": 4,
+        "score": 2800
+      },
+      {
+        "uid": 83339881,
+        "name": "Fl3xas",
         "rank": 5,
-        "score": 2400
+        "score": 2500
       },
       {
         "uid": 112772047,
@@ -65,28 +65,28 @@
         "score": 1800
       },
       {
+        "uid": 119191315,
+        "name": "Gol.D.蒂咪",
+        "rank": 10,
+        "score": 1600
+      },
+      {
         "uid": 83861839,
         "name": "groggen",
-        "rank": 10,
+        "rank": 11,
         "score": 1500
       },
       {
         "uid": 10754439,
         "name": "HakiLuffy",
-        "rank": 11,
+        "rank": 12,
         "score": 1400
       },
       {
         "uid": 113690788,
         "name": "Apathy_",
-        "rank": 12,
-        "score": 1400
-      },
-      {
-        "uid": 119191315,
-        "name": "Gol.D.蒂咪",
         "rank": 13,
-        "score": 1300
+        "score": 1400
       },
       {
         "uid": 100876140,
@@ -101,64 +101,64 @@
         "score": 1200
       },
       {
-        "uid": 26277677,
-        "name": "BobBobberson",
-        "rank": 16,
-        "score": 800
-      },
-      {
         "uid": 108860725,
         "name": "RetinaDNA",
+        "rank": 16,
+        "score": 1200
+      },
+      {
+        "uid": 79510960,
+        "name": "theLP",
         "rank": 17,
+        "score": 1100
+      },
+      {
+        "uid": 26277677,
+        "name": "BobBobberson",
+        "rank": 18,
         "score": 800
       },
       {
         "uid": 60687252,
         "name": "һan",
-        "rank": 18,
+        "rank": 19,
         "score": 800
       },
       {
         "uid": 80972473,
         "name": "Cunner88",
-        "rank": 19,
+        "rank": 20,
         "score": 800
       },
       {
         "uid": 59566866,
         "name": "FlyingDutchy",
-        "rank": 20,
+        "rank": 21,
         "score": 800
       },
       {
         "uid": 75174428,
         "name": "PastalaVista",
-        "rank": 21,
+        "rank": 22,
         "score": 800
       },
       {
         "uid": 80018314,
         "name": null,
-        "rank": 22,
+        "rank": 23,
         "score": 800
       },
       {
         "uid": 70603922,
         "name": "BlackFlamE",
-        "rank": 23,
+        "rank": 24,
         "score": 800
       },
       {
         "uid": 51071110,
         "name": "samwise08",
-        "rank": 24,
-        "score": 800
-      },
-      {
-        "uid": 79510960,
-        "name": "theLP",
         "rank": 25,
-        "score": 700
+        "score": 800
       },
       {
         "uid": 42702947,
@@ -182,7 +182,7 @@
         "uid": 64676255,
         "name": "盾Heathcliff剣",
         "rank": 29,
-        "score": 0
+        "score": 400
       },
       {
         "uid": 40001195,
