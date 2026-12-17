@@ -7,8 +7,8 @@
   "previousSeasonFinalTotal": 154000,
   "milestoneSnapshot": null,
   "cxRank": {
-    "updatedAt": "2026-12-18T06:51:30.320921+11:00",
-    "total": 33700,
+    "updatedAt": "2026-12-18T07:51:35.083305+11:00",
+    "total": 37000,
     "members": [
       {
         "uid": 29321884,
@@ -26,19 +26,19 @@
         "uid": 83339881,
         "name": "Fl3xas",
         "rank": 3,
-        "score": 2100
-      },
-      {
-        "uid": 36484758,
-        "name": "Belthazar",
-        "rank": 4,
-        "score": 2000
+        "score": 2500
       },
       {
         "uid": 88203044,
         "name": "p88203044",
+        "rank": 4,
+        "score": 2400
+      },
+      {
+        "uid": 36484758,
+        "name": "Belthazar",
         "rank": 5,
-        "score": 2000
+        "score": 2400
       },
       {
         "uid": 112772047,
@@ -50,19 +50,19 @@
         "uid": 103516442,
         "name": "DAYO-P",
         "rank": 7,
-        "score": 1600
+        "score": 2000
       },
       {
         "uid": 18115624,
         "name": "Oopsie-Daisy",
         "rank": 8,
-        "score": 1600
+        "score": 2000
       },
       {
         "uid": 64159848,
         "name": "forestclan",
         "rank": 9,
-        "score": 1500
+        "score": 1800
       },
       {
         "uid": 83861839,
@@ -77,16 +77,16 @@
         "score": 1400
       },
       {
-        "uid": 119191315,
-        "name": "Gol.D.蒂咪",
-        "rank": 12,
-        "score": 1300
-      },
-      {
         "uid": 113690788,
         "name": "Apathy_",
+        "rank": 12,
+        "score": 1400
+      },
+      {
+        "uid": 119191315,
+        "name": "Gol.D.蒂咪",
         "rank": 13,
-        "score": 1200
+        "score": 1300
       },
       {
         "uid": 100876140,
@@ -149,16 +149,16 @@
         "score": 800
       },
       {
-        "uid": 79510960,
-        "name": "theLP",
-        "rank": 24,
-        "score": 700
-      },
-      {
         "uid": 51071110,
         "name": "samwise08",
+        "rank": 24,
+        "score": 800
+      },
+      {
+        "uid": 79510960,
+        "name": "theLP",
         "rank": 25,
-        "score": 400
+        "score": 700
       },
       {
         "uid": 42702947,
@@ -173,56 +173,56 @@
         "score": 400
       },
       {
+        "uid": 30658936,
+        "name": "Gritchen",
+        "rank": 28,
+        "score": 400
+      },
+      {
         "uid": 64676255,
         "name": "盾Heathcliff剣",
-        "rank": 28,
+        "rank": 29,
         "score": 0
       },
       {
         "uid": 40001195,
         "name": "Ӂ-ShhImB☆tm☆n",
-        "rank": 29,
+        "rank": 30,
         "score": 0
       },
       {
         "uid": 61865023,
         "name": "RexPanda",
-        "rank": 30,
+        "rank": 31,
         "score": 0
       },
       {
         "uid": 108546985,
         "name": "pumpenjoe",
-        "rank": 31,
+        "rank": 32,
         "score": 0
       },
       {
         "uid": 87954282,
         "name": "SngphO",
-        "rank": 32,
+        "rank": 33,
         "score": 0
       },
       {
         "uid": 115742768,
         "name": "SterbyTools",
-        "rank": 33,
+        "rank": 34,
         "score": 0
       },
       {
         "uid": 35869301,
         "name": "Toddlerr",
-        "rank": 34,
+        "rank": 35,
         "score": 0
       },
       {
         "uid": 72894129,
         "name": "NeonCBV",
-        "rank": 35,
-        "score": 0
-      },
-      {
-        "uid": 30658936,
-        "name": "Gritchen",
         "rank": 36,
         "score": 0
       },
