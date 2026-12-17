@@ -7,8 +7,8 @@
   "previousSeasonFinalTotal": 154000,
   "milestoneSnapshot": null,
   "cxRank": {
-    "updatedAt": "2026-12-17T20:58:21.798135+11:00",
-    "total": 20800,
+    "updatedAt": "2026-12-17T21:58:25.799346+11:00",
+    "total": 21200,
     "members": [
       {
         "uid": 29321884,
@@ -95,44 +95,44 @@
         "score": 800
       },
       {
+        "uid": 26277677,
+        "name": "BobBobberson",
+        "rank": 15,
+        "score": 800
+      },
+      {
         "uid": 108860725,
         "name": "RetinaDNA",
-        "rank": 15,
+        "rank": 16,
         "score": 400
       },
       {
         "uid": 51071110,
         "name": "samwise08",
-        "rank": 16,
+        "rank": 17,
         "score": 400
       },
       {
         "uid": 87244358,
         "name": "神Sterben死",
-        "rank": 17,
+        "rank": 18,
         "score": 400
       },
       {
         "uid": 60687252,
         "name": "һan",
-        "rank": 18,
+        "rank": 19,
         "score": 400
       },
       {
         "uid": 75174428,
         "name": "PastalaVista",
-        "rank": 19,
+        "rank": 20,
         "score": 400
       },
       {
         "uid": 80018314,
         "name": null,
-        "rank": 20,
-        "score": 400
-      },
-      {
-        "uid": 26277677,
-        "name": "BobBobberson",
         "rank": 21,
         "score": 400
       },
