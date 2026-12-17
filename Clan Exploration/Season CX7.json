@@ -7,8 +7,8 @@
   "previousSeasonFinalTotal": 154000,
   "milestoneSnapshot": null,
   "cxRank": {
-    "updatedAt": "2026-12-18T04:51:21.787875+11:00",
-    "total": 31400,
+    "updatedAt": "2026-12-18T05:51:25.993832+11:00",
+    "total": 32100,
     "members": [
       {
         "uid": 29321884,
@@ -65,26 +65,26 @@
         "score": 1500
       },
       {
+        "uid": 83861839,
+        "name": "groggen",
+        "rank": 10,
+        "score": 1500
+      },
+      {
         "uid": 10754439,
         "name": "HakiLuffy",
-        "rank": 10,
+        "rank": 11,
         "score": 1400
       },
       {
         "uid": 119191315,
         "name": "Gol.D.蒂咪",
-        "rank": 11,
+        "rank": 12,
         "score": 1300
       },
       {
         "uid": 113690788,
         "name": "Apathy_",
-        "rank": 12,
-        "score": 1200
-      },
-      {
-        "uid": 83861839,
-        "name": "groggen",
         "rank": 13,
         "score": 1200
       },
@@ -143,20 +143,20 @@
         "score": 800
       },
       {
+        "uid": 70603922,
+        "name": "BlackFlamE",
+        "rank": 23,
+        "score": 800
+      },
+      {
         "uid": 79510960,
         "name": "theLP",
-        "rank": 23,
+        "rank": 24,
         "score": 700
       },
       {
         "uid": 51071110,
         "name": "samwise08",
-        "rank": 24,
-        "score": 400
-      },
-      {
-        "uid": 70603922,
-        "name": "BlackFlamE",
         "rank": 25,
         "score": 400
       },
