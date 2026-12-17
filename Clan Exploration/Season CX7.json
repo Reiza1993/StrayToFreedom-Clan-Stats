@@ -7,36 +7,36 @@
   "previousSeasonFinalTotal": 154000,
   "milestoneSnapshot": null,
   "cxRank": {
-    "updatedAt": "2026-12-17T23:58:35.501572+11:00",
-    "total": 23300,
+    "updatedAt": "2026-12-18T00:58:39.992696+11:00",
+    "total": 24700,
     "members": [
+      {
+        "uid": 83339881,
+        "name": "Fl3xas",
+        "rank": 1,
+        "score": 2100
+      },
+      {
+        "uid": 36484758,
+        "name": "Belthazar",
+        "rank": 2,
+        "score": 2000
+      },
       {
         "uid": 29321884,
         "name": "RABBIT5",
-        "rank": 1,
+        "rank": 3,
         "score": 1900
       },
       {
         "uid": 66607264,
         "name": null,
-        "rank": 2,
+        "rank": 4,
         "score": 1800
-      },
-      {
-        "uid": 83339881,
-        "name": "Fl3xas",
-        "rank": 3,
-        "score": 1700
       },
       {
         "uid": 88203044,
         "name": "p88203044",
-        "rank": 4,
-        "score": 1600
-      },
-      {
-        "uid": 36484758,
-        "name": "Belthazar",
         "rank": 5,
         "score": 1600
       },
@@ -77,16 +77,16 @@
         "score": 1200
       },
       {
-        "uid": 10754439,
-        "name": "HakiLuffy",
-        "rank": 12,
-        "score": 1000
-      },
-      {
         "uid": 112772047,
         "name": "VictorMolusco",
+        "rank": 12,
+        "score": 1200
+      },
+      {
+        "uid": 10754439,
+        "name": "HakiLuffy",
         "rank": 13,
-        "score": 800
+        "score": 1200
       },
       {
         "uid": 100876140,
