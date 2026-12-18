@@ -248,20 +248,20 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-18T22:53:13.561631+11:00",
-    "total": 56000,
+    "updatedAt": "2026-12-19T00:01:49.740563+11:00",
+    "total": 56900,
     "members": [
-      {
-        "uid": 36484758,
-        "name": "Belthazar",
-        "rank": 1,
-        "score": 4000
-      },
       {
         "uid": 29321884,
         "name": "RABBIT5",
+        "rank": 1,
+        "score": 4300
+      },
+      {
+        "uid": 36484758,
+        "name": "Belthazar",
         "rank": 2,
-        "score": 3900
+        "score": 4100
       },
       {
         "uid": 66607264,
@@ -438,50 +438,50 @@
         "score": 400
       },
       {
+        "uid": 11463573,
+        "name": "faxnem",
+        "rank": 32,
+        "score": 400
+      },
+      {
         "uid": 40001195,
         "name": "Ӂ-ShhImB☆tm☆n",
-        "rank": 32,
+        "rank": 33,
         "score": 0
       },
       {
         "uid": 87954282,
         "name": "SngphO",
-        "rank": 33,
+        "rank": 34,
         "score": 0
       },
       {
         "uid": 115742768,
         "name": "SterbyTools",
-        "rank": 34,
+        "rank": 35,
         "score": 0
       },
       {
         "uid": 35869301,
         "name": "Toddlerr",
-        "rank": 35,
+        "rank": 36,
         "score": 0
       },
       {
         "uid": 72894129,
         "name": "NeonCBV",
-        "rank": 36,
+        "rank": 37,
         "score": 0
       },
       {
         "uid": 106162623,
         "name": "gubrax",
-        "rank": 37,
+        "rank": 38,
         "score": 0
       },
       {
         "uid": 29904762,
         "name": "Cheeselife",
-        "rank": 38,
-        "score": 0
-      },
-      {
-        "uid": 11463573,
-        "name": "faxnem",
         "rank": 39,
         "score": 0
       }
