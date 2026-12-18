@@ -248,8 +248,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-19T01:01:58.692432+11:00",
-    "total": 57100,
+    "updatedAt": "2026-12-19T02:02:05.858439+11:00",
+    "total": 57700,
     "members": [
       {
         "uid": 29321884,
@@ -267,7 +267,7 @@
         "uid": 66607264,
         "name": null,
         "rank": 3,
-        "score": 3700
+        "score": 3900
       },
       {
         "uid": 112772047,
@@ -318,32 +318,32 @@
         "score": 2000
       },
       {
+        "uid": 108860725,
+        "name": "RetinaDNA",
+        "rank": 12,
+        "score": 2000
+      },
+      {
         "uid": 83861839,
         "name": "groggen",
-        "rank": 12,
+        "rank": 13,
         "score": 1900
       },
       {
         "uid": 113690788,
         "name": "Apathy_",
-        "rank": 13,
+        "rank": 14,
         "score": 1800
       },
       {
         "uid": 10754439,
         "name": "HakiLuffy",
-        "rank": 14,
+        "rank": 15,
         "score": 1800
       },
       {
         "uid": 87244358,
         "name": "神Sterben死",
-        "rank": 15,
-        "score": 1600
-      },
-      {
-        "uid": 108860725,
-        "name": "RetinaDNA",
         "rank": 16,
         "score": 1600
       },
@@ -488,8 +488,8 @@
     ]
   },
   "cxBoss": {
-    "updatedAt": "2026-12-18T21:53:06.353318+11:00",
-    "total": 12952,
+    "updatedAt": "2026-12-19T02:02:05.858439+11:00",
+    "total": 13796,
     "members": [
       {
         "uid": 60687252,
@@ -516,86 +516,86 @@
         "score": 868
       },
       {
+        "uid": 108860725,
+        "name": "RetinaDNA",
+        "rank": 5,
+        "score": 844
+      },
+      {
         "uid": 100876140,
         "name": "Scoundrel536",
-        "rank": 5,
+        "rank": 6,
         "score": 842
       },
       {
         "uid": 108546985,
         "name": "pumpenjoe",
-        "rank": 6,
+        "rank": 7,
         "score": 839
       },
       {
         "uid": 29321884,
         "name": "RABBIT5",
-        "rank": 7,
+        "rank": 8,
         "score": 835
       },
       {
         "uid": 113690788,
         "name": "Apathy_",
-        "rank": 8,
+        "rank": 9,
         "score": 809
       },
       {
         "uid": 83861839,
         "name": "groggen",
-        "rank": 9,
+        "rank": 10,
         "score": 803
       },
       {
         "uid": 88203044,
         "name": "p88203044",
-        "rank": 10,
+        "rank": 11,
         "score": 786
       },
       {
         "uid": 51071110,
         "name": "samwise08",
-        "rank": 11,
+        "rank": 12,
         "score": 780
       },
       {
         "uid": 112772047,
         "name": "VictorMolusco",
-        "rank": 12,
+        "rank": 13,
         "score": 774
       },
       {
         "uid": 119191315,
         "name": "Gol.D.蒂咪",
-        "rank": 13,
+        "rank": 14,
         "score": 769
       },
       {
         "uid": 26277677,
         "name": "BobBobberson",
-        "rank": 14,
+        "rank": 15,
         "score": 745
       },
       {
         "uid": 42702947,
         "name": null,
-        "rank": 15,
+        "rank": 16,
         "score": 727
       },
       {
         "uid": 36484758,
         "name": "Belthazar",
-        "rank": 16,
+        "rank": 17,
         "score": 711
       },
       {
         "uid": 64676255,
         "name": "盾Heathcliff剣",
-        "rank": 17,
-        "score": 0
-      },
-      {
-        "uid": 108860725,
-        "name": "RetinaDNA",
         "rank": 18,
         "score": 0
       },
