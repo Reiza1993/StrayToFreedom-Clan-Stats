@@ -248,8 +248,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-19T02:02:05.858439+11:00",
-    "total": 57700,
+    "updatedAt": "2026-12-19T03:02:13.271277+11:00",
+    "total": 58500,
     "members": [
       {
         "uid": 29321884,
@@ -288,16 +288,16 @@
         "score": 3100
       },
       {
-        "uid": 83339881,
-        "name": "Fl3xas",
-        "rank": 7,
-        "score": 2900
-      },
-      {
         "uid": 18115624,
         "name": "Oopsie-Daisy",
+        "rank": 7,
+        "score": 3100
+      },
+      {
+        "uid": 83339881,
+        "name": "Fl3xas",
         "rank": 8,
-        "score": 2700
+        "score": 2900
       },
       {
         "uid": 64159848,
@@ -330,34 +330,34 @@
         "score": 1900
       },
       {
+        "uid": 79510960,
+        "name": "theLP",
+        "rank": 14,
+        "score": 1900
+      },
+      {
         "uid": 113690788,
         "name": "Apathy_",
-        "rank": 14,
+        "rank": 15,
         "score": 1800
       },
       {
         "uid": 10754439,
         "name": "HakiLuffy",
-        "rank": 15,
+        "rank": 16,
         "score": 1800
       },
       {
         "uid": 87244358,
         "name": "神Sterben死",
-        "rank": 16,
+        "rank": 17,
         "score": 1600
       },
       {
         "uid": 26277677,
         "name": "BobBobberson",
-        "rank": 17,
-        "score": 1600
-      },
-      {
-        "uid": 79510960,
-        "name": "theLP",
         "rank": 18,
-        "score": 1500
+        "score": 1600
       },
       {
         "uid": 75174428,
