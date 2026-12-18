@@ -248,8 +248,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-18T21:53:06.353318+11:00",
-    "total": 55100,
+    "updatedAt": "2026-12-18T22:53:13.561631+11:00",
+    "total": 56000,
     "members": [
       {
         "uid": 36484758,
@@ -285,7 +285,7 @@
         "uid": 103516442,
         "name": "DAYO-P",
         "rank": 6,
-        "score": 3000
+        "score": 3100
       },
       {
         "uid": 83339881,
@@ -330,68 +330,68 @@
         "score": 1800
       },
       {
+        "uid": 10754439,
+        "name": "HakiLuffy",
+        "rank": 14,
+        "score": 1800
+      },
+      {
         "uid": 87244358,
         "name": "神Sterben死",
-        "rank": 14,
+        "rank": 15,
         "score": 1600
       },
       {
         "uid": 108860725,
         "name": "RetinaDNA",
-        "rank": 15,
+        "rank": 16,
+        "score": 1600
+      },
+      {
+        "uid": 26277677,
+        "name": "BobBobberson",
+        "rank": 17,
         "score": 1600
       },
       {
         "uid": 79510960,
         "name": "theLP",
-        "rank": 16,
+        "rank": 18,
         "score": 1500
-      },
-      {
-        "uid": 10754439,
-        "name": "HakiLuffy",
-        "rank": 17,
-        "score": 1400
       },
       {
         "uid": 75174428,
         "name": "PastalaVista",
-        "rank": 18,
+        "rank": 19,
         "score": 1200
       },
       {
         "uid": 60687252,
         "name": "һan",
-        "rank": 19,
+        "rank": 20,
         "score": 1200
       },
       {
         "uid": 80972473,
         "name": "Cunner88",
-        "rank": 20,
+        "rank": 21,
         "score": 1200
       },
       {
         "uid": 51071110,
         "name": "samwise08",
-        "rank": 21,
+        "rank": 22,
         "score": 1200
       },
       {
         "uid": 70603922,
         "name": "BlackFlamE",
-        "rank": 22,
+        "rank": 23,
         "score": 1200
       },
       {
         "uid": 42702947,
         "name": null,
-        "rank": 23,
-        "score": 1200
-      },
-      {
-        "uid": 26277677,
-        "name": "BobBobberson",
         "rank": 24,
         "score": 1200
       },
