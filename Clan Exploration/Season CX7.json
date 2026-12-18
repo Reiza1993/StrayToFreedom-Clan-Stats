@@ -248,8 +248,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-18T13:52:08.837558+11:00",
-    "total": 45300,
+    "updatedAt": "2026-12-18T14:52:15.971278+11:00",
+    "total": 46100,
     "members": [
       {
         "uid": 29321884,
@@ -276,16 +276,16 @@
         "score": 3200
       },
       {
-        "uid": 112772047,
-        "name": "VictorMolusco",
-        "rank": 5,
-        "score": 2800
-      },
-      {
         "uid": 83339881,
         "name": "Fl3xas",
+        "rank": 5,
+        "score": 2900
+      },
+      {
+        "uid": 112772047,
+        "name": "VictorMolusco",
         "rank": 6,
-        "score": 2500
+        "score": 2800
       },
       {
         "uid": 103516442,
@@ -330,40 +330,40 @@
         "score": 1500
       },
       {
+        "uid": 79510960,
+        "name": "theLP",
+        "rank": 14,
+        "score": 1500
+      },
+      {
         "uid": 10754439,
         "name": "HakiLuffy",
-        "rank": 14,
+        "rank": 15,
         "score": 1400
       },
       {
         "uid": 113690788,
         "name": "Apathy_",
-        "rank": 15,
+        "rank": 16,
         "score": 1400
       },
       {
         "uid": 108860725,
         "name": "RetinaDNA",
-        "rank": 16,
+        "rank": 17,
         "score": 1200
       },
       {
         "uid": 75174428,
         "name": "PastalaVista",
-        "rank": 17,
+        "rank": 18,
         "score": 1200
       },
       {
         "uid": 60687252,
         "name": "һan",
-        "rank": 18,
-        "score": 1200
-      },
-      {
-        "uid": 79510960,
-        "name": "theLP",
         "rank": 19,
-        "score": 1100
+        "score": 1200
       },
       {
         "uid": 26277677,
