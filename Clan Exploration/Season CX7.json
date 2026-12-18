@@ -248,14 +248,14 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-19T08:02:46.627923+11:00",
-    "total": 63300,
+    "updatedAt": "2026-12-19T10:03:00.815664+11:00",
+    "total": 64300,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 4900
+        "score": 5100
       },
       {
         "uid": 66607264,
@@ -330,32 +330,32 @@
         "score": 2000
       },
       {
+        "uid": 26277677,
+        "name": "BobBobberson",
+        "rank": 14,
+        "score": 2000
+      },
+      {
         "uid": 83861839,
         "name": "groggen",
-        "rank": 14,
+        "rank": 15,
         "score": 1900
       },
       {
         "uid": 79510960,
         "name": "theLP",
-        "rank": 15,
+        "rank": 16,
         "score": 1900
       },
       {
         "uid": 113690788,
         "name": "Apathy_",
-        "rank": 16,
+        "rank": 17,
         "score": 1800
       },
       {
         "uid": 87244358,
         "name": "神Sterben死",
-        "rank": 17,
-        "score": 1600
-      },
-      {
-        "uid": 26277677,
-        "name": "BobBobberson",
         "rank": 18,
         "score": 1600
       },
@@ -366,38 +366,38 @@
         "score": 1600
       },
       {
+        "uid": 59566866,
+        "name": "FlyingDutchy",
+        "rank": 20,
+        "score": 1600
+      },
+      {
         "uid": 75174428,
         "name": "PastalaVista",
-        "rank": 20,
+        "rank": 21,
         "score": 1200
       },
       {
         "uid": 60687252,
         "name": "һan",
-        "rank": 21,
+        "rank": 22,
         "score": 1200
       },
       {
         "uid": 80972473,
         "name": "Cunner88",
-        "rank": 22,
+        "rank": 23,
         "score": 1200
       },
       {
         "uid": 70603922,
         "name": "BlackFlamE",
-        "rank": 23,
+        "rank": 24,
         "score": 1200
       },
       {
         "uid": 42702947,
         "name": null,
-        "rank": 24,
-        "score": 1200
-      },
-      {
-        "uid": 59566866,
-        "name": "FlyingDutchy",
         "rank": 25,
         "score": 1200
       },
