@@ -248,26 +248,26 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-19T12:30:36.061426+11:00",
-    "total": 67200,
+    "updatedAt": "2026-12-19T13:30:43.774879+11:00",
+    "total": 68400,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 5400
+        "score": 5600
       },
       {
         "uid": 36484758,
         "name": "Belthazar",
         "rank": 2,
-        "score": 4800
+        "score": 5200
       },
       {
         "uid": 66607264,
         "name": null,
         "rank": 3,
-        "score": 4500
+        "score": 4900
       },
       {
         "uid": 112772047,
@@ -312,20 +312,20 @@
         "score": 2400
       },
       {
+        "uid": 26277677,
+        "name": "BobBobberson",
+        "rank": 11,
+        "score": 2400
+      },
+      {
         "uid": 79510960,
         "name": "theLP",
-        "rank": 11,
+        "rank": 12,
         "score": 2300
       },
       {
         "uid": 64159848,
         "name": "forestclan",
-        "rank": 12,
-        "score": 2200
-      },
-      {
-        "uid": 26277677,
-        "name": "BobBobberson",
         "rank": 13,
         "score": 2200
       },
@@ -488,8 +488,8 @@
     ]
   },
   "cxBoss": {
-    "updatedAt": "2026-12-19T09:02:54.451257+11:00",
-    "total": 19014,
+    "updatedAt": "2026-12-19T13:30:43.774879+11:00",
+    "total": 19020,
     "members": [
       {
         "uid": 60687252,
@@ -594,16 +594,16 @@
         "score": 776
       },
       {
-        "uid": 112772047,
-        "name": "VictorMolusco",
-        "rank": 18,
-        "score": 774
-      },
-      {
         "uid": 119191315,
         "name": "Gol.D.蒂咪",
+        "rank": 18,
+        "score": 775
+      },
+      {
+        "uid": 112772047,
+        "name": "VictorMolusco",
         "rank": 19,
-        "score": 769
+        "score": 774
       },
       {
         "uid": 26277677,
