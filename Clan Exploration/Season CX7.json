@@ -248,8 +248,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-19T11:03:07.815483+11:00",
-    "total": 65600,
+    "updatedAt": "2026-12-19T11:30:22.326380+11:00",
+    "total": 67000,
     "members": [
       {
         "uid": 29321884,
@@ -276,20 +276,20 @@
         "score": 3800
       },
       {
+        "uid": 103516442,
+        "name": "DAYO-P",
+        "rank": 5,
+        "score": 3600
+      },
+      {
         "uid": 18115624,
         "name": "Oopsie-Daisy",
-        "rank": 5,
+        "rank": 6,
         "score": 3300
       },
       {
         "uid": 88203044,
         "name": "p88203044",
-        "rank": 6,
-        "score": 3200
-      },
-      {
-        "uid": 103516442,
-        "name": "DAYO-P",
         "rank": 7,
         "score": 3200
       },
@@ -303,7 +303,7 @@
         "uid": 108860725,
         "name": "RetinaDNA",
         "rank": 9,
-        "score": 2400
+        "score": 2800
       },
       {
         "uid": 10754439,
@@ -312,38 +312,38 @@
         "score": 2400
       },
       {
+        "uid": 79510960,
+        "name": "theLP",
+        "rank": 11,
+        "score": 2300
+      },
+      {
         "uid": 64159848,
         "name": "forestclan",
-        "rank": 11,
+        "rank": 12,
+        "score": 2200
+      },
+      {
+        "uid": 26277677,
+        "name": "BobBobberson",
+        "rank": 13,
         "score": 2200
       },
       {
         "uid": 119191315,
         "name": "Gol.D.蒂咪",
-        "rank": 12,
+        "rank": 14,
         "score": 2100
       },
       {
         "uid": 100876140,
         "name": "Scoundrel536",
-        "rank": 13,
-        "score": 2000
-      },
-      {
-        "uid": 26277677,
-        "name": "BobBobberson",
-        "rank": 14,
+        "rank": 15,
         "score": 2000
       },
       {
         "uid": 83861839,
         "name": "groggen",
-        "rank": 15,
-        "score": 1900
-      },
-      {
-        "uid": 79510960,
-        "name": "theLP",
         "rank": 16,
         "score": 1900
       },
