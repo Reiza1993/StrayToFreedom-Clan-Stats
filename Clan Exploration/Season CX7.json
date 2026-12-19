@@ -248,8 +248,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-20T00:58:48.122865+11:00",
-    "total": 76500,
+    "updatedAt": "2026-12-20T01:58:54.794645+11:00",
+    "total": 78000,
     "members": [
       {
         "uid": 29321884,
@@ -285,7 +285,7 @@
         "uid": 18115624,
         "name": "Oopsie-Daisy",
         "rank": 6,
-        "score": 3800
+        "score": 4100
       },
       {
         "uid": 10754439,
@@ -306,22 +306,22 @@
         "score": 3100
       },
       {
+        "uid": 79510960,
+        "name": "theLP",
+        "rank": 10,
+        "score": 3100
+      },
+      {
         "uid": 83339881,
         "name": "Fl3xas",
-        "rank": 10,
+        "rank": 11,
         "score": 2900
       },
       {
         "uid": 108860725,
         "name": "RetinaDNA",
-        "rank": 11,
-        "score": 2800
-      },
-      {
-        "uid": 79510960,
-        "name": "theLP",
         "rank": 12,
-        "score": 2700
+        "score": 2800
       },
       {
         "uid": 83861839,
@@ -378,26 +378,26 @@
         "score": 1600
       },
       {
-        "uid": 75174428,
-        "name": "PastalaVista",
-        "rank": 22,
-        "score": 1200
-      },
-      {
         "uid": 60687252,
         "name": "һan",
+        "rank": 22,
+        "score": 1600
+      },
+      {
+        "uid": 70603922,
+        "name": "BlackFlamE",
         "rank": 23,
+        "score": 1600
+      },
+      {
+        "uid": 75174428,
+        "name": "PastalaVista",
+        "rank": 24,
         "score": 1200
       },
       {
         "uid": 80972473,
         "name": "Cunner88",
-        "rank": 24,
-        "score": 1200
-      },
-      {
-        "uid": 70603922,
-        "name": "BlackFlamE",
         "rank": 25,
         "score": 1200
       },
@@ -488,8 +488,8 @@
     ]
   },
   "cxBoss": {
-    "updatedAt": "2026-12-19T17:31:14.012104+11:00",
-    "total": 19801,
+    "updatedAt": "2026-12-20T01:58:54.794645+11:00",
+    "total": 20573,
     "members": [
       {
         "uid": 60687252,
@@ -612,116 +612,116 @@
         "score": 774
       },
       {
+        "uid": 11463573,
+        "name": "faxnem",
+        "rank": 21,
+        "score": 772
+      },
+      {
         "uid": 26277677,
         "name": "BobBobberson",
-        "rank": 21,
+        "rank": 22,
         "score": 745
       },
       {
         "uid": 80018314,
         "name": null,
-        "rank": 22,
+        "rank": 23,
         "score": 745
       },
       {
         "uid": 42702947,
         "name": null,
-        "rank": 23,
+        "rank": 24,
         "score": 727
       },
       {
         "uid": 36484758,
         "name": "Belthazar",
-        "rank": 24,
+        "rank": 25,
         "score": 711
       },
       {
         "uid": 18115624,
         "name": "Oopsie-Daisy",
-        "rank": 25,
+        "rank": 26,
         "score": 444
       },
       {
         "uid": 79510960,
         "name": "theLP",
-        "rank": 26,
+        "rank": 27,
         "score": 0
       },
       {
         "uid": 61865023,
         "name": "RexPanda",
-        "rank": 27,
+        "rank": 28,
         "score": 0
       },
       {
         "uid": 115742768,
         "name": "SterbyTools",
-        "rank": 28,
+        "rank": 29,
         "score": 0
       },
       {
         "uid": 35869301,
         "name": "Toddlerr",
-        "rank": 29,
+        "rank": 30,
         "score": 0
       },
       {
         "uid": 66607264,
         "name": null,
-        "rank": 30,
+        "rank": 31,
         "score": 0
       },
       {
         "uid": 27113479,
         "name": "silverxz",
-        "rank": 31,
+        "rank": 32,
         "score": 0
       },
       {
         "uid": 59566866,
         "name": "FlyingDutchy",
-        "rank": 32,
+        "rank": 33,
         "score": 0
       },
       {
         "uid": 70603922,
         "name": "BlackFlamE",
-        "rank": 33,
+        "rank": 34,
         "score": 0
       },
       {
         "uid": 75174428,
         "name": "PastalaVista",
-        "rank": 34,
+        "rank": 35,
         "score": 0
       },
       {
         "uid": 72894129,
         "name": "NeonCBV",
-        "rank": 35,
+        "rank": 36,
         "score": 0
       },
       {
         "uid": 106162623,
         "name": "gubrax",
-        "rank": 36,
+        "rank": 37,
         "score": 0
       },
       {
         "uid": 29904762,
         "name": "Cheeselife",
-        "rank": 37,
+        "rank": 38,
         "score": 0
       },
       {
         "uid": 64159848,
         "name": "forestclan",
-        "rank": 38,
-        "score": 0
-      },
-      {
-        "uid": 11463573,
-        "name": "faxnem",
         "rank": 39,
         "score": 0
       }
