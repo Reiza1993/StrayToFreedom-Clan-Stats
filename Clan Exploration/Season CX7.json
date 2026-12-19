@@ -248,14 +248,14 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-20T02:59:02.830569+11:00",
-    "total": 78900,
+    "updatedAt": "2026-12-20T03:59:15.890923+11:00",
+    "total": 80400,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 6500
+        "score": 6800
       },
       {
         "uid": 36484758,
@@ -273,7 +273,7 @@
         "uid": 103516442,
         "name": "DAYO-P",
         "rank": 4,
-        "score": 4400
+        "score": 4700
       },
       {
         "uid": 112772047,
@@ -285,7 +285,7 @@
         "uid": 18115624,
         "name": "Oopsie-Daisy",
         "rank": 6,
-        "score": 4100
+        "score": 4200
       },
       {
         "uid": 10754439,
@@ -300,28 +300,28 @@
         "score": 3200
       },
       {
+        "uid": 108860725,
+        "name": "RetinaDNA",
+        "rank": 9,
+        "score": 3200
+      },
+      {
         "uid": 26277677,
         "name": "BobBobberson",
-        "rank": 9,
+        "rank": 10,
         "score": 3100
       },
       {
         "uid": 79510960,
         "name": "theLP",
-        "rank": 10,
+        "rank": 11,
         "score": 3100
       },
       {
         "uid": 83339881,
         "name": "Fl3xas",
-        "rank": 11,
-        "score": 2900
-      },
-      {
-        "uid": 108860725,
-        "name": "RetinaDNA",
         "rank": 12,
-        "score": 2800
+        "score": 2900
       },
       {
         "uid": 83861839,
@@ -390,26 +390,26 @@
         "score": 1600
       },
       {
+        "uid": 64676255,
+        "name": "盾Heathcliff剣",
+        "rank": 24,
+        "score": 1600
+      },
+      {
         "uid": 75174428,
         "name": "PastalaVista",
-        "rank": 24,
+        "rank": 25,
         "score": 1200
       },
       {
         "uid": 80972473,
         "name": "Cunner88",
-        "rank": 25,
+        "rank": 26,
         "score": 1200
       },
       {
         "uid": 80018314,
         "name": null,
-        "rank": 26,
-        "score": 1200
-      },
-      {
-        "uid": 64676255,
-        "name": "盾Heathcliff剣",
         "rank": 27,
         "score": 1200
       },
