@@ -248,8 +248,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-20T04:59:22.520771+11:00",
-    "total": 80600,
+    "updatedAt": "2026-12-20T05:59:30.416073+11:00",
+    "total": 81000,
     "members": [
       {
         "uid": 29321884,
@@ -354,26 +354,26 @@
         "score": 2000
       },
       {
+        "uid": 42702947,
+        "name": null,
+        "rank": 18,
+        "score": 2000
+      },
+      {
         "uid": 113690788,
         "name": "Apathy_",
-        "rank": 18,
+        "rank": 19,
         "score": 1800
       },
       {
         "uid": 87244358,
         "name": "神Sterben死",
-        "rank": 19,
+        "rank": 20,
         "score": 1600
       },
       {
         "uid": 51071110,
         "name": "samwise08",
-        "rank": 20,
-        "score": 1600
-      },
-      {
-        "uid": 42702947,
-        "name": null,
         "rank": 21,
         "score": 1600
       },
