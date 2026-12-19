@@ -248,8 +248,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-19T19:31:29.203624+11:00",
-    "total": 72100,
+    "updatedAt": "2026-12-19T20:31:36.710279+11:00",
+    "total": 72900,
     "members": [
       {
         "uid": 29321884,
@@ -285,7 +285,7 @@
         "uid": 18115624,
         "name": "Oopsie-Daisy",
         "rank": 6,
-        "score": 3300
+        "score": 3700
       },
       {
         "uid": 88203044,
@@ -342,32 +342,32 @@
         "score": 2000
       },
       {
+        "uid": 59566866,
+        "name": "FlyingDutchy",
+        "rank": 16,
+        "score": 2000
+      },
+      {
         "uid": 83861839,
         "name": "groggen",
-        "rank": 16,
+        "rank": 17,
         "score": 1900
       },
       {
         "uid": 113690788,
         "name": "Apathy_",
-        "rank": 17,
+        "rank": 18,
         "score": 1800
       },
       {
         "uid": 87244358,
         "name": "神Sterben死",
-        "rank": 18,
+        "rank": 19,
         "score": 1600
       },
       {
         "uid": 51071110,
         "name": "samwise08",
-        "rank": 19,
-        "score": 1600
-      },
-      {
-        "uid": 59566866,
-        "name": "FlyingDutchy",
         "rank": 20,
         "score": 1600
       },
