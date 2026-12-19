@@ -248,8 +248,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-19T20:31:36.710279+11:00",
-    "total": 72900,
+    "updatedAt": "2026-12-19T21:31:43.234470+11:00",
+    "total": 73700,
     "members": [
       {
         "uid": 29321884,
@@ -294,20 +294,20 @@
         "score": 3200
       },
       {
+        "uid": 10754439,
+        "name": "HakiLuffy",
+        "rank": 8,
+        "score": 3200
+      },
+      {
         "uid": 83339881,
         "name": "Fl3xas",
-        "rank": 8,
+        "rank": 9,
         "score": 2900
       },
       {
         "uid": 108860725,
         "name": "RetinaDNA",
-        "rank": 9,
-        "score": 2800
-      },
-      {
-        "uid": 10754439,
-        "name": "HakiLuffy",
         "rank": 10,
         "score": 2800
       },
@@ -324,34 +324,34 @@
         "score": 2700
       },
       {
+        "uid": 83861839,
+        "name": "groggen",
+        "rank": 13,
+        "score": 2300
+      },
+      {
         "uid": 64159848,
         "name": "forestclan",
-        "rank": 13,
+        "rank": 14,
         "score": 2200
       },
       {
         "uid": 119191315,
         "name": "Gol.D.蒂咪",
-        "rank": 14,
+        "rank": 15,
         "score": 2100
       },
       {
         "uid": 100876140,
         "name": "Scoundrel536",
-        "rank": 15,
+        "rank": 16,
         "score": 2000
       },
       {
         "uid": 59566866,
         "name": "FlyingDutchy",
-        "rank": 16,
-        "score": 2000
-      },
-      {
-        "uid": 83861839,
-        "name": "groggen",
         "rank": 17,
-        "score": 1900
+        "score": 2000
       },
       {
         "uid": 113690788,
