@@ -248,8 +248,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-20T08:59:51.513867+11:00",
-    "total": 83100,
+    "updatedAt": "2026-12-20T09:59:58.217599+11:00",
+    "total": 84700,
     "members": [
       {
         "uid": 29321884,
@@ -261,7 +261,7 @@
         "uid": 36484758,
         "name": "Belthazar",
         "rank": 2,
-        "score": 6200
+        "score": 6600
       },
       {
         "uid": 66607264,
@@ -279,7 +279,7 @@
         "uid": 18115624,
         "name": "Oopsie-Daisy",
         "rank": 5,
-        "score": 4600
+        "score": 5000
       },
       {
         "uid": 112772047,
@@ -294,28 +294,28 @@
         "score": 3600
       },
       {
+        "uid": 108860725,
+        "name": "RetinaDNA",
+        "rank": 8,
+        "score": 3600
+      },
+      {
         "uid": 79510960,
         "name": "theLP",
-        "rank": 8,
+        "rank": 9,
+        "score": 3500
+      },
+      {
+        "uid": 26277677,
+        "name": "BobBobberson",
+        "rank": 10,
         "score": 3500
       },
       {
         "uid": 88203044,
         "name": "p88203044",
-        "rank": 9,
-        "score": 3200
-      },
-      {
-        "uid": 108860725,
-        "name": "RetinaDNA",
-        "rank": 10,
-        "score": 3200
-      },
-      {
-        "uid": 26277677,
-        "name": "BobBobberson",
         "rank": 11,
-        "score": 3100
+        "score": 3200
       },
       {
         "uid": 83339881,
