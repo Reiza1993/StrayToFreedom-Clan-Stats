@@ -248,8 +248,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-21T00:46:39.497735+11:00",
-    "total": 95500,
+    "updatedAt": "2026-12-21T01:46:47.226511+11:00",
+    "total": 96500,
     "members": [
       {
         "uid": 29321884,
@@ -261,7 +261,7 @@
         "uid": 36484758,
         "name": "Belthazar",
         "rank": 2,
-        "score": 8000
+        "score": 8200
       },
       {
         "uid": 66607264,
@@ -276,16 +276,16 @@
         "score": 6300
       },
       {
-        "uid": 18115624,
-        "name": "Oopsie-Daisy",
-        "rank": 5,
-        "score": 5500
-      },
-      {
         "uid": 112772047,
         "name": "VictorMolusco",
+        "rank": 5,
+        "score": 5800
+      },
+      {
+        "uid": 18115624,
+        "name": "Oopsie-Daisy",
         "rank": 6,
-        "score": 5400
+        "score": 5500
       },
       {
         "uid": 10754439,
@@ -450,20 +450,20 @@
         "score": 400
       },
       {
+        "uid": 35869301,
+        "name": "Toddlerr",
+        "rank": 34,
+        "score": 400
+      },
+      {
         "uid": 40001195,
         "name": "Ӂ-ShhImB☆tm☆n",
-        "rank": 34,
+        "rank": 35,
         "score": 0
       },
       {
         "uid": 115742768,
         "name": "SterbyTools",
-        "rank": 35,
-        "score": 0
-      },
-      {
-        "uid": 35869301,
-        "name": "Toddlerr",
         "rank": 36,
         "score": 0
       },
@@ -488,8 +488,8 @@
     ]
   },
   "cxBoss": {
-    "updatedAt": "2026-12-20T23:46:31.604505+11:00",
-    "total": 22946,
+    "updatedAt": "2026-12-21T01:46:47.226511+11:00",
+    "total": 23726,
     "members": [
       {
         "uid": 60687252,
@@ -606,80 +606,80 @@
         "score": 780
       },
       {
+        "uid": 35869301,
+        "name": "Toddlerr",
+        "rank": 20,
+        "score": 780
+      },
+      {
         "uid": 64676255,
         "name": "盾Heathcliff剣",
-        "rank": 20,
+        "rank": 21,
         "score": 776
       },
       {
         "uid": 119191315,
         "name": "Gol.D.蒂咪",
-        "rank": 21,
+        "rank": 22,
         "score": 775
       },
       {
         "uid": 112772047,
         "name": "VictorMolusco",
-        "rank": 22,
+        "rank": 23,
         "score": 774
       },
       {
         "uid": 11463573,
         "name": "faxnem",
-        "rank": 23,
+        "rank": 24,
         "score": 772
       },
       {
         "uid": 26277677,
         "name": "BobBobberson",
-        "rank": 24,
+        "rank": 25,
         "score": 745
       },
       {
         "uid": 80018314,
         "name": null,
-        "rank": 25,
+        "rank": 26,
         "score": 745
       },
       {
         "uid": 42702947,
         "name": null,
-        "rank": 26,
+        "rank": 27,
         "score": 727
       },
       {
         "uid": 36484758,
         "name": "Belthazar",
-        "rank": 27,
+        "rank": 28,
         "score": 711
       },
       {
         "uid": 66607264,
         "name": null,
-        "rank": 28,
+        "rank": 29,
         "score": 699
       },
       {
         "uid": 18115624,
         "name": "Oopsie-Daisy",
-        "rank": 29,
+        "rank": 30,
         "score": 444
       },
       {
         "uid": 115742768,
         "name": "SterbyTools",
-        "rank": 30,
+        "rank": 31,
         "score": 104
       },
       {
         "uid": 79510960,
         "name": "theLP",
-        "rank": 31,
-        "score": 0
-      },
-      {
-        "uid": 35869301,
-        "name": "Toddlerr",
         "rank": 32,
         "score": 0
       },
