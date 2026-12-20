@@ -248,8 +248,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-20T12:00:14.422855+11:00",
-    "total": 85300,
+    "updatedAt": "2026-12-20T13:00:20.814295+11:00",
+    "total": 86500,
     "members": [
       {
         "uid": 29321884,
@@ -273,7 +273,7 @@
         "uid": 103516442,
         "name": "DAYO-P",
         "rank": 4,
-        "score": 5100
+        "score": 5500
       },
       {
         "uid": 18115624,
@@ -285,7 +285,7 @@
         "uid": 112772047,
         "name": "VictorMolusco",
         "rank": 6,
-        "score": 4200
+        "score": 4600
       },
       {
         "uid": 10754439,
@@ -324,38 +324,38 @@
         "score": 2900
       },
       {
+        "uid": 42702947,
+        "name": null,
+        "rank": 13,
+        "score": 2400
+      },
+      {
         "uid": 83861839,
         "name": "groggen",
-        "rank": 13,
+        "rank": 14,
         "score": 2300
       },
       {
         "uid": 64159848,
         "name": "forestclan",
-        "rank": 14,
+        "rank": 15,
         "score": 2200
       },
       {
         "uid": 119191315,
         "name": "Gol.D.蒂咪",
-        "rank": 15,
+        "rank": 16,
         "score": 2100
       },
       {
         "uid": 100876140,
         "name": "Scoundrel536",
-        "rank": 16,
+        "rank": 17,
         "score": 2000
       },
       {
         "uid": 59566866,
         "name": "FlyingDutchy",
-        "rank": 17,
-        "score": 2000
-      },
-      {
-        "uid": 42702947,
-        "name": null,
         "rank": 18,
         "score": 2000
       },
