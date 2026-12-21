@@ -14,7 +14,7 @@ const clanStats = {
     lunarPoints: 1225,
 
     // Alumni count (update when members leave)
-    alumniCount: 86
+    alumniCount: 93
 };
 
 // LME History Data
@@ -508,19 +508,18 @@ const alumniMembers = [
     "tonserlars", "khoprademon", "offBait", "j__d1", "13mpty", "bol4nd3ng",
     "mo265489", "Demoncracy", "StrayKucsika97", "D1L3R_PL", "4nd333", "hiimnhat",
     "Ruzagi", "NarutoUzuma", "ByRess", "Beef4Brains", "E-Duke", "bluebirds123456",
-    "2xc3", "Chumuzuke", "Coopet", "StrayCleow:)", "starbin",
-    "BOBBYJANG", "slaterhoㅣStray", "lct404", "CrackJackㅣStray", "stray|alfred",
-    "Cunner", "Shadowage", "HideOnBushs", "Asdgner", "GentleMonster", "❥Sett❥", "playerxd",
-    "AleisterCrowley", "Szoj", "Player 58934337", "OsG", "Slaterho", "CheesyBreadSticks",
-    "KusoYaroo", "cocacandy", "chiknstrip", "SmallBotoㅣStray", "Phley", "6J4", "lguinily",
-    "Mclovin404", "Hiryu69", "swifft", "WeirdPlays", "mc2028.",
-    "命 Waiora癒", "аіко","HannaH","♙Jojo♔",
-    "SUJAY", "Pookaz", "Hanter007", "MrPlusUltra","魂Hobin357死","Lemminkäinen",
-    "KingRizzle", "Epic|W", "N0M3rcy", "bimbabo", "Player113322", "Player 32236991", "Christofire", "TieForFirstYo", "THJF1948ㅣStray", "fesl", "MMM|Mina475", "Rėtrø", "GG║BG2020",
-    "b0ss",
-    "Zveryok",
-    "datamaster",
-    "Koncalaz","ergiangi",
+    "2xc3", "Chumuzuke", "Coopet", "StrayCleow:)", "starbin", "BOBBYJANG",
+    "slaterhoㅣStray", "lct404", "CrackJackㅣStray", "stray|alfred", "Cunner", "Shadowage",
+    "HideOnBushs", "Asdgner", "GentleMonster", "❥Sett❥", "playerxd", "AleisterCrowley",
+    "Szoj", "Player 58934337", "OsG", "Slaterho", "CheesyBreadSticks", "KusoYaroo",
+    "cocacandy", "chiknstrip", "SmallBotoㅣStray", "Phley", "6J4", "lguinily",
+    "Mclovin404", "Hiryu69", "swifft", "WeirdPlays", "mc2028.", "命 Waiora癒",
+    "аіко", "HannaH", "♙Jojo♔", "SUJAY", "Pookaz", "Hanter007",
+    "MrPlusUltra", "魂Hobin357死", "Lemminkäinen", "KingRizzle", "Epic|W", "N0M3rcy",
+    "bimbabo", "Player113322", "Player 32236991", "Christofire", "TieForFirstYo", "THJF1948ㅣStray",
+    "fesl", "MMM|Mina475", "Rėtrø", "GG║BG2020", "b0ss", "Zveryok",
+    "datamaster", "Koncalaz", "ergiangi", "Rzzza", "EMBALOCO", "Bensayyten",
+    "Player 78792329", "HonoraryCurve51", "BIRB",
 ];
 
 // Export for use in main application
