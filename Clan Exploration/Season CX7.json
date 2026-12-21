@@ -248,8 +248,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-21T10:48:14.441173+11:00",
-    "total": 105800,
+    "updatedAt": "2026-12-21T11:48:23.590483+11:00",
+    "total": 106600,
     "members": [
       {
         "uid": 29321884,
@@ -330,16 +330,16 @@
         "score": 2800
       },
       {
-        "uid": 59566866,
-        "name": "FlyingDutchy",
-        "rank": 14,
-        "score": 2400
-      },
-      {
         "uid": 64676255,
         "name": "盾Heathcliff剣",
+        "rank": 14,
+        "score": 2800
+      },
+      {
+        "uid": 59566866,
+        "name": "FlyingDutchy",
         "rank": 15,
-        "score": 2400
+        "score": 2800
       },
       {
         "uid": 83861839,
