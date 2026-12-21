@@ -3,10 +3,10 @@
   "startAt": "2026-12-22T03:00:00+11:00",
   "endAt": "2027-01-05T02:59:59+11:00",
   "max": 1200,
-  "total": 269,
-  "nodesDone": 9,
+  "total": 333,
+  "nodesDone": 11,
   "nodes": 40,
-  "updatedAt": "2026-12-22T05:10:03.045676+11:00",
+  "updatedAt": "2026-12-22T07:10:05.061130+11:00",
   "members": [
     {
       "uid": 29321884,
@@ -15,70 +15,82 @@
       "rank": 1
     },
     {
+      "uid": 60687252,
+      "name": "һan",
+      "points": 32,
+      "rank": 2
+    },
+    {
+      "uid": 83339881,
+      "name": "Fl3xas",
+      "points": 31,
+      "rank": 4
+    },
+    {
       "uid": 83861839,
       "name": "groggen",
       "points": 31,
-      "rank": 2
+      "rank": 3
     },
     {
       "uid": 66607264,
       "name": "Player 66607264",
       "points": 30,
-      "rank": 5
+      "rank": 7
     },
     {
       "uid": 108860725,
       "name": "RetinaDNA",
       "points": 30,
-      "rank": 3
+      "rank": 5
     },
     {
       "uid": 100876140,
       "name": "Scoundrel536",
       "points": 30,
-      "rank": 4
+      "rank": 6
     },
     {
       "uid": 75174428,
       "name": "PastalaVista",
       "points": 26,
-      "rank": 6
+      "rank": 8
     },
     {
       "uid": 87954282,
       "name": "SngphO",
       "points": 25,
-      "rank": 7
+      "rank": 9
     },
     {
       "uid": 64676255,
       "name": "盾Heathcliff剣",
-      "points": 24,
-      "rank": 8
+      "points": 25,
+      "rank": 10
     },
     {
       "uid": 30658936,
       "name": "Gritchen",
       "points": 12,
-      "rank": 9
+      "rank": 11
     },
     {
       "uid": 64159848,
       "name": "forestclan",
       "points": 11,
-      "rank": 10
+      "rank": 12
     },
     {
       "uid": 10754439,
       "name": "HakiLuffy",
       "points": 10,
-      "rank": 11
+      "rank": 13
     },
     {
       "uid": 27113479,
       "name": "silverxz",
       "points": 5,
-      "rank": 12
+      "rank": 14
     }
   ],
   "notPlayed": [
@@ -99,10 +111,6 @@
       "name": "BobBobberson"
     },
     {
-      "uid": "29904762",
-      "name": "Cheeselife"
-    },
-    {
       "uid": "80972473",
       "name": "Cunner88"
     },
@@ -113,10 +121,6 @@
     {
       "uid": "11463573",
       "name": "faxnem"
-    },
-    {
-      "uid": "83339881",
-      "name": "Fl3xas"
     },
     {
       "uid": "59566866",
@@ -175,10 +179,6 @@
       "name": "VictorMolusco"
     },
     {
-      "uid": "60687252",
-      "name": "һan"
-    },
-    {
       "uid": "40001195",
       "name": "Ӂ-ShhImB☆tm☆n"
     },
@@ -199,6 +199,10 @@
     {
       "at": "2026-12-22T05:10:03.045676+11:00",
       "total": 269
+    },
+    {
+      "at": "2026-12-22T07:10:05.061130+11:00",
+      "total": 333
     }
   ]
 }
