@@ -3,16 +3,82 @@
   "startAt": "2026-12-22T03:00:00+11:00",
   "endAt": "2027-01-05T02:59:59+11:00",
   "max": 1200,
-  "total": 11,
-  "nodesDone": 0,
+  "total": 269,
+  "nodesDone": 9,
   "nodes": 40,
-  "updatedAt": "2026-12-22T03:10:01.028438+11:00",
+  "updatedAt": "2026-12-22T05:10:03.045676+11:00",
   "members": [
+    {
+      "uid": 29321884,
+      "name": "RABBIT5",
+      "points": 34,
+      "rank": 1
+    },
+    {
+      "uid": 83861839,
+      "name": "groggen",
+      "points": 31,
+      "rank": 2
+    },
+    {
+      "uid": 66607264,
+      "name": "Player 66607264",
+      "points": 30,
+      "rank": 5
+    },
     {
       "uid": 108860725,
       "name": "RetinaDNA",
+      "points": 30,
+      "rank": 3
+    },
+    {
+      "uid": 100876140,
+      "name": "Scoundrel536",
+      "points": 30,
+      "rank": 4
+    },
+    {
+      "uid": 75174428,
+      "name": "PastalaVista",
+      "points": 26,
+      "rank": 6
+    },
+    {
+      "uid": 87954282,
+      "name": "SngphO",
+      "points": 25,
+      "rank": 7
+    },
+    {
+      "uid": 64676255,
+      "name": "盾Heathcliff剣",
+      "points": 24,
+      "rank": 8
+    },
+    {
+      "uid": 30658936,
+      "name": "Gritchen",
+      "points": 12,
+      "rank": 9
+    },
+    {
+      "uid": 64159848,
+      "name": "forestclan",
       "points": 11,
-      "rank": 1
+      "rank": 10
+    },
+    {
+      "uid": 10754439,
+      "name": "HakiLuffy",
+      "points": 10,
+      "rank": 11
+    },
+    {
+      "uid": 27113479,
+      "name": "silverxz",
+      "points": 5,
+      "rank": 12
     }
   ],
   "notPlayed": [
@@ -57,28 +123,12 @@
       "name": "FlyingDutchy"
     },
     {
-      "uid": "64159848",
-      "name": "forestclan"
-    },
-    {
       "uid": "119191315",
       "name": "Gol.D.蒂咪"
     },
     {
-      "uid": "30658936",
-      "name": "Gritchen"
-    },
-    {
-      "uid": "83861839",
-      "name": "groggen"
-    },
-    {
       "uid": "106162623",
       "name": "gubrax"
-    },
-    {
-      "uid": "10754439",
-      "name": "HakiLuffy"
     },
     {
       "uid": "18115624",
@@ -89,16 +139,8 @@
       "name": "p88203044"
     },
     {
-      "uid": "75174428",
-      "name": "PastalaVista"
-    },
-    {
       "uid": "42702947",
       "name": "Player 42702947"
-    },
-    {
-      "uid": "66607264",
-      "name": "Player 66607264"
     },
     {
       "uid": "80018314",
@@ -109,28 +151,12 @@
       "name": "pumpenjoe"
     },
     {
-      "uid": "29321884",
-      "name": "RABBIT5"
-    },
-    {
       "uid": "61865023",
       "name": "RexPanda"
     },
     {
       "uid": "51071110",
       "name": "samwise08"
-    },
-    {
-      "uid": "100876140",
-      "name": "Scoundrel536"
-    },
-    {
-      "uid": "27113479",
-      "name": "silverxz"
-    },
-    {
-      "uid": "87954282",
-      "name": "SngphO"
     },
     {
       "uid": "115742768",
@@ -157,10 +183,6 @@
       "name": "Ӂ-ShhImB☆tm☆n"
     },
     {
-      "uid": "64676255",
-      "name": "盾Heathcliff剣"
-    },
-    {
       "uid": "87244358",
       "name": "神Sterben死"
     }
@@ -168,11 +190,15 @@
   "rankingBehind": 0,
   "leftPoints": 0,
   "gapSince": null,
-  "gapValue": 0,
+  "gapValue": 1,
   "history": [
     {
       "at": "2026-12-22T03:10:01.028438+11:00",
       "total": 11
+    },
+    {
+      "at": "2026-12-22T05:10:03.045676+11:00",
+      "total": 269
     }
   ]
 }
