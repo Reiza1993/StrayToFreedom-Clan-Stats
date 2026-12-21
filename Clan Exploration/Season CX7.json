@@ -248,14 +248,14 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-22T03:35:14.149596+11:00",
-    "total": 116800,
+    "updatedAt": "2026-12-22T04:35:21.575924+11:00",
+    "total": 118500,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 10900
+        "score": 11200
       },
       {
         "uid": 36484758,
@@ -267,13 +267,13 @@
         "uid": 66607264,
         "name": null,
         "rank": 3,
-        "score": 8900
+        "score": 9300
       },
       {
         "uid": 103516442,
         "name": "DAYO-P",
         "rank": 4,
-        "score": 7900
+        "score": 8000
       },
       {
         "uid": 18115624,
@@ -291,7 +291,7 @@
         "uid": 10754439,
         "name": "HakiLuffy",
         "rank": 7,
-        "score": 6200
+        "score": 6300
       },
       {
         "uid": 26277677,
@@ -324,68 +324,68 @@
         "score": 3200
       },
       {
+        "uid": 64676255,
+        "name": "盾Heathcliff剣",
+        "rank": 13,
+        "score": 3200
+      },
+      {
         "uid": 83339881,
         "name": "Fl3xas",
-        "rank": 13,
+        "rank": 14,
         "score": 2900
       },
       {
         "uid": 42702947,
         "name": null,
-        "rank": 14,
-        "score": 2800
-      },
-      {
-        "uid": 64676255,
-        "name": "盾Heathcliff剣",
         "rank": 15,
         "score": 2800
       },
       {
+        "uid": 70603922,
+        "name": "BlackFlamE",
+        "rank": 16,
+        "score": 2400
+      },
+      {
         "uid": 83861839,
         "name": "groggen",
-        "rank": 16,
+        "rank": 17,
         "score": 2300
       },
       {
         "uid": 11463573,
         "name": "faxnem",
-        "rank": 17,
+        "rank": 18,
         "score": 2300
       },
       {
         "uid": 64159848,
         "name": "forestclan",
-        "rank": 18,
+        "rank": 19,
         "score": 2200
       },
       {
         "uid": 119191315,
         "name": "Gol.D.蒂咪",
-        "rank": 19,
+        "rank": 20,
         "score": 2100
       },
       {
         "uid": 100876140,
         "name": "Scoundrel536",
-        "rank": 20,
+        "rank": 21,
         "score": 2000
       },
       {
         "uid": 87244358,
         "name": "神Sterben死",
-        "rank": 21,
+        "rank": 22,
         "score": 2000
       },
       {
         "uid": 51071110,
         "name": "samwise08",
-        "rank": 22,
-        "score": 2000
-      },
-      {
-        "uid": 70603922,
-        "name": "BlackFlamE",
         "rank": 23,
         "score": 2000
       },
