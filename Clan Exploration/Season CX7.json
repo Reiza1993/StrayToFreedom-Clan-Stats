@@ -248,8 +248,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-21T19:34:16.783008+11:00",
-    "total": 112200,
+    "updatedAt": "2026-12-21T20:34:23.949238+11:00",
+    "total": 113100,
     "members": [
       {
         "uid": 29321884,
@@ -273,13 +273,13 @@
         "uid": 103516442,
         "name": "DAYO-P",
         "rank": 4,
-        "score": 7500
+        "score": 7600
       },
       {
         "uid": 18115624,
         "name": "Oopsie-Daisy",
         "rank": 5,
-        "score": 6400
+        "score": 6800
       },
       {
         "uid": 112772047,
@@ -318,26 +318,26 @@
         "score": 3200
       },
       {
+        "uid": 59566866,
+        "name": "FlyingDutchy",
+        "rank": 12,
+        "score": 3200
+      },
+      {
         "uid": 83339881,
         "name": "Fl3xas",
-        "rank": 12,
+        "rank": 13,
         "score": 2900
       },
       {
         "uid": 42702947,
         "name": null,
-        "rank": 13,
+        "rank": 14,
         "score": 2800
       },
       {
         "uid": 64676255,
         "name": "盾Heathcliff剣",
-        "rank": 14,
-        "score": 2800
-      },
-      {
-        "uid": 59566866,
-        "name": "FlyingDutchy",
         "rank": 15,
         "score": 2800
       },
