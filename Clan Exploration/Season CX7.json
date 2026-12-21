@@ -248,8 +248,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-22T05:35:29.004029+11:00",
-    "total": 119100,
+    "updatedAt": "2026-12-22T06:35:42.088828+11:00",
+    "total": 119900,
     "members": [
       {
         "uid": 29321884,
@@ -267,7 +267,7 @@
         "uid": 66607264,
         "name": null,
         "rank": 3,
-        "score": 9300
+        "score": 9700
       },
       {
         "uid": 103516442,
@@ -330,16 +330,16 @@
         "score": 3200
       },
       {
-        "uid": 83339881,
-        "name": "Fl3xas",
-        "rank": 14,
-        "score": 2900
-      },
-      {
         "uid": 42702947,
         "name": null,
+        "rank": 14,
+        "score": 3200
+      },
+      {
+        "uid": 83339881,
+        "name": "Fl3xas",
         "rank": 15,
-        "score": 2800
+        "score": 2900
       },
       {
         "uid": 70603922,
@@ -472,17 +472,11 @@
         "name": "gubrax",
         "rank": 37,
         "score": 0
-      },
-      {
-        "uid": 29904762,
-        "name": "Cheeselife",
-        "rank": 38,
-        "score": 0
       }
     ]
   },
   "cxBoss": {
-    "updatedAt": "2026-12-22T05:35:29.004029+11:00",
+    "updatedAt": "2026-12-22T06:35:42.088828+11:00",
     "total": 26850,
     "members": [
       {
@@ -705,12 +699,6 @@
         "uid": 59566866,
         "name": "FlyingDutchy",
         "rank": 37,
-        "score": 0
-      },
-      {
-        "uid": 29904762,
-        "name": "Cheeselife",
-        "rank": 38,
         "score": 0
       }
     ]
