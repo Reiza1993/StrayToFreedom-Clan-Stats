@@ -248,20 +248,20 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-22T09:33:03.170504+11:00",
-    "total": 122100,
+    "updatedAt": "2026-12-22T10:33:10.418183+11:00",
+    "total": 123200,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 11600
+        "score": 11900
       },
       {
         "uid": 36484758,
         "name": "Belthazar",
         "rank": 2,
-        "score": 10600
+        "score": 11000
       },
       {
         "uid": 66607264,
@@ -279,7 +279,7 @@
         "uid": 18115624,
         "name": "Oopsie-Daisy",
         "rank": 5,
-        "score": 7600
+        "score": 8000
       },
       {
         "uid": 112772047,
@@ -472,11 +472,17 @@
         "name": "gubrax",
         "rank": 37,
         "score": 0
+      },
+      {
+        "uid": 107800537,
+        "name": "xSurgeonOfDeathx",
+        "rank": 38,
+        "score": 0
       }
     ]
   },
   "cxBoss": {
-    "updatedAt": "2026-12-22T06:35:42.088828+11:00",
+    "updatedAt": "2026-12-22T10:33:10.418183+11:00",
     "total": 26850,
     "members": [
       {
@@ -699,6 +705,12 @@
         "uid": 59566866,
         "name": "FlyingDutchy",
         "rank": 37,
+        "score": 0
+      },
+      {
+        "uid": 107800537,
+        "name": "xSurgeonOfDeathx",
+        "rank": 38,
         "score": 0
       }
     ]
