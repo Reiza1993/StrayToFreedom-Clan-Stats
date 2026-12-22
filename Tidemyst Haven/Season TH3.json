@@ -3,10 +3,10 @@
   "startAt": "2026-12-22T03:00:00+11:00",
   "endAt": "2027-01-05T02:59:59+11:00",
   "max": 1200,
-  "total": 860,
+  "total": 866,
   "nodesDone": 28,
   "nodes": 40,
-  "updatedAt": "2026-12-23T07:10:29.376187+11:00",
+  "updatedAt": "2026-12-23T09:10:31.393665+11:00",
   "members": [
     {
       "uid": 87954282,
@@ -33,6 +33,12 @@
       "rank": 5
     },
     {
+      "uid": 64159848,
+      "name": "forestclan",
+      "points": 31,
+      "rank": 7
+    },
+    {
       "uid": 83861839,
       "name": "groggen",
       "points": 31,
@@ -48,114 +54,108 @@
       "uid": 113690788,
       "name": "Apathy_",
       "points": 30,
-      "rank": 21
+      "rank": 22
     },
     {
       "uid": 36484758,
       "name": "Belthazar",
       "points": 30,
-      "rank": 11
+      "rank": 12
     },
     {
       "uid": 26277677,
       "name": "BobBobberson",
       "points": 30,
-      "rank": 15
+      "rank": 16
     },
     {
       "uid": 80972473,
       "name": "Cunner88",
       "points": 30,
-      "rank": 13
+      "rank": 14
     },
     {
       "uid": 59566866,
       "name": "FlyingDutchy",
       "points": 30,
-      "rank": 20
+      "rank": 21
     },
     {
       "uid": 30658936,
       "name": "Gritchen",
       "points": 30,
-      "rank": 12
+      "rank": 13
     },
     {
       "uid": 106162623,
       "name": "gubrax",
       "points": 30,
-      "rank": 19
+      "rank": 20
     },
     {
       "uid": 10754439,
       "name": "HakiLuffy",
       "points": 30,
-      "rank": 22
+      "rank": 23
     },
     {
       "uid": 66607264,
       "name": "Player 66607264",
       "points": 30,
-      "rank": 9
+      "rank": 10
     },
     {
       "uid": 108860725,
       "name": "RetinaDNA",
       "points": 30,
-      "rank": 7
+      "rank": 8
     },
     {
       "uid": 61865023,
       "name": "RexPanda",
       "points": 30,
-      "rank": 17
+      "rank": 18
     },
     {
       "uid": 51071110,
       "name": "samwise08",
       "points": 30,
-      "rank": 18
+      "rank": 19
     },
     {
       "uid": 100876140,
       "name": "Scoundrel536",
       "points": 30,
-      "rank": 8
+      "rank": 9
     },
     {
       "uid": 112772047,
       "name": "VictorMolusco",
       "points": 30,
-      "rank": 16
+      "rank": 17
     },
     {
       "uid": 64676255,
       "name": "盾Heathcliff剣",
       "points": 30,
-      "rank": 14
+      "rank": 15
     },
     {
       "uid": 87244358,
       "name": "神Sterben死",
       "points": 30,
-      "rank": 10
+      "rank": 11
     },
     {
       "uid": 35869301,
       "name": "Toddlerr",
       "points": 27,
-      "rank": 23
+      "rank": 24
     },
     {
       "uid": 75174428,
       "name": "PastalaVista",
       "points": 26,
-      "rank": 24
-    },
-    {
-      "uid": 64159848,
-      "name": "forestclan",
-      "points": 25,
       "rank": 25
     },
     {
@@ -283,6 +283,10 @@
     {
       "at": "2026-12-23T07:10:29.376187+11:00",
       "total": 860
+    },
+    {
+      "at": "2026-12-23T09:10:31.393665+11:00",
+      "total": 866
     }
   ]
 }
