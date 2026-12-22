@@ -248,8 +248,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-22T10:33:10.418183+11:00",
-    "total": 123200,
+    "updatedAt": "2026-12-22T11:33:17.903879+11:00",
+    "total": 124400,
     "members": [
       {
         "uid": 29321884,
@@ -267,7 +267,7 @@
         "uid": 66607264,
         "name": null,
         "rank": 3,
-        "score": 9700
+        "score": 10100
       },
       {
         "uid": 103516442,
@@ -285,7 +285,7 @@
         "uid": 112772047,
         "name": "VictorMolusco",
         "rank": 6,
-        "score": 6600
+        "score": 7000
       },
       {
         "uid": 10754439,
@@ -294,16 +294,16 @@
         "score": 6300
       },
       {
-        "uid": 79510960,
-        "name": "theLP",
-        "rank": 8,
-        "score": 5500
-      },
-      {
         "uid": 26277677,
         "name": "BobBobberson",
+        "rank": 8,
+        "score": 5800
+      },
+      {
+        "uid": 79510960,
+        "name": "theLP",
         "rank": 9,
-        "score": 5400
+        "score": 5500
       },
       {
         "uid": 108860725,
