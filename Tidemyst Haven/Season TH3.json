@@ -3,10 +3,10 @@
   "startAt": "2026-12-22T03:00:00+11:00",
   "endAt": "2027-01-05T02:59:59+11:00",
   "max": 1200,
-  "total": 578,
-  "nodesDone": 18,
+  "total": 647,
+  "nodesDone": 21,
   "nodes": 40,
-  "updatedAt": "2026-12-22T11:10:09.095742+11:00",
+  "updatedAt": "2026-12-22T13:10:11.120739+11:00",
   "members": [
     {
       "uid": 87954282,
@@ -81,6 +81,18 @@
       "rank": 7
     },
     {
+      "uid": 61865023,
+      "name": "RexPanda",
+      "points": 30,
+      "rank": 17
+    },
+    {
+      "uid": 51071110,
+      "name": "samwise08",
+      "points": 30,
+      "rank": 18
+    },
+    {
       "uid": 100876140,
       "name": "Scoundrel536",
       "points": 30,
@@ -108,37 +120,37 @@
       "uid": 75174428,
       "name": "PastalaVista",
       "points": 26,
-      "rank": 17
+      "rank": 19
     },
     {
       "uid": 18115624,
       "name": "Oopsie-Daisy",
       "points": 22,
-      "rank": 18
+      "rank": 20
     },
     {
       "uid": 64159848,
       "name": "forestclan",
-      "points": 13,
-      "rank": 19
+      "points": 17,
+      "rank": 21
     },
     {
       "uid": 10754439,
       "name": "HakiLuffy",
-      "points": 10,
-      "rank": 20
+      "points": 15,
+      "rank": 22
     },
     {
       "uid": 11463573,
       "name": "faxnem",
       "points": 6,
-      "rank": 21
+      "rank": 23
     },
     {
       "uid": 27113479,
       "name": "silverxz",
       "points": 5,
-      "rank": 22
+      "rank": 24
     }
   ],
   "notPlayed": [
@@ -183,14 +195,6 @@
       "name": "pumpenjoe"
     },
     {
-      "uid": "61865023",
-      "name": "RexPanda"
-    },
-    {
-      "uid": "51071110",
-      "name": "samwise08"
-    },
-    {
       "uid": "79510960",
       "name": "theLP"
     },
@@ -231,6 +235,10 @@
     {
       "at": "2026-12-22T11:10:09.095742+11:00",
       "total": 578
+    },
+    {
+      "at": "2026-12-22T13:10:11.120739+11:00",
+      "total": 647
     }
   ]
 }
