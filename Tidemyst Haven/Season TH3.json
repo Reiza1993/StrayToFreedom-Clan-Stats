@@ -3,10 +3,10 @@
   "startAt": "2026-12-22T03:00:00+11:00",
   "endAt": "2027-01-05T02:59:59+11:00",
   "max": 1200,
-  "total": 672,
-  "nodesDone": 21,
+  "total": 730,
+  "nodesDone": 23,
   "nodes": 40,
-  "updatedAt": "2026-12-22T17:10:15.241429+11:00",
+  "updatedAt": "2026-12-22T19:10:17.270408+11:00",
   "members": [
     {
       "uid": 87954282,
@@ -69,6 +69,12 @@
       "rank": 12
     },
     {
+      "uid": 106162623,
+      "name": "gubrax",
+      "points": 30,
+      "rank": 19
+    },
+    {
       "uid": 66607264,
       "name": "Player 66607264",
       "points": 30,
@@ -117,46 +123,52 @@
       "rank": 10
     },
     {
+      "uid": 35869301,
+      "name": "Toddlerr",
+      "points": 27,
+      "rank": 20
+    },
+    {
       "uid": 75174428,
       "name": "PastalaVista",
       "points": 26,
-      "rank": 19
+      "rank": 21
     },
     {
       "uid": 64159848,
       "name": "forestclan",
       "points": 22,
-      "rank": 21
+      "rank": 23
     },
     {
       "uid": 18115624,
       "name": "Oopsie-Daisy",
       "points": 22,
-      "rank": 20
+      "rank": 22
     },
     {
       "uid": 10754439,
       "name": "HakiLuffy",
-      "points": 18,
-      "rank": 22
+      "points": 19,
+      "rank": 24
     },
     {
       "uid": 80018314,
       "name": "Player 80018314",
       "points": 15,
-      "rank": 23
+      "rank": 25
     },
     {
       "uid": 11463573,
       "name": "faxnem",
       "points": 6,
-      "rank": 24
+      "rank": 26
     },
     {
       "uid": 27113479,
       "name": "silverxz",
       "points": 5,
-      "rank": 25
+      "rank": 27
     }
   ],
   "notPlayed": [
@@ -181,10 +193,6 @@
       "name": "Gol.D.蒂咪"
     },
     {
-      "uid": "106162623",
-      "name": "gubrax"
-    },
-    {
       "uid": "88203044",
       "name": "p88203044"
     },
@@ -201,10 +209,6 @@
       "name": "theLP"
     },
     {
-      "uid": "35869301",
-      "name": "Toddlerr"
-    },
-    {
       "uid": "107800537",
       "name": "xSurgeonOfDeathx"
     },
@@ -213,8 +217,8 @@
       "name": "Ӂ-ShhImB☆tm☆n"
     }
   ],
-  "rankingBehind": 4,
-  "leftPoints": 0,
+  "rankingBehind": 0,
+  "leftPoints": 4,
   "gapSince": "2026-12-22T17:10:15.241429+11:00",
   "gapValue": 4,
   "history": [
@@ -249,6 +253,10 @@
     {
       "at": "2026-12-22T17:10:15.241429+11:00",
       "total": 672
+    },
+    {
+      "at": "2026-12-22T19:10:17.270408+11:00",
+      "total": 730
     }
   ]
 }
