@@ -248,14 +248,14 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-23T03:35:20.410113+11:00",
-    "total": 134200,
+    "updatedAt": "2026-12-23T04:35:29.097563+11:00",
+    "total": 135900,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 13200
+        "score": 13300
       },
       {
         "uid": 36484758,
@@ -267,7 +267,7 @@
         "uid": 66607264,
         "name": null,
         "rank": 3,
-        "score": 10500
+        "score": 10900
       },
       {
         "uid": 103516442,
@@ -282,16 +282,16 @@
         "score": 8400
       },
       {
-        "uid": 10754439,
-        "name": "HakiLuffy",
-        "rank": 6,
-        "score": 8000
-      },
-      {
         "uid": 112772047,
         "name": "VictorMolusco",
+        "rank": 6,
+        "score": 8100
+      },
+      {
+        "uid": 10754439,
+        "name": "HakiLuffy",
         "rank": 7,
-        "score": 7700
+        "score": 8000
       },
       {
         "uid": 26277677,
@@ -396,22 +396,22 @@
         "score": 2000
       },
       {
-        "uid": 113690788,
-        "name": "Apathy_",
+        "uid": 75174428,
+        "name": "PastalaVista",
         "rank": 25,
-        "score": 1800
+        "score": 2000
       },
       {
         "uid": 80018314,
         "name": null,
         "rank": 26,
-        "score": 1600
+        "score": 2000
       },
       {
-        "uid": 75174428,
-        "name": "PastalaVista",
+        "uid": 113690788,
+        "name": "Apathy_",
         "rank": 27,
-        "score": 1600
+        "score": 1800
       },
       {
         "uid": 80972473,
