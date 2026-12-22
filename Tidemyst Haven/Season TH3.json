@@ -3,10 +3,10 @@
   "startAt": "2026-12-22T03:00:00+11:00",
   "endAt": "2027-01-05T02:59:59+11:00",
   "max": 1200,
-  "total": 835,
-  "nodesDone": 26,
+  "total": 839,
+  "nodesDone": 27,
   "nodes": 40,
-  "updatedAt": "2026-12-23T03:10:25.342244+11:00",
+  "updatedAt": "2026-12-23T05:10:27.359650+11:00",
   "members": [
     {
       "uid": 87954282,
@@ -153,22 +153,22 @@
       "rank": 24
     },
     {
-      "uid": 70603922,
-      "name": "BlackFlamE",
-      "points": 23,
+      "uid": 64159848,
+      "name": "forestclan",
+      "points": 25,
       "rank": 25
     },
     {
-      "uid": 64159848,
-      "name": "forestclan",
-      "points": 22,
-      "rank": 27
+      "uid": 70603922,
+      "name": "BlackFlamE",
+      "points": 23,
+      "rank": 26
     },
     {
       "uid": 18115624,
       "name": "Oopsie-Daisy",
       "points": 22,
-      "rank": 26
+      "rank": 27
     },
     {
       "uid": 80018314,
@@ -225,10 +225,10 @@
       "name": "Ӂ-ShhImB☆tm☆n"
     }
   ],
-  "rankingBehind": 0,
+  "rankingBehind": 3,
   "leftPoints": 0,
-  "gapSince": null,
-  "gapValue": 2,
+  "gapSince": "2026-12-23T05:10:27.359650+11:00",
+  "gapValue": 3,
   "history": [
     {
       "at": "2026-12-22T03:10:01.028438+11:00",
@@ -273,6 +273,10 @@
     {
       "at": "2026-12-22T23:10:21.297962+11:00",
       "total": 835
+    },
+    {
+      "at": "2026-12-23T05:10:27.359650+11:00",
+      "total": 839
     }
   ]
 }
