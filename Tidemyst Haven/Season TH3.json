@@ -3,10 +3,10 @@
   "startAt": "2026-12-22T03:00:00+11:00",
   "endAt": "2027-01-05T02:59:59+11:00",
   "max": 1200,
-  "total": 662,
+  "total": 672,
   "nodesDone": 21,
   "nodes": 40,
-  "updatedAt": "2026-12-22T15:10:13.224091+11:00",
+  "updatedAt": "2026-12-22T17:10:15.241429+11:00",
   "members": [
     {
       "uid": 87954282,
@@ -123,21 +123,21 @@
       "rank": 19
     },
     {
+      "uid": 64159848,
+      "name": "forestclan",
+      "points": 22,
+      "rank": 21
+    },
+    {
       "uid": 18115624,
       "name": "Oopsie-Daisy",
       "points": 22,
       "rank": 20
     },
     {
-      "uid": 64159848,
-      "name": "forestclan",
-      "points": 17,
-      "rank": 21
-    },
-    {
       "uid": 10754439,
       "name": "HakiLuffy",
-      "points": 15,
+      "points": 18,
       "rank": 22
     },
     {
@@ -213,10 +213,10 @@
       "name": "Ӂ-ShhImB☆tm☆n"
     }
   ],
-  "rankingBehind": 0,
+  "rankingBehind": 4,
   "leftPoints": 0,
-  "gapSince": null,
-  "gapValue": 2,
+  "gapSince": "2026-12-22T17:10:15.241429+11:00",
+  "gapValue": 4,
   "history": [
     {
       "at": "2026-12-22T03:10:01.028438+11:00",
@@ -245,6 +245,10 @@
     {
       "at": "2026-12-22T15:10:13.224091+11:00",
       "total": 662
+    },
+    {
+      "at": "2026-12-22T17:10:15.241429+11:00",
+      "total": 672
     }
   ]
 }
