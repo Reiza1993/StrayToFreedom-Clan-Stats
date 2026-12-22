@@ -248,14 +248,14 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-22T11:33:17.903879+11:00",
-    "total": 124400,
+    "updatedAt": "2026-12-22T12:33:25.764955+11:00",
+    "total": 124900,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 11900
+        "score": 12000
       },
       {
         "uid": 36484758,
@@ -291,7 +291,7 @@
         "uid": 10754439,
         "name": "HakiLuffy",
         "rank": 7,
-        "score": 6300
+        "score": 6700
       },
       {
         "uid": 26277677,
@@ -482,8 +482,8 @@
     ]
   },
   "cxBoss": {
-    "updatedAt": "2026-12-22T10:33:10.418183+11:00",
-    "total": 26850,
+    "updatedAt": "2026-12-22T12:33:25.764955+11:00",
+    "total": 26864,
     "members": [
       {
         "uid": 60687252,
@@ -570,28 +570,28 @@
         "score": 803
       },
       {
+        "uid": 10754439,
+        "name": "HakiLuffy",
+        "rank": 15,
+        "score": 795
+      },
+      {
         "uid": 30658936,
         "name": "Gritchen",
-        "rank": 15,
+        "rank": 16,
         "score": 789
       },
       {
         "uid": 61865023,
         "name": "RexPanda",
-        "rank": 16,
+        "rank": 17,
         "score": 789
       },
       {
         "uid": 88203044,
         "name": "p88203044",
-        "rank": 17,
-        "score": 786
-      },
-      {
-        "uid": 10754439,
-        "name": "HakiLuffy",
         "rank": 18,
-        "score": 781
+        "score": 786
       },
       {
         "uid": 106162623,
