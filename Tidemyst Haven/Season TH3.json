@@ -3,10 +3,10 @@
   "startAt": "2026-12-22T03:00:00+11:00",
   "endAt": "2027-01-05T02:59:59+11:00",
   "max": 1200,
-  "total": 730,
-  "nodesDone": 23,
+  "total": 824,
+  "nodesDone": 26,
   "nodes": 40,
-  "updatedAt": "2026-12-22T19:10:17.270408+11:00",
+  "updatedAt": "2026-12-22T21:10:19.286107+11:00",
   "members": [
     {
       "uid": 87954282,
@@ -45,6 +45,12 @@
       "rank": 6
     },
     {
+      "uid": 113690788,
+      "name": "Apathy_",
+      "points": 30,
+      "rank": 21
+    },
+    {
       "uid": 36484758,
       "name": "Belthazar",
       "points": 30,
@@ -63,6 +69,12 @@
       "rank": 13
     },
     {
+      "uid": 59566866,
+      "name": "FlyingDutchy",
+      "points": 30,
+      "rank": 20
+    },
+    {
       "uid": 30658936,
       "name": "Gritchen",
       "points": 30,
@@ -73,6 +85,12 @@
       "name": "gubrax",
       "points": 30,
       "rank": 19
+    },
+    {
+      "uid": 10754439,
+      "name": "HakiLuffy",
+      "points": 30,
+      "rank": 22
     },
     {
       "uid": 66607264,
@@ -126,67 +144,55 @@
       "uid": 35869301,
       "name": "Toddlerr",
       "points": 27,
-      "rank": 20
+      "rank": 23
     },
     {
       "uid": 75174428,
       "name": "PastalaVista",
       "points": 26,
-      "rank": 21
+      "rank": 24
+    },
+    {
+      "uid": 70603922,
+      "name": "BlackFlamE",
+      "points": 23,
+      "rank": 25
     },
     {
       "uid": 64159848,
       "name": "forestclan",
       "points": 22,
-      "rank": 23
+      "rank": 27
     },
     {
       "uid": 18115624,
       "name": "Oopsie-Daisy",
       "points": 22,
-      "rank": 22
-    },
-    {
-      "uid": 10754439,
-      "name": "HakiLuffy",
-      "points": 19,
-      "rank": 24
+      "rank": 26
     },
     {
       "uid": 80018314,
       "name": "Player 80018314",
       "points": 15,
-      "rank": 25
+      "rank": 28
     },
     {
       "uid": 11463573,
       "name": "faxnem",
       "points": 6,
-      "rank": 26
+      "rank": 29
     },
     {
       "uid": 27113479,
       "name": "silverxz",
       "points": 5,
-      "rank": 27
+      "rank": 30
     }
   ],
   "notPlayed": [
     {
-      "uid": "113690788",
-      "name": "Apathy_"
-    },
-    {
-      "uid": "70603922",
-      "name": "BlackFlamE"
-    },
-    {
       "uid": "103516442",
       "name": "DAYO-P"
-    },
-    {
-      "uid": "59566866",
-      "name": "FlyingDutchy"
     },
     {
       "uid": "119191315",
@@ -257,6 +263,10 @@
     {
       "at": "2026-12-22T19:10:17.270408+11:00",
       "total": 730
+    },
+    {
+      "at": "2026-12-22T21:10:19.286107+11:00",
+      "total": 824
     }
   ]
 }
