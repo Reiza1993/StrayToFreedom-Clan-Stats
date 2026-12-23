@@ -248,8 +248,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-23T18:45:15.568955+11:00",
-    "total": 146400,
+    "updatedAt": "2026-12-23T19:45:22.180634+11:00",
+    "total": 147100,
     "members": [
       {
         "uid": 29321884,
@@ -291,7 +291,7 @@
         "uid": 10754439,
         "name": "HakiLuffy",
         "rank": 7,
-        "score": 8600
+        "score": 8900
       },
       {
         "uid": 26277677,
@@ -306,20 +306,20 @@
         "score": 6300
       },
       {
+        "uid": 59566866,
+        "name": "FlyingDutchy",
+        "rank": 10,
+        "score": 4800
+      },
+      {
         "uid": 64676255,
         "name": "盾Heathcliff剣",
-        "rank": 10,
+        "rank": 11,
         "score": 4700
       },
       {
         "uid": 108860725,
         "name": "RetinaDNA",
-        "rank": 11,
-        "score": 4400
-      },
-      {
-        "uid": 59566866,
-        "name": "FlyingDutchy",
         "rank": 12,
         "score": 4400
       },
