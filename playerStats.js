@@ -1,6 +1,6 @@
 // playerStats.js
 // Freedomˢᵗʳᵃʸ — Roster / Identity (from clan roster fetch)
-// Last Updated: 2026-12-17
+// Last Updated: 2026-12-24
 // Keys are real account IDs from the clan roster fetch.
 // TODO: roleTier/role are not yet reverse-engineered from the clan API
 // response - both are written as null below. Fill them in manually (or
@@ -8,13 +8,13 @@
 const playerStats = {
     current: {
         "100876140": {
-            "atk": 3006569,
+            "atk": 3045270,
             "name": "Scoundrel536",
             "role": "Member",
             "roleTier": null
         },
         "103516442": {
-            "atk": 3482679,
+            "atk": 3490939,
             "name": "DAYO-P",
             "role": "Glory Member",
             "roleTier": null
@@ -26,37 +26,43 @@ const playerStats = {
             "roleTier": null
         },
         "10754439": {
-            "atk": 2514260,
+            "atk": 2520721,
             "name": "HakiLuffy",
             "role": "Member",
             "roleTier": null
         },
+        "107800537": {
+            "atk": 1649979,
+            "name": "xSurgeonOfDeathx",
+            "role": "Member",
+            "roleTier": null
+        },
         "108546985": {
-            "atk": 2549751,
+            "atk": 2558234,
             "name": "pumpenjoe",
             "role": "Member",
             "roleTier": null
         },
         "108860725": {
-            "atk": 2821020,
+            "atk": 2902921,
             "name": "RetinaDNA",
             "role": "Member",
             "roleTier": null
         },
         "112772047": {
-            "atk": 1984542,
+            "atk": 2101466,
             "name": "VictorMolusco",
             "role": "Glory Member",
             "roleTier": null
         },
         "113690788": {
-            "atk": 2518672,
+            "atk": 2523448,
             "name": "Apathy_",
             "role": "Member",
             "roleTier": null
         },
         "11463573": {
-            "atk": 2113626,
+            "atk": 2102460,
             "name": "faxnem",
             "role": "Member",
             "roleTier": null
@@ -68,175 +74,163 @@ const playerStats = {
             "roleTier": null
         },
         "119191315": {
-            "atk": 2438818,
+            "atk": 2580144,
             "name": "Gol.D.蒂咪",
             "role": "Member",
             "roleTier": null
         },
         "18115624": {
-            "atk": 2710641,
+            "atk": 2715432,
             "name": "Oopsie-Daisy",
             "role": "Member",
             "roleTier": null
         },
         "26277677": {
-            "atk": 2941431,
+            "atk": 2943271,
             "name": "BobBobberson",
             "role": "Glory Member",
             "roleTier": null
         },
         "27113479": {
-            "atk": 2886013,
+            "atk": 2905253,
             "name": "silverxz",
             "role": "Member",
             "roleTier": null
         },
         "29321884": {
-            "atk": 3416037,
+            "atk": 3423795,
             "name": "RABBIT5",
             "role": "Member",
             "roleTier": null
         },
-        "29904762": {
-            "atk": 1777563,
-            "name": "Cheeselife",
-            "role": "Member",
-            "roleTier": null
-        },
         "30658936": {
-            "atk": 2592567,
+            "atk": 2596531,
             "name": "Gritchen",
             "role": "Glory Member",
             "roleTier": null
         },
         "35869301": {
-            "atk": 3115683,
+            "atk": 2902241,
             "name": "Toddlerr",
             "role": "Member",
             "roleTier": null
         },
         "36484758": {
-            "atk": 2269353,
+            "atk": 2278247,
             "name": "Belthazar",
             "role": "Member",
             "roleTier": null
         },
         "40001195": {
-            "atk": 3833658,
+            "atk": 3836133,
             "name": "Ӂ-ShhImB☆tm☆n",
             "role": "Member",
             "roleTier": null
         },
         "42702947": {
-            "atk": 1535103,
+            "atk": 1587360,
             "name": "Player 42702947",
             "role": "Member",
             "roleTier": null
         },
         "51071110": {
-            "atk": 2653659,
+            "atk": 2659070,
             "name": "samwise08",
             "role": "Member",
             "roleTier": null
         },
         "59566866": {
-            "atk": 2541728,
+            "atk": 2545927,
             "name": "FlyingDutchy",
             "role": "Member",
             "roleTier": null
         },
         "60687252": {
-            "atk": 4248869,
+            "atk": 4256000,
             "name": "һan",
             "role": "Vice-Leader",
             "roleTier": null
         },
         "61865023": {
-            "atk": 2944433,
+            "atk": 2970824,
             "name": "RexPanda",
             "role": "Member",
             "roleTier": null
         },
         "64159848": {
-            "atk": 2100191,
+            "atk": 2108745,
             "name": "forestclan",
             "role": "Member",
             "roleTier": null
         },
         "64676255": {
-            "atk": 2674318,
+            "atk": 2713063,
             "name": "盾Heathcliff剣",
             "role": "Glory Member",
             "roleTier": null
         },
         "66607264": {
-            "atk": 2884380,
+            "atk": 2887235,
             "name": "Player 66607264",
             "role": "Member",
             "roleTier": null
         },
         "70603922": {
-            "atk": 2123227,
+            "atk": 2152992,
             "name": "BlackFlamE",
             "role": "Member",
             "roleTier": null
         },
-        "72894129": {
-            "atk": 2662616,
-            "name": "NeonCBV",
-            "role": "Member",
-            "roleTier": null
-        },
         "75174428": {
-            "atk": 2418943,
+            "atk": 2425798,
             "name": "PastalaVista",
             "role": "Member",
             "roleTier": null
         },
         "79510960": {
-            "atk": 2493000,
+            "atk": 2533958,
             "name": "theLP",
             "role": "Member",
             "roleTier": null
         },
         "80018314": {
-            "atk": 2070044,
+            "atk": 2240646,
             "name": "Player 80018314",
             "role": "Glory Member",
             "roleTier": null
         },
         "80972473": {
-            "atk": 3317107,
+            "atk": 3350771,
             "name": "Cunner88",
             "role": "Vice-Leader",
             "roleTier": null
         },
         "83339881": {
-            "atk": 3796826,
+            "atk": 3813505,
             "name": "Fl3xas",
             "role": "Member",
             "roleTier": null
         },
         "83861839": {
-            "atk": 2691941,
+            "atk": 2707466,
             "name": "groggen",
             "role": "Member",
             "roleTier": null
         },
         "87244358": {
-            "atk": 3253024,
+            "atk": 3265257,
             "name": "神Sterben死",
             "role": "Leader",
             "roleTier": null
         },
         "87954282": {
-            "atk": 2726550,
+            "atk": 2806118,
             "name": "SngphO",
             "role": "Member",
             "roleTier": null
         },
         "88203044": {
-            "atk": 2625401,
+            "atk": 2616239,
             "name": "p88203044",
             "role": "Member",
             "roleTier": null
@@ -244,121 +238,121 @@ const playerStats = {
     },
     previous: {
         "100876140": {
-            "atk": 3030609
+            "atk": 3006569
         },
         "103516442": {
-            "atk": 3425279
+            "atk": 3482679
         },
         "106162623": {
             "atk": 2058547
         },
         "10754439": {
-            "atk": 2508071
+            "atk": 2514260
         },
         "108546985": {
-            "atk": 2537981
+            "atk": 2549751
         },
         "108860725": {
-            "atk": 2815970
+            "atk": 2821020
         },
         "112772047": {
-            "atk": 2052138
+            "atk": 1984542
         },
         "113690788": {
-            "atk": 2506829
+            "atk": 2518672
         },
         "11463573": {
-            "atk": 2114557
+            "atk": 2113626
         },
         "115742768": {
             "atk": 157878
         },
         "119191315": {
-            "atk": 2419718
+            "atk": 2438818
         },
         "18115624": {
-            "atk": 2689750
+            "atk": 2710641
         },
         "26277677": {
-            "atk": 2940831
+            "atk": 2941431
         },
         "27113479": {
-            "atk": 2871318
+            "atk": 2886013
         },
         "29321884": {
-            "atk": 3400075
+            "atk": 3416037
         },
         "29904762": {
             "atk": 1777563
         },
         "30658936": {
-            "atk": 2589212
+            "atk": 2592567
         },
         "35869301": {
-            "atk": 3148084
+            "atk": 3115683
         },
         "36484758": {
-            "atk": 2268540
+            "atk": 2269353
         },
         "40001195": {
-            "atk": 3852098
-        },
-        "41742773": {
-            "atk": 2511705
+            "atk": 3833658
         },
         "42702947": {
-            "atk": 1525991
+            "atk": 1535103
         },
         "51071110": {
-            "atk": 2635834
+            "atk": 2653659
         },
         "59566866": {
-            "atk": 2535302
+            "atk": 2541728
         },
         "60687252": {
-            "atk": 4238359
+            "atk": 4248869
         },
         "61865023": {
-            "atk": 2935953
+            "atk": 2944433
+        },
+        "64159848": {
+            "atk": 2100191
         },
         "64676255": {
-            "atk": 2672098
+            "atk": 2674318
         },
         "66607264": {
-            "atk": 2766734
+            "atk": 2884380
         },
         "70603922": {
-            "atk": 2056777
+            "atk": 2123227
         },
         "72894129": {
             "atk": 2662616
         },
         "75174428": {
-            "atk": 2496697
+            "atk": 2418943
         },
         "79510960": {
-            "atk": 2487701
+            "atk": 2493000
         },
         "80018314": {
-            "atk": 2067513
+            "atk": 2070044
         },
         "80972473": {
-            "atk": 3359432
+            "atk": 3317107
         },
         "83339881": {
-            "atk": 3837934
+            "atk": 3796826
         },
         "83861839": {
-            "atk": 2552106
+            "atk": 2691941
         },
         "87244358": {
-            "atk": 3331607
+            "atk": 3253024
         },
         "87954282": {
-            "atk": 2755233
+            "atk": 2726550
         },
         "88203044": {
-            "atk": 2626625
+            "atk": 2625401
         }
     }
 };
