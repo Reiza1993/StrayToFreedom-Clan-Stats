@@ -248,20 +248,20 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-23T22:45:44.733332+11:00",
-    "total": 148600,
+    "updatedAt": "2026-12-23T23:45:51.952763+11:00",
+    "total": 149400,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 14700
+        "score": 15100
       },
       {
         "uid": 36484758,
         "name": "Belthazar",
         "rank": 2,
-        "score": 13700
+        "score": 13800
       },
       {
         "uid": 66607264,
@@ -273,7 +273,7 @@
         "uid": 103516442,
         "name": "DAYO-P",
         "rank": 4,
-        "score": 10800
+        "score": 11000
       },
       {
         "uid": 18115624,
@@ -285,7 +285,7 @@
         "uid": 10754439,
         "name": "HakiLuffy",
         "rank": 6,
-        "score": 9000
+        "score": 9100
       },
       {
         "uid": 112772047,
@@ -482,8 +482,8 @@
     ]
   },
   "cxBoss": {
-    "updatedAt": "2026-12-23T05:35:36.366726+11:00",
-    "total": 27673,
+    "updatedAt": "2026-12-23T23:45:51.952763+11:00",
+    "total": 27679,
     "members": [
       {
         "uid": 60687252,
@@ -612,34 +612,34 @@
         "score": 781
       },
       {
+        "uid": 119191315,
+        "name": "Gol.D.蒂咪",
+        "rank": 22,
+        "score": 781
+      },
+      {
         "uid": 51071110,
         "name": "samwise08",
-        "rank": 22,
+        "rank": 23,
         "score": 780
       },
       {
         "uid": 35869301,
         "name": "Toddlerr",
-        "rank": 23,
+        "rank": 24,
         "score": 780
       },
       {
         "uid": 64676255,
         "name": "盾Heathcliff剣",
-        "rank": 24,
+        "rank": 25,
         "score": 776
       },
       {
         "uid": 64159848,
         "name": "forestclan",
-        "rank": 25,
-        "score": 776
-      },
-      {
-        "uid": 119191315,
-        "name": "Gol.D.蒂咪",
         "rank": 26,
-        "score": 775
+        "score": 776
       },
       {
         "uid": 112772047,
