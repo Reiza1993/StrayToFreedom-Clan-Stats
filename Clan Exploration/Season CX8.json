@@ -7,20 +7,20 @@
   "previousSeasonFinalTotal": 152000,
   "milestoneSnapshot": null,
   "cxRank": {
-    "updatedAt": "2026-12-25T06:59:10.062876+11:00",
-    "total": 30900,
+    "updatedAt": "2026-12-25T07:59:14.090370+11:00",
+    "total": 33300,
     "members": [
-      {
-        "uid": 29321884,
-        "name": "RABBIT5",
-        "rank": 1,
-        "score": 2200
-      },
       {
         "uid": 66607264,
         "name": null,
+        "rank": 1,
+        "score": 2400
+      },
+      {
+        "uid": 29321884,
+        "name": "RABBIT5",
         "rank": 2,
-        "score": 2000
+        "score": 2200
       },
       {
         "uid": 36484758,
@@ -71,20 +71,20 @@
         "score": 1600
       },
       {
+        "uid": 79510960,
+        "name": "theLP",
+        "rank": 11,
+        "score": 1600
+      },
+      {
         "uid": 113690788,
         "name": "Apathy_",
-        "rank": 11,
+        "rank": 12,
         "score": 1300
       },
       {
         "uid": 107800537,
         "name": "xSurgeonOfDeathx",
-        "rank": 12,
-        "score": 1200
-      },
-      {
-        "uid": 79510960,
-        "name": "theLP",
         "rank": 13,
         "score": 1200
       },
@@ -101,50 +101,50 @@
         "score": 1200
       },
       {
+        "uid": 88203044,
+        "name": "p88203044",
+        "rank": 16,
+        "score": 1200
+      },
+      {
+        "uid": 42702947,
+        "name": null,
+        "rank": 17,
+        "score": 1000
+      },
+      {
         "uid": 108546985,
         "name": "pumpenjoe",
-        "rank": 16,
+        "rank": 18,
         "score": 800
       },
       {
         "uid": 119191315,
         "name": "Gol.D.蒂咪",
-        "rank": 17,
-        "score": 800
-      },
-      {
-        "uid": 88203044,
-        "name": "p88203044",
-        "rank": 18,
+        "rank": 19,
         "score": 800
       },
       {
         "uid": 59566866,
         "name": "FlyingDutchy",
-        "rank": 19,
+        "rank": 20,
         "score": 800
       },
       {
-        "uid": 42702947,
-        "name": null,
-        "rank": 20,
-        "score": 600
+        "uid": 26277677,
+        "name": "BobBobberson",
+        "rank": 21,
+        "score": 800
       },
       {
         "uid": 27113479,
         "name": "silverxz",
-        "rank": 21,
+        "rank": 22,
         "score": 400
       },
       {
         "uid": 83861839,
         "name": "groggen",
-        "rank": 22,
-        "score": 400
-      },
-      {
-        "uid": 26277677,
-        "name": "BobBobberson",
         "rank": 23,
         "score": 400
       },
@@ -173,50 +173,50 @@
         "score": 400
       },
       {
+        "uid": 80972473,
+        "name": "Cunner88",
+        "rank": 28,
+        "score": 400
+      },
+      {
         "uid": 40001195,
         "name": "Ӂ-ShhImB☆tm☆n",
-        "rank": 28,
+        "rank": 29,
         "score": 0
       },
       {
         "uid": 60687252,
         "name": "һan",
-        "rank": 29,
+        "rank": 30,
         "score": 0
       },
       {
         "uid": 51071110,
         "name": "samwise08",
-        "rank": 30,
+        "rank": 31,
         "score": 0
       },
       {
         "uid": 115742768,
         "name": "SterbyTools",
-        "rank": 31,
+        "rank": 32,
         "score": 0
       },
       {
         "uid": 35869301,
         "name": "Toddlerr",
-        "rank": 32,
+        "rank": 33,
         "score": 0
       },
       {
         "uid": 70603922,
         "name": "BlackFlamE",
-        "rank": 33,
+        "rank": 34,
         "score": 0
       },
       {
         "uid": 75174428,
         "name": "PastalaVista",
-        "rank": 34,
-        "score": 0
-      },
-      {
-        "uid": 80972473,
-        "name": "Cunner88",
         "rank": 35,
         "score": 0
       },
