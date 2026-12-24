@@ -3,10 +3,10 @@
   "startAt": "2026-12-22T03:00:00+11:00",
   "endAt": "2027-01-05T02:59:59+11:00",
   "max": 1200,
-  "total": 915,
-  "nodesDone": 31,
+  "total": 931,
+  "nodesDone": 32,
   "nodes": 40,
-  "updatedAt": "2026-12-24T11:10:57.699157+11:00",
+  "updatedAt": "2026-12-24T13:10:59.728990+11:00",
   "members": [
     {
       "uid": 87954282,
@@ -159,39 +159,39 @@
       "rank": 13
     },
     {
+      "uid": 119191315,
+      "name": "Gol.D.蒂咪",
+      "points": 29,
+      "rank": 26
+    },
+    {
       "uid": 18115624,
       "name": "Oopsie-Daisy",
       "points": 27,
-      "rank": 27
+      "rank": 28
     },
     {
       "uid": 35869301,
       "name": "Toddlerr",
       "points": 27,
-      "rank": 26
+      "rank": 27
     },
     {
       "uid": 75174428,
       "name": "PastalaVista",
       "points": 26,
-      "rank": 28
+      "rank": 29
     },
     {
       "uid": 103516442,
       "name": "DAYO-P",
       "points": 22,
-      "rank": 29
+      "rank": 30
     },
     {
       "uid": 80018314,
       "name": "Player 80018314",
       "points": 15,
-      "rank": 30
-    },
-    {
-      "uid": 119191315,
-      "name": "Gol.D.蒂咪",
-      "points": 13,
       "rank": 31
     },
     {
@@ -307,6 +307,10 @@
     {
       "at": "2026-12-24T09:10:55.663014+11:00",
       "total": 915
+    },
+    {
+      "at": "2026-12-24T13:10:59.728990+11:00",
+      "total": 931
     }
   ]
 }
