@@ -7,8 +7,8 @@
   "previousSeasonFinalTotal": 152000,
   "milestoneSnapshot": null,
   "cxRank": {
-    "updatedAt": "2026-12-24T16:58:07.181709+11:00",
-    "total": 12000,
+    "updatedAt": "2026-12-24T17:58:12.539267+11:00",
+    "total": 12800,
     "members": [
       {
         "uid": 66607264,
@@ -71,38 +71,38 @@
         "score": 800
       },
       {
+        "uid": 79510960,
+        "name": "theLP",
+        "rank": 11,
+        "score": 800
+      },
+      {
+        "uid": 36484758,
+        "name": "Belthazar",
+        "rank": 12,
+        "score": 800
+      },
+      {
         "uid": 42702947,
         "name": null,
-        "rank": 11,
+        "rank": 13,
         "score": 600
       },
       {
         "uid": 64159848,
         "name": "forestclan",
-        "rank": 12,
+        "rank": 14,
         "score": 500
       },
       {
         "uid": 107800537,
         "name": "xSurgeonOfDeathx",
-        "rank": 13,
+        "rank": 15,
         "score": 500
-      },
-      {
-        "uid": 79510960,
-        "name": "theLP",
-        "rank": 14,
-        "score": 400
       },
       {
         "uid": 103516442,
         "name": "DAYO-P",
-        "rank": 15,
-        "score": 400
-      },
-      {
-        "uid": 36484758,
-        "name": "Belthazar",
         "rank": 16,
         "score": 400
       },
