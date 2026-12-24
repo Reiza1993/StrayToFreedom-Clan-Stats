@@ -7,8 +7,8 @@
   "previousSeasonFinalTotal": 152000,
   "milestoneSnapshot": null,
   "cxRank": {
-    "updatedAt": "2026-12-24T13:57:53.502798+11:00",
-    "total": 8600,
+    "updatedAt": "2026-12-24T14:57:57.967790+11:00",
+    "total": 9000,
     "members": [
       {
         "uid": 66607264,
@@ -41,20 +41,20 @@
         "score": 800
       },
       {
+        "uid": 112772047,
+        "name": "VictorMolusco",
+        "rank": 6,
+        "score": 800
+      },
+      {
         "uid": 64159848,
         "name": "forestclan",
-        "rank": 6,
+        "rank": 7,
         "score": 500
       },
       {
         "uid": 83339881,
         "name": "Fl3xas",
-        "rank": 7,
-        "score": 400
-      },
-      {
-        "uid": 112772047,
-        "name": "VictorMolusco",
         "rank": 8,
         "score": 400
       },
