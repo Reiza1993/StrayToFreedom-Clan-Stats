@@ -7,8 +7,8 @@
   "previousSeasonFinalTotal": 152000,
   "milestoneSnapshot": null,
   "cxRank": {
-    "updatedAt": "2026-12-24T15:58:02.732131+11:00",
-    "total": 10800,
+    "updatedAt": "2026-12-24T16:58:07.181709+11:00",
+    "total": 12000,
     "members": [
       {
         "uid": 66607264,
@@ -65,104 +65,104 @@
         "score": 800
       },
       {
+        "uid": 83339881,
+        "name": "Fl3xas",
+        "rank": 10,
+        "score": 800
+      },
+      {
+        "uid": 42702947,
+        "name": null,
+        "rank": 11,
+        "score": 600
+      },
+      {
         "uid": 64159848,
         "name": "forestclan",
-        "rank": 10,
+        "rank": 12,
         "score": 500
       },
       {
         "uid": 107800537,
         "name": "xSurgeonOfDeathx",
-        "rank": 11,
+        "rank": 13,
         "score": 500
-      },
-      {
-        "uid": 83339881,
-        "name": "Fl3xas",
-        "rank": 12,
-        "score": 400
       },
       {
         "uid": 79510960,
         "name": "theLP",
-        "rank": 13,
+        "rank": 14,
         "score": 400
       },
       {
         "uid": 103516442,
         "name": "DAYO-P",
-        "rank": 14,
+        "rank": 15,
         "score": 400
       },
       {
         "uid": 36484758,
         "name": "Belthazar",
-        "rank": 15,
+        "rank": 16,
         "score": 400
       },
       {
-        "uid": 42702947,
-        "name": null,
-        "rank": 16,
-        "score": 200
+        "uid": 27113479,
+        "name": "silverxz",
+        "rank": 17,
+        "score": 400
       },
       {
         "uid": 64676255,
         "name": "盾Heathcliff剣",
-        "rank": 17,
+        "rank": 18,
         "score": 0
       },
       {
         "uid": 40001195,
         "name": "Ӂ-ShhImB☆tm☆n",
-        "rank": 18,
+        "rank": 19,
         "score": 0
       },
       {
         "uid": 119191315,
         "name": "Gol.D.蒂咪",
-        "rank": 19,
+        "rank": 20,
         "score": 0
       },
       {
         "uid": 60687252,
         "name": "һan",
-        "rank": 20,
+        "rank": 21,
         "score": 0
       },
       {
         "uid": 51071110,
         "name": "samwise08",
-        "rank": 21,
+        "rank": 22,
         "score": 0
       },
       {
         "uid": 80018314,
         "name": null,
-        "rank": 22,
+        "rank": 23,
         "score": 0
       },
       {
         "uid": 87954282,
         "name": "SngphO",
-        "rank": 23,
+        "rank": 24,
         "score": 0
       },
       {
         "uid": 115742768,
         "name": "SterbyTools",
-        "rank": 24,
+        "rank": 25,
         "score": 0
       },
       {
         "uid": 35869301,
         "name": "Toddlerr",
-        "rank": 25,
-        "score": 0
-      },
-      {
-        "uid": 27113479,
-        "name": "silverxz",
         "rank": 26,
         "score": 0
       },
