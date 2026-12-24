@@ -7,8 +7,8 @@
   "previousSeasonFinalTotal": 152000,
   "milestoneSnapshot": null,
   "cxRank": {
-    "updatedAt": "2026-12-25T01:58:47.898436+11:00",
-    "total": 23000,
+    "updatedAt": "2026-12-25T02:58:52.429191+11:00",
+    "total": 24100,
     "members": [
       {
         "uid": 29321884,
@@ -26,7 +26,7 @@
         "uid": 83339881,
         "name": "Fl3xas",
         "rank": 3,
-        "score": 1600
+        "score": 1900
       },
       {
         "uid": 36484758,
@@ -65,38 +65,38 @@
         "score": 1200
       },
       {
+        "uid": 107800537,
+        "name": "xSurgeonOfDeathx",
+        "rank": 10,
+        "score": 1200
+      },
+      {
         "uid": 64159848,
         "name": "forestclan",
-        "rank": 10,
+        "rank": 11,
         "score": 900
       },
       {
         "uid": 108546985,
         "name": "pumpenjoe",
-        "rank": 11,
+        "rank": 12,
         "score": 800
       },
       {
         "uid": 61865023,
         "name": "RexPanda",
-        "rank": 12,
+        "rank": 13,
         "score": 800
       },
       {
         "uid": 108860725,
         "name": "RetinaDNA",
-        "rank": 13,
+        "rank": 14,
         "score": 800
       },
       {
         "uid": 79510960,
         "name": "theLP",
-        "rank": 14,
-        "score": 800
-      },
-      {
-        "uid": 107800537,
-        "name": "xSurgeonOfDeathx",
         "rank": 15,
         "score": 800
       },
@@ -149,32 +149,32 @@
         "score": 400
       },
       {
+        "uid": 80018314,
+        "name": null,
+        "rank": 24,
+        "score": 400
+      },
+      {
         "uid": 64676255,
         "name": "盾Heathcliff剣",
-        "rank": 24,
+        "rank": 25,
         "score": 0
       },
       {
         "uid": 40001195,
         "name": "Ӂ-ShhImB☆tm☆n",
-        "rank": 25,
+        "rank": 26,
         "score": 0
       },
       {
         "uid": 60687252,
         "name": "һan",
-        "rank": 26,
+        "rank": 27,
         "score": 0
       },
       {
         "uid": 51071110,
         "name": "samwise08",
-        "rank": 27,
-        "score": 0
-      },
-      {
-        "uid": 80018314,
-        "name": null,
         "rank": 28,
         "score": 0
       },
