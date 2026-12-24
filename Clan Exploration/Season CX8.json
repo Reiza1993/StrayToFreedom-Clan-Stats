@@ -7,8 +7,8 @@
   "previousSeasonFinalTotal": 152000,
   "milestoneSnapshot": null,
   "cxRank": {
-    "updatedAt": "2026-12-25T04:59:04.003526+11:00",
-    "total": 29000,
+    "updatedAt": "2026-12-25T05:59:06.782024+11:00",
+    "total": 29400,
     "members": [
       {
         "uid": 29321884,
@@ -170,7 +170,7 @@
         "uid": 64676255,
         "name": "盾Heathcliff剣",
         "rank": 27,
-        "score": 0
+        "score": 400
       },
       {
         "uid": 40001195,
