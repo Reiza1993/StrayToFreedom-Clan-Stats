@@ -7,20 +7,20 @@
   "previousSeasonFinalTotal": 152000,
   "milestoneSnapshot": null,
   "cxRank": {
-    "updatedAt": "2026-12-25T11:25:50.206929+11:00",
-    "total": 38400,
+    "updatedAt": "2026-12-25T12:05:22.484263+11:00",
+    "total": 39600,
     "members": [
-      {
-        "uid": 29321884,
-        "name": "RABBIT5",
-        "rank": 1,
-        "score": 2600
-      },
       {
         "uid": 66607264,
         "name": null,
+        "rank": 1,
+        "score": 2800
+      },
+      {
+        "uid": 29321884,
+        "name": "RABBIT5",
         "rank": 2,
-        "score": 2400
+        "score": 2600
       },
       {
         "uid": 36484758,
@@ -98,7 +98,7 @@
         "uid": 61865023,
         "name": "RexPanda",
         "rank": 15,
-        "score": 1200
+        "score": 1600
       },
       {
         "uid": 88203044,
@@ -185,20 +185,20 @@
         "score": 400
       },
       {
+        "uid": 51071110,
+        "name": "samwise08",
+        "rank": 30,
+        "score": 400
+      },
+      {
         "uid": 40001195,
         "name": "Ӂ-ShhImB☆tm☆n",
-        "rank": 30,
+        "rank": 31,
         "score": 0
       },
       {
         "uid": 60687252,
         "name": "һan",
-        "rank": 31,
-        "score": 0
-      },
-      {
-        "uid": 51071110,
-        "name": "samwise08",
         "rank": 32,
         "score": 0
       },
