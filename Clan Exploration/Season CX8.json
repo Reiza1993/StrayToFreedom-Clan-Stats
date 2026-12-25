@@ -242,26 +242,26 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-26T09:46:45.695790+11:00",
-    "total": 65300,
+    "updatedAt": "2026-12-26T10:46:52.601519+11:00",
+    "total": 67200,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 4600
+        "score": 4900
       },
       {
         "uid": 36484758,
         "name": "Belthazar",
         "rank": 2,
-        "score": 4200
+        "score": 4600
       },
       {
         "uid": 66607264,
         "name": null,
         "rank": 3,
-        "score": 3900
+        "score": 4300
       },
       {
         "uid": 103516442,
@@ -294,16 +294,16 @@
         "score": 3200
       },
       {
-        "uid": 83339881,
-        "name": "Fl3xas",
-        "rank": 9,
-        "score": 3100
-      },
-      {
         "uid": 79510960,
         "name": "theLP",
+        "rank": 9,
+        "score": 3200
+      },
+      {
+        "uid": 83339881,
+        "name": "Fl3xas",
         "rank": 10,
-        "score": 2800
+        "score": 3100
       },
       {
         "uid": 107800537,
@@ -390,14 +390,14 @@
         "score": 1200
       },
       {
-        "uid": 27113479,
-        "name": "silverxz",
-        "rank": 25,
-        "score": 800
-      },
-      {
         "uid": 83861839,
         "name": "groggen",
+        "rank": 25,
+        "score": 1200
+      },
+      {
+        "uid": 27113479,
+        "name": "silverxz",
         "rank": 26,
         "score": 800
       },
