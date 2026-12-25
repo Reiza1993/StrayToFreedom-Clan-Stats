@@ -242,26 +242,26 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-26T05:46:14.758336+11:00",
-    "total": 60900,
+    "updatedAt": "2026-12-26T06:46:22.041358+11:00",
+    "total": 62400,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 4200
-      },
-      {
-        "uid": 36484758,
-        "name": "Belthazar",
-        "rank": 2,
-        "score": 3800
+        "score": 4500
       },
       {
         "uid": 66607264,
         "name": null,
+        "rank": 2,
+        "score": 3900
+      },
+      {
+        "uid": 36484758,
+        "name": "Belthazar",
         "rank": 3,
-        "score": 3500
+        "score": 3800
       },
       {
         "uid": 10754439,
@@ -270,28 +270,28 @@
         "score": 3300
       },
       {
+        "uid": 112772047,
+        "name": "VictorMolusco",
+        "rank": 5,
+        "score": 3200
+      },
+      {
         "uid": 83339881,
         "name": "Fl3xas",
-        "rank": 5,
+        "rank": 6,
         "score": 3100
       },
       {
         "uid": 103516442,
         "name": "DAYO-P",
-        "rank": 6,
+        "rank": 7,
         "score": 3100
       },
       {
         "uid": 18115624,
         "name": "Oopsie-Daisy",
-        "rank": 7,
-        "score": 2900
-      },
-      {
-        "uid": 112772047,
-        "name": "VictorMolusco",
         "rank": 8,
-        "score": 2800
+        "score": 2900
       },
       {
         "uid": 108860725,
@@ -300,14 +300,14 @@
         "score": 2800
       },
       {
-        "uid": 107800537,
-        "name": "xSurgeonOfDeathx",
-        "rank": 10,
-        "score": 2400
-      },
-      {
         "uid": 79510960,
         "name": "theLP",
+        "rank": 10,
+        "score": 2800
+      },
+      {
+        "uid": 107800537,
+        "name": "xSurgeonOfDeathx",
         "rank": 11,
         "score": 2400
       },
