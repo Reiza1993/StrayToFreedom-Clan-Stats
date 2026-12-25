@@ -100,10 +100,10 @@
       "uid": "108860725"
     },
     {
-      "gainVsPreviousSeason": -1.4601505483694138e+22,
+      "gainVsPreviousSeason": -1.382058336477614e+22,
       "name": "HakiLuffy",
       "rank": 15,
-      "seasonTotal": 1.3070480235778374e+22,
+      "seasonTotal": 1.3851402354696372e+22,
       "uid": "10754439"
     },
     {
@@ -2011,6 +2011,25 @@
         }
       ],
       "miniSeasonNumber": 3
+    },
+    {
+      "days": [
+        {
+          "date": "2026-12-26",
+          "day": 10,
+          "players": [
+            {
+              "attempts": [
+                7.809221189179981e+20
+              ],
+              "name": "HakiLuffy",
+              "top2Sum": 7.809221189179981e+20,
+              "uid": "10754439"
+            }
+          ]
+        }
+      ],
+      "miniSeasonNumber": 4
     }
   ],
   "seasonNumber": 4,
