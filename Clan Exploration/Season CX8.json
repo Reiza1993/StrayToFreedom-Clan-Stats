@@ -242,8 +242,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-25T16:05:49.250078+11:00",
-    "total": 45400,
+    "updatedAt": "2026-12-25T17:05:56.884708+11:00",
+    "total": 46000,
     "members": [
       {
         "uid": 29321884,
@@ -312,32 +312,32 @@
         "score": 2000
       },
       {
+        "uid": 88203044,
+        "name": "p88203044",
+        "rank": 12,
+        "score": 2000
+      },
+      {
         "uid": 113690788,
         "name": "Apathy_",
-        "rank": 12,
+        "rank": 13,
         "score": 1700
       },
       {
         "uid": 100876140,
         "name": "Scoundrel536",
-        "rank": 13,
+        "rank": 14,
         "score": 1600
       },
       {
         "uid": 64159848,
         "name": "forestclan",
-        "rank": 14,
+        "rank": 15,
         "score": 1600
       },
       {
         "uid": 61865023,
         "name": "RexPanda",
-        "rank": 15,
-        "score": 1600
-      },
-      {
-        "uid": 88203044,
-        "name": "p88203044",
         "rank": 16,
         "score": 1600
       },
@@ -345,7 +345,7 @@
         "uid": 42702947,
         "name": null,
         "rank": 17,
-        "score": 1400
+        "score": 1600
       },
       {
         "uid": 119191315,
