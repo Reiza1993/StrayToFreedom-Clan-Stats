@@ -3,52 +3,58 @@
   "startAt": "2026-12-22T03:00:00+11:00",
   "endAt": "2027-01-05T02:59:59+11:00",
   "max": 1200,
-  "total": 998,
-  "nodesDone": 34,
+  "total": 1012,
+  "nodesDone": 35,
   "nodes": 40,
-  "updatedAt": "2026-12-25T19:11:30.092691+11:00",
+  "updatedAt": "2026-12-25T21:11:32.111165+11:00",
   "members": [
+    {
+      "uid": 115742768,
+      "name": "SterbyTools",
+      "points": 45,
+      "rank": 1
+    },
     {
       "uid": 64159848,
       "name": "forestclan",
       "points": 36,
-      "rank": 1
+      "rank": 2
     },
     {
       "uid": 87954282,
       "name": "SngphO",
       "points": 35,
-      "rank": 2
+      "rank": 3
     },
     {
       "uid": 103516442,
       "name": "DAYO-P",
       "points": 34,
-      "rank": 4
+      "rank": 5
     },
     {
       "uid": 29321884,
       "name": "RABBIT5",
       "points": 34,
-      "rank": 3
+      "rank": 4
     },
     {
       "uid": 18115624,
       "name": "Oopsie-Daisy",
       "points": 33,
-      "rank": 6
+      "rank": 7
     },
     {
       "uid": 88203044,
       "name": "p88203044",
       "points": 33,
-      "rank": 5
+      "rank": 6
     },
     {
       "uid": 60687252,
       "name": "һan",
       "points": 32,
-      "rank": 7
+      "rank": 8
     },
     {
       "uid": 70603922,
@@ -60,19 +66,13 @@
       "uid": 83339881,
       "name": "Fl3xas",
       "points": 31,
-      "rank": 9
+      "rank": 10
     },
     {
       "uid": 83861839,
       "name": "groggen",
       "points": 31,
-      "rank": 8
-    },
-    {
-      "uid": 115742768,
-      "name": "SterbyTools",
-      "points": 31,
-      "rank": 10
+      "rank": 9
     },
     {
       "uid": 113690788,
@@ -337,6 +337,10 @@
     {
       "at": "2026-12-25T13:11:24.042191+11:00",
       "total": 998
+    },
+    {
+      "at": "2026-12-25T21:11:32.111165+11:00",
+      "total": 1012
     }
   ]
 }
