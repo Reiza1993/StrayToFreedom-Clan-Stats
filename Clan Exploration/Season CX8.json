@@ -242,8 +242,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-27T07:49:38.469595+11:00",
-    "total": 84800,
+    "updatedAt": "2026-12-27T08:49:46.157667+11:00",
+    "total": 85400,
     "members": [
       {
         "uid": 29321884,
@@ -252,16 +252,16 @@
         "score": 6800
       },
       {
-        "uid": 36484758,
-        "name": "Belthazar",
-        "rank": 2,
-        "score": 5800
-      },
-      {
         "uid": 66607264,
         "name": null,
+        "rank": 2,
+        "score": 5900
+      },
+      {
+        "uid": 36484758,
+        "name": "Belthazar",
         "rank": 3,
-        "score": 5500
+        "score": 5800
       },
       {
         "uid": 10754439,
@@ -279,7 +279,7 @@
         "uid": 108860725,
         "name": "RetinaDNA",
         "rank": 6,
-        "score": 4400
+        "score": 4600
       },
       {
         "uid": 112772047,
