@@ -242,8 +242,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-27T06:49:30.686754+11:00",
-    "total": 83100,
+    "updatedAt": "2026-12-27T07:49:38.469595+11:00",
+    "total": 84800,
     "members": [
       {
         "uid": 29321884,
@@ -267,7 +267,7 @@
         "uid": 10754439,
         "name": "HakiLuffy",
         "rank": 4,
-        "score": 4900
+        "score": 5200
       },
       {
         "uid": 103516442,
@@ -276,14 +276,14 @@
         "score": 4700
       },
       {
-        "uid": 112772047,
-        "name": "VictorMolusco",
-        "rank": 6,
-        "score": 4200
-      },
-      {
         "uid": 108860725,
         "name": "RetinaDNA",
+        "rank": 6,
+        "score": 4400
+      },
+      {
+        "uid": 112772047,
+        "name": "VictorMolusco",
         "rank": 7,
         "score": 4200
       },
@@ -312,44 +312,44 @@
         "score": 2900
       },
       {
+        "uid": 26277677,
+        "name": "BobBobberson",
+        "rank": 12,
+        "score": 2800
+      },
+      {
         "uid": 107800537,
         "name": "xSurgeonOfDeathx",
-        "rank": 12,
+        "rank": 13,
         "score": 2400
       },
       {
-        "uid": 26277677,
-        "name": "BobBobberson",
-        "rank": 13,
+        "uid": 59566866,
+        "name": "FlyingDutchy",
+        "rank": 14,
         "score": 2400
       },
       {
         "uid": 113690788,
         "name": "Apathy_",
-        "rank": 14,
+        "rank": 15,
         "score": 2100
       },
       {
         "uid": 88203044,
         "name": "p88203044",
-        "rank": 15,
+        "rank": 16,
         "score": 2000
       },
       {
         "uid": 100876140,
         "name": "Scoundrel536",
-        "rank": 16,
+        "rank": 17,
         "score": 2000
       },
       {
         "uid": 64159848,
         "name": "forestclan",
-        "rank": 17,
-        "score": 2000
-      },
-      {
-        "uid": 59566866,
-        "name": "FlyingDutchy",
         "rank": 18,
         "score": 2000
       },
@@ -378,26 +378,26 @@
         "score": 1600
       },
       {
+        "uid": 51071110,
+        "name": "samwise08",
+        "rank": 23,
+        "score": 1600
+      },
+      {
         "uid": 80972473,
         "name": "Cunner88",
-        "rank": 23,
+        "rank": 24,
         "score": 1200
       },
       {
         "uid": 108546985,
         "name": "pumpenjoe",
-        "rank": 24,
+        "rank": 25,
         "score": 1200
       },
       {
         "uid": 83861839,
         "name": "groggen",
-        "rank": 25,
-        "score": 1200
-      },
-      {
-        "uid": 51071110,
-        "name": "samwise08",
         "rank": 26,
         "score": 1200
       },
