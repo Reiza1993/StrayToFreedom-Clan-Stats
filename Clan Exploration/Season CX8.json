@@ -242,14 +242,14 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-26T17:47:45.451111+11:00",
-    "total": 72700,
+    "updatedAt": "2026-12-26T18:47:53.016938+11:00",
+    "total": 73600,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 5600
+        "score": 5800
       },
       {
         "uid": 36484758,
@@ -264,16 +264,16 @@
         "score": 4700
       },
       {
-        "uid": 103516442,
-        "name": "DAYO-P",
-        "rank": 4,
-        "score": 3900
-      },
-      {
         "uid": 10754439,
         "name": "HakiLuffy",
+        "rank": 4,
+        "score": 4100
+      },
+      {
+        "uid": 103516442,
+        "name": "DAYO-P",
         "rank": 5,
-        "score": 3800
+        "score": 3900
       },
       {
         "uid": 112772047,
@@ -306,20 +306,20 @@
         "score": 3100
       },
       {
+        "uid": 42702947,
+        "name": null,
+        "rank": 11,
+        "score": 2500
+      },
+      {
         "uid": 107800537,
         "name": "xSurgeonOfDeathx",
-        "rank": 11,
+        "rank": 12,
         "score": 2400
       },
       {
         "uid": 113690788,
         "name": "Apathy_",
-        "rank": 12,
-        "score": 2100
-      },
-      {
-        "uid": 42702947,
-        "name": null,
         "rank": 13,
         "score": 2100
       },
