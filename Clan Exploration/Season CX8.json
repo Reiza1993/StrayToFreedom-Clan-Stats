@@ -242,8 +242,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-26T12:47:08.753404+11:00",
-    "total": 68400,
+    "updatedAt": "2026-12-26T13:47:15.945428+11:00",
+    "total": 69200,
     "members": [
       {
         "uid": 29321884,
@@ -264,28 +264,28 @@
         "score": 4300
       },
       {
+        "uid": 10754439,
+        "name": "HakiLuffy",
+        "rank": 4,
+        "score": 3700
+      },
+      {
         "uid": 112772047,
         "name": "VictorMolusco",
-        "rank": 4,
+        "rank": 5,
         "score": 3600
       },
       {
         "uid": 103516442,
         "name": "DAYO-P",
-        "rank": 5,
+        "rank": 6,
         "score": 3500
       },
       {
         "uid": 108860725,
         "name": "RetinaDNA",
-        "rank": 6,
-        "score": 3500
-      },
-      {
-        "uid": 10754439,
-        "name": "HakiLuffy",
         "rank": 7,
-        "score": 3300
+        "score": 3500
       },
       {
         "uid": 18115624,
@@ -372,14 +372,14 @@
         "score": 1600
       },
       {
-        "uid": 80972473,
-        "name": "Cunner88",
-        "rank": 22,
-        "score": 1200
-      },
-      {
         "uid": 87244358,
         "name": "神Sterben死",
+        "rank": 22,
+        "score": 1600
+      },
+      {
+        "uid": 80972473,
+        "name": "Cunner88",
         "rank": 23,
         "score": 1200
       },
