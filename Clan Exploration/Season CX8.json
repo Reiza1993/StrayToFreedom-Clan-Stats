@@ -242,8 +242,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-26T18:47:53.016938+11:00",
-    "total": 73600,
+    "updatedAt": "2026-12-26T19:48:01.190830+11:00",
+    "total": 74500,
     "members": [
       {
         "uid": 29321884,
@@ -267,7 +267,7 @@
         "uid": 10754439,
         "name": "HakiLuffy",
         "rank": 4,
-        "score": 4100
+        "score": 4200
       },
       {
         "uid": 103516442,
@@ -276,22 +276,22 @@
         "score": 3900
       },
       {
+        "uid": 18115624,
+        "name": "Oopsie-Daisy",
+        "rank": 6,
+        "score": 3700
+      },
+      {
         "uid": 112772047,
         "name": "VictorMolusco",
-        "rank": 6,
+        "rank": 7,
         "score": 3600
       },
       {
         "uid": 108860725,
         "name": "RetinaDNA",
-        "rank": 7,
-        "score": 3500
-      },
-      {
-        "uid": 18115624,
-        "name": "Oopsie-Daisy",
         "rank": 8,
-        "score": 3300
+        "score": 3500
       },
       {
         "uid": 79510960,
@@ -348,20 +348,20 @@
         "score": 2000
       },
       {
+        "uid": 59566866,
+        "name": "FlyingDutchy",
+        "rank": 18,
+        "score": 2000
+      },
+      {
         "uid": 61865023,
         "name": "RexPanda",
-        "rank": 18,
+        "rank": 19,
         "score": 1600
       },
       {
         "uid": 119191315,
         "name": "Gol.D.蒂咪",
-        "rank": 19,
-        "score": 1600
-      },
-      {
-        "uid": 59566866,
-        "name": "FlyingDutchy",
         "rank": 20,
         "score": 1600
       },
