@@ -242,14 +242,14 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-26T15:47:30.900615+11:00",
-    "total": 71200,
+    "updatedAt": "2026-12-26T16:47:38.696217+11:00",
+    "total": 72300,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 5400
+        "score": 5600
       },
       {
         "uid": 36484758,
@@ -261,25 +261,25 @@
         "uid": 66607264,
         "name": null,
         "rank": 3,
-        "score": 4600
+        "score": 4700
+      },
+      {
+        "uid": 103516442,
+        "name": "DAYO-P",
+        "rank": 4,
+        "score": 3900
       },
       {
         "uid": 10754439,
         "name": "HakiLuffy",
-        "rank": 4,
+        "rank": 5,
         "score": 3800
       },
       {
         "uid": 112772047,
         "name": "VictorMolusco",
-        "rank": 5,
-        "score": 3600
-      },
-      {
-        "uid": 103516442,
-        "name": "DAYO-P",
         "rank": 6,
-        "score": 3500
+        "score": 3600
       },
       {
         "uid": 108860725,
@@ -342,32 +342,32 @@
         "score": 2000
       },
       {
+        "uid": 26277677,
+        "name": "BobBobberson",
+        "rank": 17,
+        "score": 2000
+      },
+      {
         "uid": 61865023,
         "name": "RexPanda",
-        "rank": 17,
+        "rank": 18,
         "score": 1600
       },
       {
         "uid": 119191315,
         "name": "Gol.D.蒂咪",
-        "rank": 18,
+        "rank": 19,
         "score": 1600
       },
       {
         "uid": 59566866,
         "name": "FlyingDutchy",
-        "rank": 19,
+        "rank": 20,
         "score": 1600
       },
       {
         "uid": 64676255,
         "name": "盾Heathcliff剣",
-        "rank": 20,
-        "score": 1600
-      },
-      {
-        "uid": 26277677,
-        "name": "BobBobberson",
         "rank": 21,
         "score": 1600
       },
