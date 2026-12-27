@@ -242,8 +242,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-28T00:51:41.822237+11:00",
-    "total": 97000,
+    "updatedAt": "2026-12-28T01:51:47.541470+11:00",
+    "total": 97400,
     "members": [
       {
         "uid": 29321884,
@@ -300,16 +300,16 @@
         "score": 4000
       },
       {
-        "uid": 42702947,
-        "name": null,
-        "rank": 10,
-        "score": 3300
-      },
-      {
         "uid": 59566866,
         "name": "FlyingDutchy",
+        "rank": 10,
+        "score": 3600
+      },
+      {
+        "uid": 42702947,
+        "name": null,
         "rank": 11,
-        "score": 3200
+        "score": 3300
       },
       {
         "uid": 26277677,
