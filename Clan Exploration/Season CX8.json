@@ -242,8 +242,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-27T23:51:36.547284+11:00",
-    "total": 95700,
+    "updatedAt": "2026-12-28T00:51:41.822237+11:00",
+    "total": 97000,
     "members": [
       {
         "uid": 29321884,
@@ -255,7 +255,7 @@
         "uid": 36484758,
         "name": "Belthazar",
         "rank": 2,
-        "score": 7600
+        "score": 7800
       },
       {
         "uid": 66607264,
@@ -279,13 +279,13 @@
         "uid": 108860725,
         "name": "RetinaDNA",
         "rank": 6,
-        "score": 5000
+        "score": 5400
       },
       {
         "uid": 18115624,
         "name": "Oopsie-Daisy",
         "rank": 7,
-        "score": 5000
+        "score": 5300
       },
       {
         "uid": 112772047,
@@ -312,16 +312,16 @@
         "score": 3200
       },
       {
-        "uid": 83339881,
-        "name": "Fl3xas",
-        "rank": 12,
-        "score": 3100
-      },
-      {
         "uid": 26277677,
         "name": "BobBobberson",
+        "rank": 12,
+        "score": 3200
+      },
+      {
+        "uid": 83339881,
+        "name": "Fl3xas",
         "rank": 13,
-        "score": 2800
+        "score": 3100
       },
       {
         "uid": 107800537,
