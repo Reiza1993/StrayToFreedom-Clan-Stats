@@ -242,8 +242,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-28T05:52:17.799745+11:00",
-    "total": 100600,
+    "updatedAt": "2026-12-28T06:52:25.097213+11:00",
+    "total": 100900,
     "members": [
       {
         "uid": 29321884,
@@ -276,14 +276,14 @@
         "score": 6300
       },
       {
-        "uid": 108860725,
-        "name": "RetinaDNA",
-        "rank": 6,
-        "score": 5400
-      },
-      {
         "uid": 18115624,
         "name": "Oopsie-Daisy",
+        "rank": 6,
+        "score": 5700
+      },
+      {
+        "uid": 108860725,
+        "name": "RetinaDNA",
         "rank": 7,
         "score": 5400
       },
