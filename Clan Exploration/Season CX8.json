@@ -242,20 +242,20 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-27T16:50:44.600707+11:00",
-    "total": 90400,
+    "updatedAt": "2026-12-27T17:50:52.639701+11:00",
+    "total": 91100,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 7600
+        "score": 7900
       },
       {
         "uid": 36484758,
         "name": "Belthazar",
         "rank": 2,
-        "score": 6600
+        "score": 7000
       },
       {
         "uid": 66607264,
