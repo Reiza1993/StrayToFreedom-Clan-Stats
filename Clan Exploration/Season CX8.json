@@ -242,14 +242,14 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-27T14:50:30.472812+11:00",
-    "total": 88700,
+    "updatedAt": "2026-12-27T15:50:37.344120+11:00",
+    "total": 89400,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 7500
+        "score": 7600
       },
       {
         "uid": 36484758,
@@ -267,7 +267,7 @@
         "uid": 10754439,
         "name": "HakiLuffy",
         "rank": 4,
-        "score": 5400
+        "score": 5600
       },
       {
         "uid": 103516442,
@@ -330,32 +330,32 @@
         "score": 2400
       },
       {
+        "uid": 61865023,
+        "name": "RexPanda",
+        "rank": 15,
+        "score": 2400
+      },
+      {
         "uid": 113690788,
         "name": "Apathy_",
-        "rank": 15,
+        "rank": 16,
         "score": 2100
       },
       {
         "uid": 88203044,
         "name": "p88203044",
-        "rank": 16,
+        "rank": 17,
         "score": 2000
       },
       {
         "uid": 100876140,
         "name": "Scoundrel536",
-        "rank": 17,
+        "rank": 18,
         "score": 2000
       },
       {
         "uid": 64159848,
         "name": "forestclan",
-        "rank": 18,
-        "score": 2000
-      },
-      {
-        "uid": 61865023,
-        "name": "RexPanda",
         "rank": 19,
         "score": 2000
       },
