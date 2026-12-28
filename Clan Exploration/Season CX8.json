@@ -242,8 +242,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-29T02:46:12.197690+11:00",
-    "total": 115000,
+    "updatedAt": "2026-12-29T03:46:20.429795+11:00",
+    "total": 116200,
     "members": [
       {
         "uid": 29321884,
@@ -273,13 +273,13 @@
         "uid": 103516442,
         "name": "DAYO-P",
         "rank": 5,
-        "score": 7300
+        "score": 7700
       },
       {
         "uid": 18115624,
         "name": "Oopsie-Daisy",
         "rank": 6,
-        "score": 6100
+        "score": 6500
       },
       {
         "uid": 108860725,
@@ -300,16 +300,16 @@
         "score": 5200
       },
       {
-        "uid": 59566866,
-        "name": "FlyingDutchy",
-        "rank": 10,
-        "score": 4400
-      },
-      {
         "uid": 42702947,
         "name": null,
+        "rank": 10,
+        "score": 4500
+      },
+      {
+        "uid": 59566866,
+        "name": "FlyingDutchy",
         "rank": 11,
-        "score": 4100
+        "score": 4400
       },
       {
         "uid": 26277677,
@@ -476,8 +476,8 @@
     ]
   },
   "cxBoss": {
-    "updatedAt": "2026-12-28T15:38:38.461808+11:00",
-    "total": 26923,
+    "updatedAt": "2026-12-29T03:46:20.429795+11:00",
+    "total": 26936,
     "members": [
       {
         "uid": 103516442,
@@ -492,34 +492,34 @@
         "score": 837
       },
       {
+        "uid": 113690788,
+        "name": "Apathy_",
+        "rank": 3,
+        "score": 835
+      },
+      {
         "uid": 64676255,
         "name": "盾Heathcliff剣",
-        "rank": 3,
+        "rank": 4,
         "score": 833
       },
       {
         "uid": 83861839,
         "name": "groggen",
-        "rank": 4,
+        "rank": 5,
         "score": 830
       },
       {
         "uid": 80972473,
         "name": "Cunner88",
-        "rank": 5,
+        "rank": 6,
         "score": 826
       },
       {
         "uid": 83339881,
         "name": "Fl3xas",
-        "rank": 6,
-        "score": 824
-      },
-      {
-        "uid": 113690788,
-        "name": "Apathy_",
         "rank": 7,
-        "score": 823
+        "score": 824
       },
       {
         "uid": 108546985,
@@ -663,7 +663,7 @@
         "uid": 42702947,
         "name": null,
         "rank": 31,
-        "score": 745
+        "score": 746
       },
       {
         "uid": 70603922,
