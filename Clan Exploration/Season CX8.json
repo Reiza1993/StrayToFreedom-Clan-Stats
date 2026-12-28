@@ -242,8 +242,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-29T04:46:27.875439+11:00",
-    "total": 118200,
+    "updatedAt": "2026-12-29T05:46:34.476890+11:00",
+    "total": 118600,
     "members": [
       {
         "uid": 29321884,
@@ -288,16 +288,16 @@
         "score": 5800
       },
       {
-        "uid": 108860725,
-        "name": "RetinaDNA",
-        "rank": 8,
-        "score": 5400
-      },
-      {
         "uid": 79510960,
         "name": "theLP",
+        "rank": 8,
+        "score": 5600
+      },
+      {
+        "uid": 108860725,
+        "name": "RetinaDNA",
         "rank": 9,
-        "score": 5200
+        "score": 5400
       },
       {
         "uid": 59566866,
