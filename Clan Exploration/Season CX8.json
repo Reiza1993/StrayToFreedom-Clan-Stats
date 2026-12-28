@@ -242,8 +242,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-28T12:53:05.552591+11:00",
-    "total": 104300,
+    "updatedAt": "2026-12-28T13:53:12.014764+11:00",
+    "total": 105500,
     "members": [
       {
         "uid": 29321884,
@@ -267,7 +267,7 @@
         "uid": 10754439,
         "name": "HakiLuffy",
         "rank": 4,
-        "score": 7000
+        "score": 7400
       },
       {
         "uid": 103516442,
@@ -288,22 +288,22 @@
         "score": 5400
       },
       {
+        "uid": 112772047,
+        "name": "VictorMolusco",
+        "rank": 8,
+        "score": 4600
+      },
+      {
         "uid": 79510960,
         "name": "theLP",
-        "rank": 8,
+        "rank": 9,
         "score": 4400
       },
       {
         "uid": 59566866,
         "name": "FlyingDutchy",
-        "rank": 9,
-        "score": 4400
-      },
-      {
-        "uid": 112772047,
-        "name": "VictorMolusco",
         "rank": 10,
-        "score": 4200
+        "score": 4400
       },
       {
         "uid": 42702947,
@@ -432,26 +432,26 @@
         "score": 800
       },
       {
+        "uid": 60687252,
+        "name": "һan",
+        "rank": 32,
+        "score": 800
+      },
+      {
         "uid": 106162623,
         "name": "gubrax",
-        "rank": 32,
+        "rank": 33,
         "score": 400
       },
       {
         "uid": 30658936,
         "name": "Gritchen",
-        "rank": 33,
+        "rank": 34,
         "score": 400
       },
       {
         "uid": 75174428,
         "name": "PastalaVista",
-        "rank": 34,
-        "score": 400
-      },
-      {
-        "uid": 60687252,
-        "name": "һan",
         "rank": 35,
         "score": 400
       },
