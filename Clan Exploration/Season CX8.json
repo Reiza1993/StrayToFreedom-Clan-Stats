@@ -242,8 +242,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-30T00:16:52.503440+11:00",
-    "total": 131500,
+    "updatedAt": "2026-12-30T02:17:06.734176+11:00",
+    "total": 131900,
     "members": [
       {
         "uid": 29321884,
@@ -378,20 +378,20 @@
         "score": 2000
       },
       {
+        "uid": 70603922,
+        "name": "BlackFlamE",
+        "rank": 23,
+        "score": 2000
+      },
+      {
         "uid": 119191315,
         "name": "Gol.D.蒂咪",
-        "rank": 23,
+        "rank": 24,
         "score": 1600
       },
       {
         "uid": 87244358,
         "name": "神Sterben死",
-        "rank": 24,
-        "score": 1600
-      },
-      {
-        "uid": 70603922,
-        "name": "BlackFlamE",
         "rank": 25,
         "score": 1600
       },
