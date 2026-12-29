@@ -242,8 +242,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-30T04:17:21.404348+11:00",
-    "total": 133900,
+    "updatedAt": "2026-12-30T05:17:28.867633+11:00",
+    "total": 134300,
     "members": [
       {
         "uid": 29321884,
@@ -294,28 +294,28 @@
         "score": 6300
       },
       {
+        "uid": 42702947,
+        "name": null,
+        "rank": 9,
+        "score": 5500
+      },
+      {
         "uid": 108860725,
         "name": "RetinaDNA",
-        "rank": 9,
+        "rank": 10,
         "score": 5400
       },
       {
         "uid": 26277677,
         "name": "BobBobberson",
-        "rank": 10,
+        "rank": 11,
         "score": 5300
       },
       {
         "uid": 59566866,
         "name": "FlyingDutchy",
-        "rank": 11,
-        "score": 5200
-      },
-      {
-        "uid": 42702947,
-        "name": null,
         "rank": 12,
-        "score": 5100
+        "score": 5200
       },
       {
         "uid": 64676255,
