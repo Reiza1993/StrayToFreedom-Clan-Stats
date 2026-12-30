@@ -242,32 +242,32 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-30T18:19:03.062031+11:00",
-    "total": 143300,
+    "updatedAt": "2026-12-30T19:19:10.775713+11:00",
+    "total": 145100,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 14100
+        "score": 14400
       },
       {
         "uid": 36484758,
         "name": "Belthazar",
         "rank": 2,
-        "score": 13000
+        "score": 13400
       },
       {
         "uid": 66607264,
         "name": null,
         "rank": 3,
-        "score": 11100
+        "score": 11500
       },
       {
         "uid": 10754439,
         "name": "HakiLuffy",
         "rank": 4,
-        "score": 10800
+        "score": 11100
       },
       {
         "uid": 103516442,
@@ -285,7 +285,7 @@
         "uid": 79510960,
         "name": "theLP",
         "rank": 7,
-        "score": 7100
+        "score": 7500
       },
       {
         "uid": 112772047,
@@ -476,8 +476,8 @@
     ]
   },
   "cxBoss": {
-    "updatedAt": "2026-12-30T06:17:36.244892+11:00",
-    "total": 27723,
+    "updatedAt": "2026-12-30T19:19:10.775713+11:00",
+    "total": 28469,
     "members": [
       {
         "uid": 103516442,
@@ -672,34 +672,34 @@
         "score": 746
       },
       {
+        "uid": 35869301,
+        "name": "Toddlerr",
+        "rank": 33,
+        "score": 746
+      },
+      {
         "uid": 70603922,
         "name": "BlackFlamE",
-        "rank": 33,
+        "rank": 34,
         "score": 730
       },
       {
         "uid": 36484758,
         "name": "Belthazar",
-        "rank": 34,
+        "rank": 35,
         "score": 712
       },
       {
         "uid": 18115624,
         "name": "Oopsie-Daisy",
-        "rank": 35,
+        "rank": 36,
         "score": 504
       },
       {
         "uid": 115742768,
         "name": "SterbyTools",
-        "rank": 36,
-        "score": 181
-      },
-      {
-        "uid": 35869301,
-        "name": "Toddlerr",
         "rank": 37,
-        "score": 0
+        "score": 181
       },
       {
         "uid": 75174428,
