@@ -242,8 +242,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2026-12-30T20:19:17.831941+11:00",
-    "total": 145700,
+    "updatedAt": "2026-12-30T21:19:24.697338+11:00",
+    "total": 146300,
     "members": [
       {
         "uid": 29321884,
@@ -267,7 +267,7 @@
         "uid": 10754439,
         "name": "HakiLuffy",
         "rank": 4,
-        "score": 11200
+        "score": 11400
       },
       {
         "uid": 103516442,
@@ -342,44 +342,44 @@
         "score": 2400
       },
       {
+        "uid": 70603922,
+        "name": "BlackFlamE",
+        "rank": 17,
+        "score": 2400
+      },
+      {
         "uid": 113690788,
         "name": "Apathy_",
-        "rank": 17,
+        "rank": 18,
         "score": 2100
       },
       {
         "uid": 88203044,
         "name": "p88203044",
-        "rank": 18,
+        "rank": 19,
         "score": 2000
       },
       {
         "uid": 100876140,
         "name": "Scoundrel536",
-        "rank": 19,
+        "rank": 20,
         "score": 2000
       },
       {
         "uid": 64159848,
         "name": "forestclan",
-        "rank": 20,
+        "rank": 21,
         "score": 2000
       },
       {
         "uid": 51071110,
         "name": "samwise08",
-        "rank": 21,
+        "rank": 22,
         "score": 2000
       },
       {
         "uid": 80018314,
         "name": null,
-        "rank": 22,
-        "score": 2000
-      },
-      {
-        "uid": 70603922,
-        "name": "BlackFlamE",
         "rank": 23,
         "score": 2000
       },
