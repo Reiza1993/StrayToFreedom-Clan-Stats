@@ -7,42 +7,42 @@
   "previousSeasonFinalTotal": 148100,
   "milestoneSnapshot": null,
   "cxRank": {
-    "updatedAt": "2026-12-31T11:57:44.713564+11:00",
-    "total": 6600,
+    "updatedAt": "2026-12-31T12:57:48.519074+11:00",
+    "total": 7300,
     "members": [
-      {
-        "uid": 108860725,
-        "name": "RetinaDNA",
-        "rank": 1,
-        "score": 1100
-      },
       {
         "uid": 29321884,
         "name": "RABBIT5",
+        "rank": 1,
+        "score": 1200
+      },
+      {
+        "uid": 108860725,
+        "name": "RetinaDNA",
         "rank": 2,
-        "score": 1000
+        "score": 1200
+      },
+      {
+        "uid": 66607264,
+        "name": null,
+        "rank": 3,
+        "score": 800
       },
       {
         "uid": 103516442,
         "name": "DAYO-P",
-        "rank": 3,
+        "rank": 4,
         "score": 700
       },
       {
         "uid": 100876140,
         "name": "Scoundrel536",
-        "rank": 4,
+        "rank": 5,
         "score": 600
       },
       {
         "uid": 83339881,
         "name": "Fl3xas",
-        "rank": 5,
-        "score": 400
-      },
-      {
-        "uid": 66607264,
-        "name": null,
         "rank": 6,
         "score": 400
       },
