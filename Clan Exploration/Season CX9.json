@@ -7,8 +7,8 @@
   "previousSeasonFinalTotal": 148100,
   "milestoneSnapshot": null,
   "cxRank": {
-    "updatedAt": "2026-12-31T23:26:38.293456+11:00",
-    "total": 21000,
+    "updatedAt": "2027-01-01T00:26:42.492558+11:00",
+    "total": 21800,
     "members": [
       {
         "uid": 29321884,
@@ -53,28 +53,28 @@
         "score": 1400
       },
       {
+        "uid": 83339881,
+        "name": "Fl3xas",
+        "rank": 8,
+        "score": 1400
+      },
+      {
         "uid": 42702947,
         "name": null,
-        "rank": 8,
+        "rank": 9,
         "score": 1200
       },
       {
         "uid": 88203044,
         "name": "p88203044",
-        "rank": 9,
+        "rank": 10,
         "score": 1200
       },
       {
         "uid": 64159848,
         "name": "forestclan",
-        "rank": 10,
-        "score": 1100
-      },
-      {
-        "uid": 83339881,
-        "name": "Fl3xas",
         "rank": 11,
-        "score": 1000
+        "score": 1100
       },
       {
         "uid": 119191315,
@@ -137,92 +137,92 @@
         "score": 400
       },
       {
+        "uid": 83861839,
+        "name": "groggen",
+        "rank": 22,
+        "score": 400
+      },
+      {
         "uid": 40001195,
         "name": "Ӂ-ShhImB☆tm☆n",
-        "rank": 22,
+        "rank": 23,
         "score": 0
       },
       {
         "uid": 51071110,
         "name": "samwise08",
-        "rank": 23,
+        "rank": 24,
         "score": 0
       },
       {
         "uid": 79510960,
         "name": "theLP",
-        "rank": 24,
+        "rank": 25,
         "score": 0
       },
       {
         "uid": 80018314,
         "name": null,
-        "rank": 25,
+        "rank": 26,
         "score": 0
       },
       {
         "uid": 61865023,
         "name": "RexPanda",
-        "rank": 26,
+        "rank": 27,
         "score": 0
       },
       {
         "uid": 87954282,
         "name": "SngphO",
-        "rank": 27,
+        "rank": 28,
         "score": 0
       },
       {
         "uid": 115742768,
         "name": "SterbyTools",
-        "rank": 28,
+        "rank": 29,
         "score": 0
       },
       {
         "uid": 35869301,
         "name": "Toddlerr",
-        "rank": 29,
+        "rank": 30,
         "score": 0
       },
       {
         "uid": 27113479,
         "name": "silverxz",
-        "rank": 30,
+        "rank": 31,
         "score": 0
       },
       {
         "uid": 70603922,
         "name": "BlackFlamE",
-        "rank": 31,
+        "rank": 32,
         "score": 0
       },
       {
         "uid": 75174428,
         "name": "PastalaVista",
-        "rank": 32,
+        "rank": 33,
         "score": 0
       },
       {
         "uid": 80972473,
         "name": "Cunner88",
-        "rank": 33,
+        "rank": 34,
         "score": 0
       },
       {
         "uid": 30658936,
         "name": "Gritchen",
-        "rank": 34,
+        "rank": 35,
         "score": 0
       },
       {
         "uid": 106162623,
         "name": "gubrax",
-        "rank": 35,
-        "score": 0
-      },
-      {
-        "uid": 83861839,
-        "name": "groggen",
         "rank": 36,
         "score": 0
       },
