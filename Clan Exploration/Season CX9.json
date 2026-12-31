@@ -7,8 +7,8 @@
   "previousSeasonFinalTotal": 148100,
   "milestoneSnapshot": null,
   "cxRank": {
-    "updatedAt": "2027-01-01T09:27:25.506207+11:00",
-    "total": 34200,
+    "updatedAt": "2027-01-01T10:27:29.900967+11:00",
+    "total": 35000,
     "members": [
       {
         "uid": 29321884,
@@ -17,22 +17,22 @@
         "score": 2500
       },
       {
+        "uid": 100876140,
+        "name": "Scoundrel536",
+        "rank": 2,
+        "score": 2500
+      },
+      {
         "uid": 108860725,
         "name": "RetinaDNA",
-        "rank": 2,
+        "rank": 3,
         "score": 2300
       },
       {
         "uid": 66607264,
         "name": null,
-        "rank": 3,
-        "score": 2300
-      },
-      {
-        "uid": 100876140,
-        "name": "Scoundrel536",
         "rank": 4,
-        "score": 2100
+        "score": 2300
       },
       {
         "uid": 36484758,
@@ -83,34 +83,34 @@
         "score": 1300
       },
       {
+        "uid": 113690788,
+        "name": "Apathy_",
+        "rank": 13,
+        "score": 1300
+      },
+      {
         "uid": 108546985,
         "name": "pumpenjoe",
-        "rank": 13,
+        "rank": 14,
         "score": 1200
       },
       {
         "uid": 64676255,
         "name": "盾Heathcliff剣",
-        "rank": 14,
+        "rank": 15,
         "score": 1200
       },
       {
         "uid": 112772047,
         "name": "VictorMolusco",
-        "rank": 15,
+        "rank": 16,
         "score": 1200
       },
       {
         "uid": 119191315,
         "name": "Gol.D.蒂咪",
-        "rank": 16,
-        "score": 1100
-      },
-      {
-        "uid": 113690788,
-        "name": "Apathy_",
         "rank": 17,
-        "score": 900
+        "score": 1100
       },
       {
         "uid": 107800537,
