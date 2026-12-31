@@ -7,8 +7,8 @@
   "previousSeasonFinalTotal": 148100,
   "milestoneSnapshot": null,
   "cxRank": {
-    "updatedAt": "2027-01-01T01:26:47.245140+11:00",
-    "total": 23500,
+    "updatedAt": "2027-01-01T02:26:53.226902+11:00",
+    "total": 25100,
     "members": [
       {
         "uid": 29321884,
@@ -77,50 +77,50 @@
         "score": 1200
       },
       {
+        "uid": 108546985,
+        "name": "pumpenjoe",
+        "rank": 12,
+        "score": 1200
+      },
+      {
         "uid": 64159848,
         "name": "forestclan",
-        "rank": 12,
+        "rank": 13,
         "score": 1100
       },
       {
         "uid": 119191315,
         "name": "Gol.D.蒂咪",
-        "rank": 13,
+        "rank": 14,
         "score": 1100
       },
       {
         "uid": 107800537,
         "name": "xSurgeonOfDeathx",
-        "rank": 14,
+        "rank": 15,
         "score": 800
       },
       {
-        "uid": 108546985,
-        "name": "pumpenjoe",
-        "rank": 15,
+        "uid": 113690788,
+        "name": "Apathy_",
+        "rank": 16,
         "score": 800
       },
       {
         "uid": 64676255,
         "name": "盾Heathcliff剣",
-        "rank": 16,
-        "score": 400
-      },
-      {
-        "uid": 113690788,
-        "name": "Apathy_",
         "rank": 17,
-        "score": 400
-      },
-      {
-        "uid": 59566866,
-        "name": "FlyingDutchy",
-        "rank": 18,
-        "score": 400
+        "score": 800
       },
       {
         "uid": 87244358,
         "name": "神Sterben死",
+        "rank": 18,
+        "score": 800
+      },
+      {
+        "uid": 59566866,
+        "name": "FlyingDutchy",
         "rank": 19,
         "score": 400
       },
