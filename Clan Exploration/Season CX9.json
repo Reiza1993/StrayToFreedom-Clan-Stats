@@ -7,8 +7,8 @@
   "previousSeasonFinalTotal": 148100,
   "milestoneSnapshot": null,
   "cxRank": {
-    "updatedAt": "2027-01-01T02:26:53.226902+11:00",
-    "total": 25100,
+    "updatedAt": "2027-01-01T03:26:57.978829+11:00",
+    "total": 26200,
     "members": [
       {
         "uid": 29321884,
@@ -23,34 +23,34 @@
         "score": 1900
       },
       {
+        "uid": 100876140,
+        "name": "Scoundrel536",
+        "rank": 3,
+        "score": 1700
+      },
+      {
         "uid": 36484758,
         "name": "Belthazar",
-        "rank": 3,
+        "rank": 4,
         "score": 1600
       },
       {
         "uid": 66607264,
         "name": null,
-        "rank": 4,
+        "rank": 5,
         "score": 1500
       },
       {
         "uid": 103516442,
         "name": "DAYO-P",
-        "rank": 5,
+        "rank": 6,
         "score": 1500
       },
       {
         "uid": 10754439,
         "name": "HakiLuffy",
-        "rank": 6,
-        "score": 1500
-      },
-      {
-        "uid": 100876140,
-        "name": "Scoundrel536",
         "rank": 7,
-        "score": 1400
+        "score": 1500
       },
       {
         "uid": 83339881,
@@ -119,20 +119,20 @@
         "score": 800
       },
       {
+        "uid": 112772047,
+        "name": "VictorMolusco",
+        "rank": 19,
+        "score": 800
+      },
+      {
         "uid": 59566866,
         "name": "FlyingDutchy",
-        "rank": 19,
+        "rank": 20,
         "score": 400
       },
       {
         "uid": 60687252,
         "name": "һan",
-        "rank": 20,
-        "score": 400
-      },
-      {
-        "uid": 112772047,
-        "name": "VictorMolusco",
         "rank": 21,
         "score": 400
       },
@@ -149,26 +149,26 @@
         "score": 400
       },
       {
+        "uid": 80018314,
+        "name": null,
+        "rank": 24,
+        "score": 400
+      },
+      {
         "uid": 40001195,
         "name": "Ӂ-ShhImB☆tm☆n",
-        "rank": 24,
+        "rank": 25,
         "score": 0
       },
       {
         "uid": 51071110,
         "name": "samwise08",
-        "rank": 25,
+        "rank": 26,
         "score": 0
       },
       {
         "uid": 79510960,
         "name": "theLP",
-        "rank": 26,
-        "score": 0
-      },
-      {
-        "uid": 80018314,
-        "name": null,
         "rank": 27,
         "score": 0
       },
