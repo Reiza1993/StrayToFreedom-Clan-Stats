@@ -248,8 +248,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2027-01-02T03:29:18.161179+11:00",
-    "total": 57000,
+    "updatedAt": "2027-01-02T04:29:26.545943+11:00",
+    "total": 57500,
     "members": [
       {
         "uid": 29321884,
@@ -273,25 +273,25 @@
         "uid": 10754439,
         "name": "HakiLuffy",
         "rank": 4,
+        "score": 3400
+      },
+      {
+        "uid": 100876140,
+        "name": "Scoundrel536",
+        "rank": 5,
         "score": 3300
       },
       {
         "uid": 103516442,
         "name": "DAYO-P",
-        "rank": 5,
+        "rank": 6,
         "score": 3200
       },
       {
         "uid": 108860725,
         "name": "RetinaDNA",
-        "rank": 6,
-        "score": 3100
-      },
-      {
-        "uid": 100876140,
-        "name": "Scoundrel536",
         "rank": 7,
-        "score": 2900
+        "score": 3100
       },
       {
         "uid": 88203044,
