@@ -248,8 +248,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2027-01-02T01:29:02.717739+11:00",
-    "total": 54800,
+    "updatedAt": "2027-01-02T02:29:10.395516+11:00",
+    "total": 55700,
     "members": [
       {
         "uid": 29321884,
@@ -279,43 +279,43 @@
         "uid": 103516442,
         "name": "DAYO-P",
         "rank": 5,
+        "score": 3200
+      },
+      {
+        "uid": 108860725,
+        "name": "RetinaDNA",
+        "rank": 6,
         "score": 3000
       },
       {
         "uid": 100876140,
         "name": "Scoundrel536",
-        "rank": 6,
+        "rank": 7,
         "score": 2900
       },
       {
         "uid": 88203044,
         "name": "p88203044",
-        "rank": 7,
+        "rank": 8,
         "score": 2800
       },
       {
         "uid": 83339881,
         "name": "Fl3xas",
-        "rank": 8,
-        "score": 2700
-      },
-      {
-        "uid": 108860725,
-        "name": "RetinaDNA",
         "rank": 9,
         "score": 2700
       },
       {
-        "uid": 18115624,
-        "name": "Oopsie-Daisy",
-        "rank": 10,
-        "score": 2100
-      },
-      {
         "uid": 42702947,
         "name": null,
+        "rank": 10,
+        "score": 2300
+      },
+      {
+        "uid": 18115624,
+        "name": "Oopsie-Daisy",
         "rank": 11,
-        "score": 1900
+        "score": 2100
       },
       {
         "uid": 119191315,
@@ -488,8 +488,8 @@
     ]
   },
   "cxBoss": {
-    "updatedAt": "2027-01-02T01:29:02.717739+11:00",
-    "total": 10584,
+    "updatedAt": "2027-01-02T02:29:10.395516+11:00",
+    "total": 11426,
     "members": [
       {
         "uid": 103516442,
@@ -564,104 +564,104 @@
         "score": 782
       },
       {
+        "uid": 42702947,
+        "name": null,
+        "rank": 13,
+        "score": 772
+      },
+      {
         "uid": 36484758,
         "name": "Belthazar",
-        "rank": 13,
+        "rank": 14,
         "score": 718
+      },
+      {
+        "uid": 115742768,
+        "name": "SterbyTools",
+        "rank": 15,
+        "score": 70
       },
       {
         "uid": 51071110,
         "name": "samwise08",
-        "rank": 14,
+        "rank": 16,
         "score": 0
       },
       {
         "uid": 79510960,
         "name": "theLP",
-        "rank": 15,
+        "rank": 17,
         "score": 0
       },
       {
         "uid": 80018314,
         "name": null,
-        "rank": 16,
+        "rank": 18,
         "score": 0
       },
       {
         "uid": 61865023,
         "name": "RexPanda",
-        "rank": 17,
+        "rank": 19,
         "score": 0
       },
       {
         "uid": 108546985,
         "name": "pumpenjoe",
-        "rank": 18,
+        "rank": 20,
         "score": 0
       },
       {
         "uid": 87954282,
         "name": "SngphO",
-        "rank": 19,
-        "score": 0
-      },
-      {
-        "uid": 115742768,
-        "name": "SterbyTools",
-        "rank": 20,
+        "rank": 21,
         "score": 0
       },
       {
         "uid": 35869301,
         "name": "Toddlerr",
-        "rank": 21,
+        "rank": 22,
         "score": 0
       },
       {
         "uid": 66607264,
         "name": null,
-        "rank": 22,
+        "rank": 23,
         "score": 0
       },
       {
         "uid": 27113479,
         "name": "silverxz",
-        "rank": 23,
+        "rank": 24,
         "score": 0
       },
       {
         "uid": 59566866,
         "name": "FlyingDutchy",
-        "rank": 24,
+        "rank": 25,
         "score": 0
       },
       {
         "uid": 41982496,
         "name": "Vincent+",
-        "rank": 25,
+        "rank": 26,
         "score": 0
       },
       {
         "uid": 88203044,
         "name": "p88203044",
-        "rank": 26,
+        "rank": 27,
         "score": 0
       },
       {
         "uid": 70603922,
         "name": "BlackFlamE",
-        "rank": 27,
+        "rank": 28,
         "score": 0
       },
       {
         "uid": 75174428,
         "name": "PastalaVista",
-        "rank": 28,
-        "score": 0
-      },
-      {
-        "uid": 42702947,
-        "name": null,
         "rank": 29,
         "score": 0
       },
