@@ -7,8 +7,8 @@
   "previousSeasonFinalTotal": 148100,
   "milestoneSnapshot": null,
   "cxRank": {
-    "updatedAt": "2027-01-01T10:27:29.900967+11:00",
-    "total": 35000,
+    "updatedAt": "2027-01-01T11:27:34.351470+11:00",
+    "total": 35800,
     "members": [
       {
         "uid": 29321884,
@@ -23,22 +23,22 @@
         "score": 2500
       },
       {
+        "uid": 36484758,
+        "name": "Belthazar",
+        "rank": 3,
+        "score": 2400
+      },
+      {
         "uid": 108860725,
         "name": "RetinaDNA",
-        "rank": 3,
+        "rank": 4,
         "score": 2300
       },
       {
         "uid": 66607264,
         "name": null,
-        "rank": 4,
-        "score": 2300
-      },
-      {
-        "uid": 36484758,
-        "name": "Belthazar",
         "rank": 5,
-        "score": 2000
+        "score": 2300
       },
       {
         "uid": 83339881,
@@ -53,16 +53,16 @@
         "score": 2000
       },
       {
-        "uid": 10754439,
-        "name": "HakiLuffy",
-        "rank": 8,
-        "score": 1800
-      },
-      {
         "uid": 103516442,
         "name": "DAYO-P",
+        "rank": 8,
+        "score": 2000
+      },
+      {
+        "uid": 10754439,
+        "name": "HakiLuffy",
         "rank": 9,
-        "score": 1600
+        "score": 1800
       },
       {
         "uid": 42702947,
