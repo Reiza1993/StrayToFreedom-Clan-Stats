@@ -7,8 +7,8 @@
   "previousSeasonFinalTotal": 148100,
   "milestoneSnapshot": null,
   "cxRank": {
-    "updatedAt": "2027-01-01T12:27:38.528716+11:00",
-    "total": 38900,
+    "updatedAt": "2027-01-01T13:27:42.734058+11:00",
+    "total": 40000,
     "members": [
       {
         "uid": 29321884,
@@ -65,16 +65,16 @@
         "score": 2000
       },
       {
-        "uid": 18115624,
-        "name": "Oopsie-Daisy",
-        "rank": 10,
-        "score": 1700
-      },
-      {
         "uid": 42702947,
         "name": null,
+        "rank": 10,
+        "score": 1900
+      },
+      {
+        "uid": 18115624,
+        "name": "Oopsie-Daisy",
         "rank": 11,
-        "score": 1600
+        "score": 1700
       },
       {
         "uid": 108546985,
@@ -125,62 +125,62 @@
         "score": 800
       },
       {
+        "uid": 80972473,
+        "name": "Cunner88",
+        "rank": 20,
+        "score": 800
+      },
+      {
         "uid": 59566866,
         "name": "FlyingDutchy",
-        "rank": 20,
+        "rank": 21,
         "score": 400
       },
       {
         "uid": 60687252,
         "name": "һan",
-        "rank": 21,
+        "rank": 22,
         "score": 400
       },
       {
         "uid": 83861839,
         "name": "groggen",
-        "rank": 22,
+        "rank": 23,
         "score": 400
       },
       {
         "uid": 11463573,
         "name": "faxnem",
-        "rank": 23,
+        "rank": 24,
         "score": 400
       },
       {
         "uid": 80018314,
         "name": null,
-        "rank": 24,
+        "rank": 25,
         "score": 400
       },
       {
         "uid": 27113479,
         "name": "silverxz",
-        "rank": 25,
+        "rank": 26,
         "score": 400
       },
       {
         "uid": 30658936,
         "name": "Gritchen",
-        "rank": 26,
+        "rank": 27,
         "score": 400
       },
       {
         "uid": 87954282,
         "name": "SngphO",
-        "rank": 27,
+        "rank": 28,
         "score": 400
       },
       {
         "uid": 26277677,
         "name": "BobBobberson",
-        "rank": 28,
-        "score": 400
-      },
-      {
-        "uid": 80972473,
-        "name": "Cunner88",
         "rank": 29,
         "score": 400
       },
@@ -191,20 +191,20 @@
         "score": 400
       },
       {
+        "uid": 61865023,
+        "name": "RexPanda",
+        "rank": 31,
+        "score": 400
+      },
+      {
         "uid": 40001195,
         "name": "Ӂ-ShhImB☆tm☆n",
-        "rank": 31,
+        "rank": 32,
         "score": 0
       },
       {
         "uid": 79510960,
         "name": "theLP",
-        "rank": 32,
-        "score": 0
-      },
-      {
-        "uid": 61865023,
-        "name": "RexPanda",
         "rank": 33,
         "score": 0
       },
