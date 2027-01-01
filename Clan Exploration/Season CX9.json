@@ -7,8 +7,8 @@
   "previousSeasonFinalTotal": 148100,
   "milestoneSnapshot": null,
   "cxRank": {
-    "updatedAt": "2027-01-01T14:27:46.759603+11:00",
-    "total": 40400,
+    "updatedAt": "2027-01-01T15:27:51.349477+11:00",
+    "total": 41200,
     "members": [
       {
         "uid": 29321884,
@@ -17,22 +17,22 @@
         "score": 2900
       },
       {
+        "uid": 36484758,
+        "name": "Belthazar",
+        "rank": 2,
+        "score": 2800
+      },
+      {
         "uid": 66607264,
         "name": null,
-        "rank": 2,
+        "rank": 3,
         "score": 2700
       },
       {
         "uid": 100876140,
         "name": "Scoundrel536",
-        "rank": 3,
-        "score": 2500
-      },
-      {
-        "uid": 36484758,
-        "name": "Belthazar",
         "rank": 4,
-        "score": 2400
+        "score": 2500
       },
       {
         "uid": 88203044,
@@ -197,50 +197,50 @@
         "score": 400
       },
       {
+        "uid": 106162623,
+        "name": "gubrax",
+        "rank": 32,
+        "score": 400
+      },
+      {
         "uid": 40001195,
         "name": "Ӂ-ShhImB☆tm☆n",
-        "rank": 32,
+        "rank": 33,
         "score": 0
       },
       {
         "uid": 79510960,
         "name": "theLP",
-        "rank": 33,
+        "rank": 34,
         "score": 0
       },
       {
         "uid": 115742768,
         "name": "SterbyTools",
-        "rank": 34,
+        "rank": 35,
         "score": 0
       },
       {
         "uid": 35869301,
         "name": "Toddlerr",
-        "rank": 35,
+        "rank": 36,
         "score": 0
       },
       {
         "uid": 41982496,
         "name": "Vincent+",
-        "rank": 36,
+        "rank": 37,
         "score": 0
       },
       {
         "uid": 70603922,
         "name": "BlackFlamE",
-        "rank": 37,
+        "rank": 38,
         "score": 0
       },
       {
         "uid": 75174428,
         "name": "PastalaVista",
-        "rank": 38,
-        "score": 0
-      },
-      {
-        "uid": 106162623,
-        "name": "gubrax",
         "rank": 39,
         "score": 0
       }
