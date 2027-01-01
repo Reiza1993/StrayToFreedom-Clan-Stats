@@ -7,36 +7,36 @@
   "previousSeasonFinalTotal": 148100,
   "milestoneSnapshot": null,
   "cxRank": {
-    "updatedAt": "2027-01-01T11:27:34.351470+11:00",
-    "total": 35800,
+    "updatedAt": "2027-01-01T12:27:38.528716+11:00",
+    "total": 38900,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 2500
+        "score": 2900
+      },
+      {
+        "uid": 66607264,
+        "name": null,
+        "rank": 2,
+        "score": 2700
       },
       {
         "uid": 100876140,
         "name": "Scoundrel536",
-        "rank": 2,
+        "rank": 3,
         "score": 2500
       },
       {
         "uid": 36484758,
         "name": "Belthazar",
-        "rank": 3,
+        "rank": 4,
         "score": 2400
       },
       {
         "uid": 108860725,
         "name": "RetinaDNA",
-        "rank": 4,
-        "score": 2300
-      },
-      {
-        "uid": 66607264,
-        "name": null,
         "rank": 5,
         "score": 2300
       },
@@ -44,73 +44,73 @@
         "uid": 83339881,
         "name": "Fl3xas",
         "rank": 6,
-        "score": 2000
+        "score": 2300
+      },
+      {
+        "uid": 10754439,
+        "name": "HakiLuffy",
+        "rank": 7,
+        "score": 2200
       },
       {
         "uid": 88203044,
         "name": "p88203044",
-        "rank": 7,
+        "rank": 8,
         "score": 2000
       },
       {
         "uid": 103516442,
         "name": "DAYO-P",
-        "rank": 8,
+        "rank": 9,
         "score": 2000
       },
       {
-        "uid": 10754439,
-        "name": "HakiLuffy",
-        "rank": 9,
-        "score": 1800
+        "uid": 18115624,
+        "name": "Oopsie-Daisy",
+        "rank": 10,
+        "score": 1700
       },
       {
         "uid": 42702947,
         "name": null,
-        "rank": 10,
+        "rank": 11,
+        "score": 1600
+      },
+      {
+        "uid": 108546985,
+        "name": "pumpenjoe",
+        "rank": 12,
         "score": 1600
       },
       {
         "uid": 64159848,
         "name": "forestclan",
-        "rank": 11,
+        "rank": 13,
         "score": 1500
       },
       {
-        "uid": 18115624,
-        "name": "Oopsie-Daisy",
-        "rank": 12,
-        "score": 1300
+        "uid": 119191315,
+        "name": "Gol.D.蒂咪",
+        "rank": 14,
+        "score": 1500
       },
       {
         "uid": 113690788,
         "name": "Apathy_",
-        "rank": 13,
+        "rank": 15,
         "score": 1300
-      },
-      {
-        "uid": 108546985,
-        "name": "pumpenjoe",
-        "rank": 14,
-        "score": 1200
       },
       {
         "uid": 64676255,
         "name": "盾Heathcliff剣",
-        "rank": 15,
+        "rank": 16,
         "score": 1200
       },
       {
         "uid": 112772047,
         "name": "VictorMolusco",
-        "rank": 16,
-        "score": 1200
-      },
-      {
-        "uid": 119191315,
-        "name": "Gol.D.蒂咪",
         "rank": 17,
-        "score": 1100
+        "score": 1200
       },
       {
         "uid": 107800537,
@@ -185,14 +185,14 @@
         "score": 400
       },
       {
-        "uid": 40001195,
-        "name": "Ӂ-ShhImB☆tm☆n",
-        "rank": 30,
-        "score": 0
-      },
-      {
         "uid": 51071110,
         "name": "samwise08",
+        "rank": 30,
+        "score": 400
+      },
+      {
+        "uid": 40001195,
+        "name": "Ӂ-ShhImB☆tm☆n",
         "rank": 31,
         "score": 0
       },
