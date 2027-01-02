@@ -248,8 +248,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2027-01-02T14:30:32.595259+11:00",
-    "total": 67400,
+    "updatedAt": "2027-01-02T15:30:40.190593+11:00",
+    "total": 67800,
     "members": [
       {
         "uid": 29321884,
@@ -276,16 +276,16 @@
         "score": 3900
       },
       {
-        "uid": 108860725,
-        "name": "RetinaDNA",
-        "rank": 5,
-        "score": 3500
-      },
-      {
         "uid": 10754439,
         "name": "HakiLuffy",
+        "rank": 5,
+        "score": 3800
+      },
+      {
+        "uid": 108860725,
+        "name": "RetinaDNA",
         "rank": 6,
-        "score": 3400
+        "score": 3500
       },
       {
         "uid": 100876140,
