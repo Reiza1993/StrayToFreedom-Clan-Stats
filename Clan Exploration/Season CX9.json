@@ -248,20 +248,20 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2027-01-02T18:31:02.553978+11:00",
-    "total": 70200,
+    "updatedAt": "2027-01-02T19:31:11.231168+11:00",
+    "total": 71100,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 5700
+        "score": 5800
       },
       {
         "uid": 36484758,
         "name": "Belthazar",
         "rank": 2,
-        "score": 4900
+        "score": 5300
       },
       {
         "uid": 66607264,
@@ -393,7 +393,7 @@
         "uid": 87244358,
         "name": "神Sterben死",
         "rank": 24,
-        "score": 800
+        "score": 1200
       },
       {
         "uid": 106162623,
@@ -488,8 +488,8 @@
     ]
   },
   "cxBoss": {
-    "updatedAt": "2027-01-02T18:31:02.553978+11:00",
-    "total": 19524,
+    "updatedAt": "2027-01-02T19:31:11.231168+11:00",
+    "total": 20282,
     "members": [
       {
         "uid": 103516442,
@@ -630,74 +630,74 @@
         "score": 776
       },
       {
+        "uid": 106162623,
+        "name": "gubrax",
+        "rank": 24,
+        "score": 758
+      },
+      {
         "uid": 36484758,
         "name": "Belthazar",
-        "rank": 24,
+        "rank": 25,
         "score": 718
       },
       {
         "uid": 115742768,
         "name": "SterbyTools",
-        "rank": 25,
+        "rank": 26,
         "score": 70
       },
       {
         "uid": 79510960,
         "name": "theLP",
-        "rank": 26,
+        "rank": 27,
         "score": 0
       },
       {
         "uid": 35869301,
         "name": "Toddlerr",
-        "rank": 27,
+        "rank": 28,
         "score": 0
       },
       {
         "uid": 66607264,
         "name": null,
-        "rank": 28,
+        "rank": 29,
         "score": 0
       },
       {
         "uid": 27113479,
         "name": "silverxz",
-        "rank": 29,
+        "rank": 30,
         "score": 0
       },
       {
         "uid": 59566866,
         "name": "FlyingDutchy",
-        "rank": 30,
+        "rank": 31,
         "score": 0
       },
       {
         "uid": 41982496,
         "name": "Vincent+",
-        "rank": 31,
+        "rank": 32,
         "score": 0
       },
       {
         "uid": 70603922,
         "name": "BlackFlamE",
-        "rank": 32,
+        "rank": 33,
         "score": 0
       },
       {
         "uid": 75174428,
         "name": "PastalaVista",
-        "rank": 33,
+        "rank": 34,
         "score": 0
       },
       {
         "uid": 80972473,
         "name": "Cunner88",
-        "rank": 34,
-        "score": 0
-      },
-      {
-        "uid": 106162623,
-        "name": "gubrax",
         "rank": 35,
         "score": 0
       },
