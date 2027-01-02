@@ -248,26 +248,26 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2027-01-02T12:30:20.572670+11:00",
-    "total": 66600,
+    "updatedAt": "2027-01-02T14:30:32.595259+11:00",
+    "total": 67400,
     "members": [
       {
         "uid": 29321884,
         "name": "RABBIT5",
         "rank": 1,
-        "score": 4900
-      },
-      {
-        "uid": 36484758,
-        "name": "Belthazar",
-        "rank": 2,
-        "score": 4500
+        "score": 5300
       },
       {
         "uid": 66607264,
         "name": null,
+        "rank": 2,
+        "score": 4700
+      },
+      {
+        "uid": 36484758,
+        "name": "Belthazar",
         "rank": 3,
-        "score": 4300
+        "score": 4500
       },
       {
         "uid": 103516442,
