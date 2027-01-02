@@ -248,8 +248,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2027-01-03T02:50:36.223521+11:00",
-    "total": 76100,
+    "updatedAt": "2027-01-03T03:50:43.177571+11:00",
+    "total": 76800,
     "members": [
       {
         "uid": 29321884,
@@ -279,7 +279,7 @@
         "uid": 10754439,
         "name": "HakiLuffy",
         "rank": 5,
-        "score": 4200
+        "score": 4500
       },
       {
         "uid": 108860725,
@@ -372,14 +372,14 @@
         "score": 1600
       },
       {
-        "uid": 107800537,
-        "name": "xSurgeonOfDeathx",
-        "rank": 21,
-        "score": 1200
-      },
-      {
         "uid": 11463573,
         "name": "faxnem",
+        "rank": 21,
+        "score": 1600
+      },
+      {
+        "uid": 107800537,
+        "name": "xSurgeonOfDeathx",
         "rank": 22,
         "score": 1200
       },
