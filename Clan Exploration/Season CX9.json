@@ -248,8 +248,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2027-01-02T17:30:55.238892+11:00",
-    "total": 69000,
+    "updatedAt": "2027-01-02T18:31:02.553978+11:00",
+    "total": 70200,
     "members": [
       {
         "uid": 29321884,
@@ -318,40 +318,40 @@
         "score": 2700
       },
       {
+        "uid": 113690788,
+        "name": "Apathy_",
+        "rank": 12,
+        "score": 2100
+      },
+      {
         "uid": 64676255,
         "name": "盾Heathcliff剣",
-        "rank": 12,
+        "rank": 13,
         "score": 2000
       },
       {
         "uid": 108546985,
         "name": "pumpenjoe",
-        "rank": 13,
+        "rank": 14,
         "score": 2000
       },
       {
         "uid": 119191315,
         "name": "Gol.D.蒂咪",
-        "rank": 14,
+        "rank": 15,
         "score": 1900
       },
       {
         "uid": 64159848,
         "name": "forestclan",
-        "rank": 15,
+        "rank": 16,
         "score": 1900
       },
       {
         "uid": 26277677,
         "name": "BobBobberson",
-        "rank": 16,
-        "score": 1800
-      },
-      {
-        "uid": 113690788,
-        "name": "Apathy_",
         "rank": 17,
-        "score": 1700
+        "score": 1800
       },
       {
         "uid": 80972473,
@@ -366,14 +366,14 @@
         "score": 1600
       },
       {
-        "uid": 107800537,
-        "name": "xSurgeonOfDeathx",
-        "rank": 20,
-        "score": 1200
-      },
-      {
         "uid": 59566866,
         "name": "FlyingDutchy",
+        "rank": 20,
+        "score": 1600
+      },
+      {
+        "uid": 107800537,
+        "name": "xSurgeonOfDeathx",
         "rank": 21,
         "score": 1200
       },
@@ -447,7 +447,7 @@
         "uid": 61865023,
         "name": "RexPanda",
         "rank": 33,
-        "score": 400
+        "score": 800
       },
       {
         "uid": 40001195,
@@ -488,8 +488,8 @@
     ]
   },
   "cxBoss": {
-    "updatedAt": "2027-01-02T09:30:00.419561+11:00",
-    "total": 18724,
+    "updatedAt": "2027-01-02T18:31:02.553978+11:00",
+    "total": 19524,
     "members": [
       {
         "uid": 103516442,
@@ -588,62 +588,62 @@
         "score": 805
       },
       {
+        "uid": 61865023,
+        "name": "RexPanda",
+        "rank": 17,
+        "score": 800
+      },
+      {
         "uid": 107800537,
         "name": "xSurgeonOfDeathx",
-        "rank": 17,
+        "rank": 18,
         "score": 795
       },
       {
         "uid": 80018314,
         "name": null,
-        "rank": 18,
+        "rank": 19,
         "score": 788
       },
       {
         "uid": 11463573,
         "name": "faxnem",
-        "rank": 19,
+        "rank": 20,
         "score": 787
       },
       {
         "uid": 119191315,
         "name": "Gol.D.蒂咪",
-        "rank": 20,
+        "rank": 21,
         "score": 782
       },
       {
         "uid": 26277677,
         "name": "BobBobberson",
-        "rank": 21,
+        "rank": 22,
         "score": 777
       },
       {
         "uid": 42702947,
         "name": null,
-        "rank": 22,
+        "rank": 23,
         "score": 776
       },
       {
         "uid": 36484758,
         "name": "Belthazar",
-        "rank": 23,
+        "rank": 24,
         "score": 718
       },
       {
         "uid": 115742768,
         "name": "SterbyTools",
-        "rank": 24,
+        "rank": 25,
         "score": 70
       },
       {
         "uid": 79510960,
         "name": "theLP",
-        "rank": 25,
-        "score": 0
-      },
-      {
-        "uid": 61865023,
-        "name": "RexPanda",
         "rank": 26,
         "score": 0
       },
