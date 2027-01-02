@@ -248,8 +248,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2027-01-03T00:59:54.727566+11:00",
-    "total": 73800,
+    "updatedAt": "2027-01-03T01:50:22.226198+11:00",
+    "total": 74900,
     "members": [
       {
         "uid": 29321884,
@@ -321,19 +321,19 @@
         "uid": 26277677,
         "name": "BobBobberson",
         "rank": 12,
-        "score": 2200
-      },
-      {
-        "uid": 113690788,
-        "name": "Apathy_",
-        "rank": 13,
-        "score": 2100
+        "score": 2500
       },
       {
         "uid": 64676255,
         "name": "盾Heathcliff剣",
+        "rank": 13,
+        "score": 2400
+      },
+      {
+        "uid": 113690788,
+        "name": "Apathy_",
         "rank": 14,
-        "score": 2000
+        "score": 2100
       },
       {
         "uid": 108546985,
@@ -396,26 +396,26 @@
         "score": 1200
       },
       {
+        "uid": 70603922,
+        "name": "BlackFlamE",
+        "rank": 25,
+        "score": 1200
+      },
+      {
         "uid": 106162623,
         "name": "gubrax",
-        "rank": 25,
+        "rank": 26,
         "score": 800
       },
       {
         "uid": 27113479,
         "name": "silverxz",
-        "rank": 26,
+        "rank": 27,
         "score": 800
       },
       {
         "uid": 60687252,
         "name": "һan",
-        "rank": 27,
-        "score": 800
-      },
-      {
-        "uid": 70603922,
-        "name": "BlackFlamE",
         "rank": 28,
         "score": 800
       },
