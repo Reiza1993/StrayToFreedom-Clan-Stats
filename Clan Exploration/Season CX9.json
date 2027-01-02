@@ -248,8 +248,8 @@
     ]
   },
   "cxRank": {
-    "updatedAt": "2027-01-03T03:50:43.177571+11:00",
-    "total": 76800,
+    "updatedAt": "2027-01-03T04:50:50.676249+11:00",
+    "total": 77200,
     "members": [
       {
         "uid": 29321884,
@@ -342,26 +342,26 @@
         "score": 2000
       },
       {
+        "uid": 112772047,
+        "name": "VictorMolusco",
+        "rank": 16,
+        "score": 2000
+      },
+      {
         "uid": 119191315,
         "name": "Gol.D.蒂咪",
-        "rank": 16,
+        "rank": 17,
         "score": 1900
       },
       {
         "uid": 64159848,
         "name": "forestclan",
-        "rank": 17,
+        "rank": 18,
         "score": 1900
       },
       {
         "uid": 80972473,
         "name": "Cunner88",
-        "rank": 18,
-        "score": 1600
-      },
-      {
-        "uid": 112772047,
-        "name": "VictorMolusco",
         "rank": 19,
         "score": 1600
       },
