@@ -488,8 +488,8 @@
     ]
   },
   "cxBoss": {
-    "updatedAt": "2027-01-02T21:59:33.762416+11:00",
-    "total": 20781,
+    "updatedAt": "2027-01-02T22:59:41.325163+11:00",
+    "total": 21546,
     "members": [
       {
         "uid": 103516442,
@@ -630,44 +630,44 @@
         "score": 776
       },
       {
+        "uid": 66607264,
+        "name": null,
+        "rank": 24,
+        "score": 765
+      },
+      {
         "uid": 106162623,
         "name": "gubrax",
-        "rank": 24,
+        "rank": 25,
         "score": 758
       },
       {
         "uid": 36484758,
         "name": "Belthazar",
-        "rank": 25,
+        "rank": 26,
         "score": 718
       },
       {
         "uid": 18115624,
         "name": "Oopsie-Daisy",
-        "rank": 26,
+        "rank": 27,
         "score": 499
       },
       {
         "uid": 115742768,
         "name": "SterbyTools",
-        "rank": 27,
+        "rank": 28,
         "score": 70
       },
       {
         "uid": 79510960,
         "name": "theLP",
-        "rank": 28,
+        "rank": 29,
         "score": 0
       },
       {
         "uid": 35869301,
         "name": "Toddlerr",
-        "rank": 29,
-        "score": 0
-      },
-      {
-        "uid": 66607264,
-        "name": null,
         "rank": 30,
         "score": 0
       },
